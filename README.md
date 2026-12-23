@@ -20,6 +20,7 @@ Each page has a 3D model, a 2D drawing, a moving picture, a graph, sliders and a
 
 | Added | Project | Area |
 |---|---|---|
+| 2026-12-23 | [Buck converter: ripple in the inductor current](projects/buck-ripple/) | Machines and drives |
 | 2026-12-22 | [Pelton wheel: bucket speed, flow and power](projects/pelton-wheel/) | Renewable energy |
 | 2026-12-22 | [Single line-to-ground fault: how much current flows](projects/line-to-ground-fault/) | Protection and faults |
 | 2026-12-22 | [Rotor swing during a fault](projects/rotor-swing/) | Power systems |

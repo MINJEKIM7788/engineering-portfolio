@@ -1,0 +1,6 @@
+{
+ "id": "buck-ripple",
+ "title": "Buck converter: ripple in the inductor current",
+ "summary": "A buck converter lowers a DC voltage by switching it on and off very quickly. This page shows how the inductor smooths the current, and how much ripple is left.",
+ "area": "Machines and drives"
+}

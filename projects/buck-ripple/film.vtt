@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.729
+This board cuts off its own power 300,000 times every second.
+
+00:00:04.949 --> 00:00:06.849
+So why does the current never stop?
+
+00:00:07.700 --> 00:00:12.167
+When the top switch closes, 36 V drives current along the orange path.
+
+00:00:12.387 --> 00:00:14.289
+Through this coil, the current climbs.
+
+00:00:15.139 --> 00:00:18.499
+Inside the coil, the rising current builds a magnetic field.
+
+00:00:18.719 --> 00:00:20.230
+That field is stored energy.
+
+00:00:21.080 --> 00:00:23.930
+Now the switch opens, and the input is cut off.
+
+00:00:24.150 --> 00:00:27.913
+The field shrinks, and its energy keeps pushing current around the blue path.
+
+00:00:28.763 --> 00:00:30.297
+So the current never stops.
+
+00:00:30.517 --> 00:00:32.978
+It only ripples, by 1.82 A.
+
+00:00:34.328 --> 00:00:38.358
+Swap in a coil three times weaker, and the ripple grows three times bigger.
+
+00:00:38.578 --> 00:00:41.510
+The switches and the coil must then carry higher peaks.
+
+00:00:42.761 --> 00:00:45.882
+The switches chop the power, and the coil keeps it flowing.
+

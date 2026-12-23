@@ -19,5 +19,12 @@
   "summary": "A Pelton wheel must deliver a set shaft power at a set speed. This page finds the water flow and head it needs, and shows how close the wheel is to its best speed.",
   "area": "Renewable energy",
   "date": "2026-12-22"
+ },
+ {
+  "id": "buck-ripple",
+  "title": "Buck converter: ripple in the inductor current",
+  "summary": "A buck converter lowers a DC voltage by switching it on and off very quickly. This page shows how the inductor smooths the current, and how much ripple is left.",
+  "area": "Machines and drives",
+  "date": "2026-12-23"
  }
 ]
