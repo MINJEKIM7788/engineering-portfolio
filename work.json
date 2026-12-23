@@ -1,0 +1,32 @@
+[
+ {
+  "id": "cad-gallery",
+  "title": "CAD, simulation and 3D printing",
+  "summary": "Mechanical plotter, FEA strength checks, drawings and printed parts.",
+  "image": "plotter.jpg"
+ },
+ {
+  "id": "der-interconnection",
+  "title": "DER interconnection impact study",
+  "summary": "A simulated 15 kW solar and battery system, with analysis of voltage rise and protection.",
+  "image": "diagram.svg"
+ },
+ {
+  "id": "feeder-capacitor",
+  "title": "Feeder load flow and capacitor optimization",
+  "summary": "A feeder model used to analyze voltage drops and optimize capacitor placement.",
+  "image": "diagram.svg"
+ },
+ {
+  "id": "bakery-conveyor",
+  "title": "Bakery conveyor machine",
+  "summary": "A custom conveyor for bakery equipment, designed for manufacturing and material selection.",
+  "image": "diagram.svg"
+ },
+ {
+  "id": "panel-layout",
+  "title": "Electrical panel layout",
+  "summary": "A 2D layout for an industrial control panel, with terminal wiring and I/O modules.",
+  "image": "diagram.svg"
+ }
+]
