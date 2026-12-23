@@ -14,5 +14,13 @@
   "area": "Protection and faults",
   "course": "4PM3 Protection",
   "date": "2026-12-22"
+ },
+ {
+  "id": "pelton-wheel",
+  "title": "Pelton wheel: bucket speed, flow and power",
+  "summary": "A Pelton wheel turns a fast water jet into shaft power. This page finds the flow and head needed for a chosen power, and the wheel speed that would get the most from that jet.",
+  "area": "Renewable energy",
+  "course": "4RG3 Renewable Generation",
+  "date": "2026-12-22"
  }
 ]
