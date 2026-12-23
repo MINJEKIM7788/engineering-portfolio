@@ -1,0 +1,7 @@
+{
+ "id": "rlc-resonance",
+ "title": "Series RLC circuit: reactance, phase and resonance",
+ "summary": "A resistor, an inductor and a capacitor share one AC current. This page shows how the supply frequency sets the size of that current and how far it is out of step with the voltage.",
+ "area": "Circuit basics",
+ "base": "electrical"
+}

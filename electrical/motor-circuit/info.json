@@ -1,0 +1,7 @@
+{
+ "id": "motor-circuit",
+ "title": "Three-phase motor circuit: running current, starting current and conductor rating",
+ "summary": "A motor nameplate gives power, voltage, power factor and efficiency. This page turns those numbers into the full-load current, the starting current and the smallest conductor rating.",
+ "area": "Electrical code",
+ "base": "electrical"
+}

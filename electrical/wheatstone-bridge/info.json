@@ -1,0 +1,7 @@
+{
+ "id": "wheatstone-bridge",
+ "title": "Strain gauge bridge on a steel bar",
+ "summary": "A thin foil gauge is glued to a steel bar and stretches with it. This page shows how a Wheatstone bridge turns that tiny stretch into a voltage in millivolts.",
+ "area": "Measurement",
+ "base": "electrical"
+}

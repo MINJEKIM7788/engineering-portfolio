@@ -1,0 +1,7 @@
+{
+ "id": "rc-timer",
+ "title": "RC circuit: charging a capacitor to set a delay",
+ "summary": "A resistor slows down the charging of a capacitor. This page shows how the resistor, the capacitor and a threshold voltage together set a time delay.",
+ "area": "Circuit basics",
+ "base": "electrical"
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Op-amp amplifier for a small sensor voltage | Minje Kim</title><meta name="description" content="A sensor often gives only a few millivolts, which is hard to read. This page shows how one op-amp and two resistors make that voltage larger, and where the supply stops it."><meta property="og:type" content="website"><meta property="og:title" content="Op-amp amplifier for a small sensor voltage"><meta property="og:description" content="A sensor often gives only a few millivolts, which is hard to read. This page shows how one op-amp and two resistors make that voltage larger, and where the supply stops it."><meta property="og:url" content="https://minjekim7788.github.io/engineering-portfolio/electrical/op-amp/"><meta property="og:image" content="https://minjekim7788.github.io/engineering-portfolio/electrical/op-amp/preview.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2545'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%23ffb52e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/page.css"></head>
+<body><section class="band sky" id="top"><p class="sm"><a href="../../index.html">All projects</a> &nbsp; <a href="../index.html">Electrical map</a> &nbsp; Electronics</p><h1>Op-amp amplifier for a small sensor voltage</h1><p>A sensor often gives only a few millivolts, which is hard to read. This page shows how one op-amp and two resistors make that voltage larger, and where the supply stops it.</p></section>
+<nav aria-label="Sections"><div><a href="#try">Try it</a><a href="#inside">How it works</a><a href="#charts">Charts</a><a href="#maths">The maths</a><a href="#quiz">Quick quiz</a><a href="#notes">Notes</a></div></nav>
+<main>
+<section class="band sky" id="try"><h2 id="hero-t"></h2><p id="hero-p"></p>
+<div class="hero"><div><canvas id="model" role="img" aria-label="3D model: Op-amp amplifier for a small sensor voltage"></canvas><ol id="keys"></ol>
+<div class="row"><button id="play">Pause</button><button id="home">Reset view</button><label class="pull">Pull apart<input type="range" id="pull" min="0" max="1" step="0.01" value="0"></label></div>
+<p class="sm">Drag the model to turn it.</p></div>
+<div class="pan"><h3>Change the numbers</h3><div class="row x" id="cases"></div><div id="inputs"></div><button id="reset">Start values</button></div></div>
+<p id="msg" role="status" hidden></p><div class="read" id="outputs"></div></section>
+<!--film-->
+<section class="band" id="inside"><h2>How it works</h2><div class="g2">
+<div><h3 id="drawing-t"></h3><div class="wrap"><canvas id="drawing" role="img" aria-label="2D drawing"></canvas></div><p id="drawing-p"></p></div>
+<div><h3 id="motion-t"></h3><div class="wrap"><canvas id="motion" role="img" aria-label="Moving picture"></canvas></div><p id="motion-p"></p></div></div></section>
+<section class="band sky" id="charts"><h2>Charts</h2><div class="g2">
+<div><h3 id="graph-t"></h3><div class="row x"><label>Show <select id="gy"></select></label><label>against <select id="gx"></select></label><button id="keep">Keep this line</button></div><div class="wrap" style="margin-top:10px"><canvas id="graph" role="img" aria-label="Graph"></canvas></div><p id="graph-p"></p><p class="sm x" id="tip">Point at the line to read a value.</p></div>
+<div class="x"><h3>What matters most</h3><p id="most-p"></p><div id="most"></div></div></div></section>
+<section class="band" id="maths"><h2>The maths, step by step</h2><p class="x">The orange results follow the sliders.</p><div id="steps" class="g2" style="gap:0 44px"></div></section>
+<section class="band sky x" id="quiz"><h2>Quick quiz</h2><p>Guess first, then check. The answers are calculated from the start values.</p><div class="quiz" id="qs"></div></section>
+<section class="band x" id="notes"><h2>Notes</h2><div class="g2"><div id="real" hidden><h3>In real life</h3></div><div id="mistakes" hidden><h3>Easy mistakes</h3></div><div><h3>What this model leaves out</h3><p id="limits"></p><p><a href="model.py">The same calculation in Python</a></p></div><div id="sources" hidden><h3>Sources</h3></div></div></section>
+</main>
+<footer class="band"><p class="sm">Minje Kim. Made with AI help (Claude).</p></footer>
+<script src="../../assets/katex/katex.min.js"></script><script src="../../assets/katex/auto-render.min.js"></script>
+<script src="project.js"></script><script type="module" src="../../assets/visual.js"></script></body></html>

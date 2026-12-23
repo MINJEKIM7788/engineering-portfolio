@@ -1,0 +1,7 @@
+{
+ "id": "op-amp",
+ "title": "Op-amp amplifier for a small sensor voltage",
+ "summary": "A sensor often gives only a few millivolts, which is hard to read. This page shows how one op-amp and two resistors make that voltage larger, and where the supply stops it.",
+ "area": "Electronics",
+ "base": "electrical"
+}

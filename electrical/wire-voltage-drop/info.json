@@ -1,0 +1,7 @@
+{
+ "id": "wire-voltage-drop",
+ "title": "Voltage drop in a two-wire copper circuit",
+ "summary": "Every wire has some resistance, so the load gets less voltage than the panel sends out. This page shows how wire size, distance and current set the voltage lost and the heat made in the wire.",
+ "area": "Wires and lines",
+ "base": "electrical"
+}

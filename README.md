@@ -31,6 +31,21 @@ Each page has a 3D model you can pull apart, a 2D drawing, a moving picture, cha
 - [A 3-minute talk: why 60 Hz?](https://minjekim7788.github.io/engineering-portfolio/labs/talk-60hz/): Seven moving slides with speaker notes and a timer.
 - [Signal lab: hear a false tone](https://minjekim7788.github.io/engineering-portfolio/labs/signal-lab/): Play a sound, sample it too slowly, and hear a tone that is not real. Then fix it with a filter.
 
+## Electrical topics
+
+[Map of all topics, code guide, symbols and key words](https://minjekim7788.github.io/engineering-portfolio/electrical/)
+
+- [Bridge rectifier: AC to smooth DC](https://minjekim7788.github.io/engineering-portfolio/electrical/bridge-rectifier/): Four diodes turn an alternating voltage into pulses of one direction, and a capacitor fills the gaps between them. This page shows how the capacitor and the load set the ripple that is left.
+- [House service size: from loads to amperes](https://minjekim7788.github.io/engineering-portfolio/electrical/house-load/): A house service must carry the loads that are likely to run together. This page adds up the calculated load of one single dwelling on a 120/240 V service and turns it into a current.
+- [Overhead line: sag, tension and ground clearance](https://minjekim7788.github.io/engineering-portfolio/electrical/line-sag/): A conductor hung between two towers always hangs down in the middle. This page shows how span, weight and tension set the sag, the conductor length and the height left above the ground.
+- [Three-phase motor circuit: running current, starting current and conductor rating](https://minjekim7788.github.io/engineering-portfolio/electrical/motor-circuit/): A motor nameplate gives power, voltage, power factor and efficiency. This page turns those numbers into the full-load current, the starting current and the smallest conductor rating.
+- [Op-amp amplifier for a small sensor voltage](https://minjekim7788.github.io/engineering-portfolio/electrical/op-amp/): A sensor often gives only a few millivolts, which is hard to read. This page shows how one op-amp and two resistors make that voltage larger, and where the supply stops it.
+- [RC circuit: charging a capacitor to set a delay](https://minjekim7788.github.io/engineering-portfolio/electrical/rc-timer/): A resistor slows down the charging of a capacitor. This page shows how the resistor, the capacitor and a threshold voltage together set a time delay.
+- [Series RLC circuit: reactance, phase and resonance](https://minjekim7788.github.io/engineering-portfolio/electrical/rlc-resonance/): A resistor, an inductor and a capacitor share one AC current. This page shows how the supply frequency sets the size of that current and how far it is out of step with the voltage.
+- [Two lamps in parallel behind one resistor](https://minjekim7788.github.io/engineering-portfolio/electrical/series-parallel/): A battery feeds two lamps side by side through one series resistor. This page finds the total resistance, the current in each lamp and the voltage the lamps get.
+- [Strain gauge bridge on a steel bar](https://minjekim7788.github.io/engineering-portfolio/electrical/wheatstone-bridge/): A thin foil gauge is glued to a steel bar and stretches with it. This page shows how a Wheatstone bridge turns that tiny stretch into a voltage in millivolts.
+- [Voltage drop in a two-wire copper circuit](https://minjekim7788.github.io/engineering-portfolio/electrical/wire-voltage-drop/): Every wire has some resistance, so the load gets less voltage than the panel sends out. This page shows how wire size, distance and current set the voltage lost and the heat made in the wire.
+
 ## Interactive pages
 
 | Added | Project | Area |

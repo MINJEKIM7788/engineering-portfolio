@@ -1,0 +1,7 @@
+{
+ "id": "series-parallel",
+ "title": "Two lamps in parallel behind one resistor",
+ "summary": "A battery feeds two lamps side by side through one series resistor. This page finds the total resistance, the current in each lamp and the voltage the lamps get.",
+ "area": "Circuit basics",
+ "base": "electrical"
+}

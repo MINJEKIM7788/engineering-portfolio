@@ -1,0 +1,7 @@
+{
+ "id": "bridge-rectifier",
+ "title": "Bridge rectifier: AC to smooth DC",
+ "summary": "Four diodes turn an alternating voltage into pulses of one direction, and a capacitor fills the gaps between them. This page shows how the capacitor and the load set the ripple that is left.",
+ "area": "Electronics",
+ "base": "electrical"
+}

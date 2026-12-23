@@ -1,0 +1,7 @@
+{
+ "id": "line-sag",
+ "title": "Overhead line: sag, tension and ground clearance",
+ "summary": "A conductor hung between two towers always hangs down in the middle. This page shows how span, weight and tension set the sag, the conductor length and the height left above the ground.",
+ "area": "Wires and lines",
+ "base": "electrical"
+}
