@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.487
+A power line can fail while its wires are still cool.
+
+00:00:03.707 --> 00:00:05.573
+How much more can these lines carry?
+
+00:00:06.423 --> 00:00:10.676
+With every line working, the city gets 529 kV.
+
+00:00:10.896 --> 00:00:12.635
+Then one city line is lost.
+
+00:00:14.085 --> 00:00:16.367
+The other line must now carry everything.
+
+00:00:16.587 --> 00:00:20.756
+With more current, the magnetic field gets stronger, and that uses up voltage.
+
+00:00:22.206 --> 00:00:26.676
+The city falls to 503 kV, almost 5% lower.
+
+00:00:26.896 --> 00:00:31.232
+5% is the limit, so only 55 MW extra is safe.
+
+00:00:32.382 --> 00:00:33.511
+Why so careful?
+
+00:00:33.731 --> 00:00:37.453
+Keep adding power, and the voltage slides slowly, then fast.
+
+00:00:37.673 --> 00:00:41.756
+Past 555 MW extra, it falls off a cliff.
+
+00:00:43.607 --> 00:00:48.480
+Lose a middle line instead, and the city goes dark, even with no extra power.
+
+00:00:49.830 --> 00:00:51.634
+The weakest line sets the limit.
+
