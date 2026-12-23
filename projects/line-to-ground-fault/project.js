@@ -133,7 +133,60 @@ window.PROJECT={
   "x": "X0",
   "y": "If"
  },
- "limits": "Resistance, load current and the short DC offset at the start of a fault are left out. The result is the steady RMS current for the given reactances. Real protection settings need a full system study."
+ "limits": "Resistance, load current and the short DC offset at the start of a fault are left out. The result is the steady RMS current for the given reactances. Real protection settings need a full system study.",
+ "cases": [
+  {
+   "name": "Strong ground path",
+   "set": {
+    "X0": 0.05,
+    "Xf": 0
+   },
+   "text": "Current returns easily through the ground."
+  },
+  {
+   "name": "Weak ground path",
+   "set": {
+    "X0": 0.5
+   },
+   "text": "A high zero sequence reactance holds the current back."
+  },
+  {
+   "name": "Fault through a tree",
+   "set": {
+    "Xf": 0.1
+   },
+   "text": "The object in the path limits the current."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "If",
+    ">",
+    "I3"
+   ],
+   "text": "Here the ground fault is larger than a three-phase fault, so the breaker must be chosen for it.",
+   "tone": "bad"
+  },
+  {
+   "text": "Here a three-phase fault gives the larger current, but this ground fault must still be detected.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "This is the most common fault on transmission lines. Sources give about 65% to 80% of all faults."
+ ],
+ "mistakes": [
+  "Using the fault reactance once. It carries all three sequence currents, so it counts three times.",
+  "Assuming a three-phase fault is always the largest."
+ ],
+ "sources": [
+  [
+   "IEEE, power system faults",
+   "https://technav.ieee.org/topic/power-system-faults/",
+   "how common each fault is"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 

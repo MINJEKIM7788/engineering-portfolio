@@ -107,7 +107,7 @@ window.PROJECT={
   {
    "title": "Voltage rise",
    "text": "Power sent through the cable resistance lifts the voltage. Reactive power absorbed by the inverter lowers it a little.",
-   "tex": "\\Delta V=\\frac{P_{net}R-QX}{V_s},\\quad R=2rL,\\; X=2xL,\\; Q=|P_{pv}+P_b|\\tan(\\cos^{-1}pf)",
+   "tex": "\\begin{gathered}\\Delta V=\\frac{P_{net}R-QX}{V_s}\\\\ R=2rL,\\quad X=2xL\\\\ Q=|P_{pv}+P_b|\\tan(\\cos^{-1}pf)\\end{gathered}",
    "key": "dV"
   },
   {
@@ -133,7 +133,99 @@ window.PROJECT={
   "x": "Ppv",
   "y": "V"
  },
- "limits": "The voltage formula is an approximation that reads slightly high when the rise is large. It leaves out the transformer impedance, voltage changes in the wider grid and the effect of heat on the cable. A real breaker is sized from the inverter's rated current and also needs a fault current check."
+ "limits": "The voltage formula is an approximation that reads slightly high when the rise is large. It leaves out the transformer impedance, voltage changes in the wider grid and the effect of heat on the cable. A real breaker is sized from the inverter's rated current and also needs a fault current check.",
+ "cases": [
+  {
+   "name": "Sunny, nobody home",
+   "set": {
+    "Ppv": 20,
+    "Pb": 0,
+    "PL": 0
+   },
+   "text": "All the solar power leaves through the cable."
+  },
+  {
+   "name": "Long cable, full power",
+   "set": {
+    "Ppv": 20,
+    "Pb": 8,
+    "PL": 0,
+    "L": 120
+   },
+   "text": "A long cable has twice the resistance."
+  },
+  {
+   "name": "Battery takes the peak",
+   "set": {
+    "Ppv": 20,
+    "Pb": -8,
+    "PL": 2
+   },
+   "text": "The battery stores part of the solar power."
+  },
+  {
+   "name": "Evening",
+   "set": {
+    "Ppv": 0,
+    "Pb": 0,
+    "PL": 10
+   },
+   "text": "Now the grid feeds the site."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "V",
+    ">",
+    254
+   ],
+   "text": "Above 254 V. That is past the extreme limit published for a 240 V service in Ontario.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "V",
+    ">",
+    252
+   ],
+   "text": "Above the 252 V limit used on this page. The site must send less power or absorb more reactive power.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "Pnet",
+    "<",
+    0
+   ],
+   "text": "The site uses more than it makes, so its voltage falls a little.",
+   "tone": "ok"
+  },
+  {
+   "text": "The voltage stays inside the 252 V limit.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "One published Ontario table for a 240 V service gives 250 V as the normal maximum and 254 V as the extreme maximum.",
+  "New inverters can absorb reactive power when the voltage gets high. This works well for the rise across a transformer, but less well for the rise along a resistive cable."
+ ],
+ "mistakes": [
+  "Using the cable length once. The current goes out and back, so both conductors count.",
+  "Checking only the sunny hours. The evening load pulls the voltage the other way."
+ ],
+ "sources": [
+  [
+   "Synergy North, power quality and voltage",
+   "https://synergynorth.ca/safety/powerquality/",
+   "voltage limits for a 120/240 V service"
+  ],
+  [
+   "NREL, IEEE 1547 voltage and reactive power",
+   "https://www.nrel.gov/grid/ieee-standard-1547/voltage-reactive-power-control",
+   "what modern inverters must do"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 

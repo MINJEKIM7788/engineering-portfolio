@@ -133,7 +133,68 @@ window.PROJECT={
   "x": "cyc",
   "y": "dd"
  },
- "limits": "The calculation stops when the fault is cleared. The rotor is still faster than the grid at that point, so the angle keeps rising for a while. Checking whether the generator stays in step also needs the network voltages and reactances."
+ "limits": "The calculation stops when the fault is cleared. The rotor is still faster than the grid at that point, so the angle keeps rising for a while. Checking whether the generator stays in step also needs the network voltages and reactances.",
+ "cases": [
+  {
+   "name": "Fast breaker",
+   "set": {
+    "cyc": 3
+   },
+   "text": "Modern protection acts within a few cycles."
+  },
+  {
+   "name": "Slow breaker",
+   "set": {
+    "cyc": 12
+   },
+   "text": "The fault lasts much longer."
+  },
+  {
+   "name": "Heavy rotor",
+   "set": {
+    "H": 8
+   },
+   "text": "A heavy rotor speeds up slowly."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "d1",
+    ">",
+    90
+   ],
+   "text": "The rotor is past 90°. There is a real danger that the generator falls out of step.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "cyc",
+    ">",
+    9
+   ],
+   "text": "This is slow. At 60 Hz, 9 cycles is 150 ms, which some grid operators treat as a warning level.",
+   "tone": "bad"
+  },
+  {
+   "text": "The breaker opens while the rotor has moved only a little.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "Engineers calculate the longest fault a generator can survive. It is called the critical clearing time.",
+  "One European study gives special attention to generators that must be cleared in less than 150 ms."
+ ],
+ "mistakes": [
+  "Doubling the time and expecting double the angle. The angle grows with the square of the time."
+ ],
+ "sources": [
+  [
+   "University of Strathclyde, critical clearing time",
+   "https://strathprints.strath.ac.uk/54100/1/Roberts_etal_IEEE_ESTCS_2015_Analytical_approximations_of_critical_clearing_time_for_parametric.pdf",
+   "how the time limit is found"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 

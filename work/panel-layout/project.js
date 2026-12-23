@@ -133,7 +133,73 @@ window.PROJECT={
   "x": "H",
   "y": "Ti"
  },
- "limits": "The result is one average air temperature, so the top of a real cabinet will be warmer and spots near hot devices warmer still. Sunlight, fans and nearby cabinets are left out. Real heat values should come from the device data sheets."
+ "limits": "The result is one average air temperature, so the top of a real cabinet will be warmer and spots near hot devices warmer still. Sunlight, fans and nearby cabinets are left out. Real heat values should come from the device data sheets.",
+ "cases": [
+  {
+   "name": "Hot room, full load",
+   "set": {
+    "Ta": 45,
+    "I": 20,
+    "M": 12
+   },
+   "text": "Everything runs hard on a hot day."
+  },
+  {
+   "name": "Small cabinet, 12 modules",
+   "set": {
+    "W": 0.5,
+    "M": 12
+   },
+   "text": "The rail is completely full."
+  },
+  {
+   "name": "Room to grow",
+   "set": {
+    "W": 1,
+    "H": 1.2
+   },
+   "text": "More steel surface and a longer rail."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "Ti",
+    ">",
+    55
+   ],
+   "text": "Above 55 °C. The panel needs a bigger cabinet, a fan or a cooler.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "U",
+    ">",
+    85
+   ],
+   "text": "It works, but there is almost no space on the rail for later changes.",
+   "tone": "bad"
+  },
+  {
+   "text": "Everything fits, and the air stays below 55 °C.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "A cabinet maker gives the same basic formula and the value 5.5 W/m²K for sheet steel.",
+  "Heat rises, so parts at the top run warmer than the average shown here. Put the hottest parts high and leave space around them."
+ ],
+ "mistakes": [
+  "Counting all six sides as cooling surface. The side against the wall gives off little heat.",
+  "Filling the rail completely. Leave spare space for new modules."
+ ],
+ "sources": [
+  [
+   "Rittal, climate control basics",
+   "https://www.rittal.de/downloads/eBook/TSH/EN/climate_control/pubData/SEO/Page_6.html",
+   "heat through a steel cabinet"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 

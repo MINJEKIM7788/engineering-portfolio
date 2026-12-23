@@ -133,7 +133,82 @@ window.PROJECT={
   "x": "D",
   "y": "dI"
  },
- "limits": "Voltage drops in the switches and the winding are left out, as are dead time and switching losses. A real inductor also loses inductance as its current rises, so the real ripple can be larger. A negative valley means current flows backwards for part of each period."
+ "limits": "Voltage drops in the switches and the winding are left out, as are dead time and switching losses. A real inductor also loses inductance as its current rises, so the real ripple can be larger. A negative valley means current flows backwards for part of each period.",
+ "cases": [
+  {
+   "name": "Small inductor",
+   "set": {
+    "L": 5
+   },
+   "text": "A small part saves space but lets the current swing."
+  },
+  {
+   "name": "Fast switching",
+   "set": {
+    "fs": 1000
+   },
+   "text": "Less time in each cycle means less swing."
+  },
+  {
+   "name": "Light load",
+   "set": {
+    "Io": 1
+   },
+   "text": "The ripple stays the same, but the load current is small."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "Imin",
+    "<",
+    0
+   ],
+   "text": "The current goes below zero in every cycle, which wastes energy.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "r",
+    ">",
+    40
+   ],
+   "text": "Ripple is above the usual 20% to 40% range. Use a larger inductor or a higher frequency.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "r",
+    "<",
+    20
+   ],
+   "text": "Ripple is below the usual 20% to 40% range. A smaller inductor would also work.",
+   "tone": "ok"
+  },
+  {
+   "text": "Ripple is in the usual 20% to 40% range.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "Texas Instruments suggests starting with a ripple of 20% to 40% of the output current.",
+  "A higher frequency allows a smaller inductor, but every switching action loses a little energy."
+ ],
+ "mistakes": [
+  "Choosing the inductor for the average current. It must carry the peak without saturating."
+ ],
+ "sources": [
+  [
+   "Texas Instruments, SLVA477",
+   "https://www.ti.com/lit/pdf/SLVA477",
+   "power stage design of a buck converter"
+  ],
+  [
+   "Analog Devices",
+   "https://www.analog.com/en/resources/technical-articles/selecting-the-right-inductor-current-ripple.html",
+   "choosing the ripple"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 

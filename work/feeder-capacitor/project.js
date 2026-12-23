@@ -133,7 +133,83 @@ window.PROJECT={
   "x": "a",
   "y": "save"
  },
- "limits": "This is a hand method that uses the rated voltage to find the currents, so it is less accurate when the voltage drop is large. A full load flow in a tool such as ETAP or PowerWorld repeats the calculation until the voltages and currents agree. Real feeders also have uneven loads, branches and loads that change during the day."
+ "limits": "This is a hand method that uses the rated voltage to find the currents, so it is less accurate when the voltage drop is large. A full load flow in a tool such as ETAP or PowerWorld repeats the calculation until the voltages and currents agree. Real feeders also have uneven loads, branches and loads that change during the day.",
+ "cases": [
+  {
+   "name": "Two-thirds rule",
+   "set": {
+    "Qc": 2000,
+    "a": 67
+   },
+   "text": "Two-thirds of the reactive load, two-thirds of the way out."
+  },
+  {
+   "name": "Too big, too far",
+   "set": {
+    "P": 2,
+    "Qc": 3000,
+    "a": 100
+   },
+   "text": "A large bank on a lightly loaded line."
+  },
+  {
+   "name": "Almost no capacitor",
+   "set": {
+    "Qc": 100,
+    "a": 67
+   },
+   "text": "This shows the feeder on its own."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "save",
+    "<",
+    0
+   ],
+   "text": "The capacitor makes the losses worse, because it pushes too much reactive power back.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "V1",
+    "<",
+    95
+   ],
+   "text": "The far end is below 95%, so the last customers get low voltage.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "V1",
+    ">",
+    105
+   ],
+   "text": "The far end is above 105%, so the capacitor is too large for this load.",
+   "tone": "bad"
+  },
+  {
+   "text": "The far end is above 95% and the line loses less power.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "For an evenly loaded line, a classic rule puts one capacitor of two-thirds of the reactive load two-thirds of the way out.",
+  "Being about 10% away from the best size or place gives nearly the same saving, so an easy pole to reach can be the better choice.",
+  "Real feeders have branches and different wire sizes, so engineers check the rule with load flow software."
+ ],
+ "mistakes": [
+  "Choosing the size for the peak hour only. At night the same bank can be too large.",
+  "Putting the bank at the substation. It helps the supply, but not the wires after it."
+ ],
+ "sources": [
+  [
+   "Electrical Engineering Portal, reducing line losses",
+   "https://electrical-engineering-portal.com/reducing-distribution-line-losses",
+   "the two-thirds rule and its limits"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 

@@ -4,12 +4,13 @@ Interactive power, electrical and mechanical engineering calculations by Minje K
 
 **[Open the site](https://minjekim7788.github.io/engineering-portfolio/)**
 
-Each page has a 3D model, a 2D drawing, a moving picture, a graph, sliders and a Python version. Many pages also have a short narrated 3D film.
+Each page has a 3D model you can pull apart, a 2D drawing, a moving picture, charts, sliders, a short quiz and a Python version. Many pages also have a short narrated 3D film.
 
 ## Projects and lab work
 
 - [CAD, simulation and 3D printing](https://minjekim7788.github.io/engineering-portfolio/work/cad-gallery/): Mechanical plotter, FEA strength checks, drawings and printed parts.
 - [Motor load test: star and delta](https://minjekim7788.github.io/engineering-portfolio/work/motor-test/): Real readings, handwriting and recorded curves from a three-phase motor test.
+- [Transformer test: what is inside the box](https://minjekim7788.github.io/engineering-portfolio/work/transformer-test/): My own meter readings and handwriting from two tests, with a 3D transformer you can pull apart.
 - [Small wind turbine with a stepper motor generator](https://minjekim7788.github.io/engineering-portfolio/work/wind-turbine/): A design study with a 3D model you can take apart, drawings, prices, build steps and simulations.
 - [Mini power plants: solar, battery and two hydro turbines](https://minjekim7788.github.io/engineering-portfolio/work/mini-power-plants/): Four 3D-printable design studies with models, drawings, prices, calculators, simulations and STL files.
 - [Overhead line reactance by hand](https://minjekim7788.github.io/engineering-portfolio/work/line-reactance/): My handwritten working, with a drawing and a chart of what it means.

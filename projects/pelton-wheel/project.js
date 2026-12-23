@@ -124,7 +124,67 @@ window.PROJECT={
   "x": "ratio",
   "y": "gain"
  },
- "limits": "Friction in the buckets and air drag on the wheel are left out, so a real wheel needs more water. If the wheel is less than about 10 times as wide as the jet, one jet is too thick and the flow should be shared between several nozzles."
+ "limits": "Friction in the buckets and air drag on the wheel are left out, so a real wheel needs more water. If the wheel is less than about 10 times as wide as the jet, one jet is too thick and the flow should be shared between several nozzles.",
+ "cases": [
+  {
+   "name": "Best speed in theory",
+   "set": {
+    "ratio": 2
+   },
+   "text": "The bucket moves at half the jet speed."
+  },
+  {
+   "name": "Wheel too slow",
+   "set": {
+    "ratio": 3
+   },
+   "text": "The water leaves the bucket with speed it did not give up."
+  },
+  {
+   "name": "Wheel too fast",
+   "set": {
+    "ratio": 1.4
+   },
+   "text": "The bucket almost runs away from the water."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "gain",
+    ">",
+    8
+   ],
+   "text": "Much energy stays in the water. A better wheel speed would help.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "gain",
+    ">",
+    1
+   ],
+   "text": "Close to the best speed, with a little power left to gain.",
+   "tone": "ok"
+  },
+  {
+   "text": "This is the best speed for the ideal wheel.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "In practice the best bucket speed is a little below half, about 0.46 of the jet speed, because bearing and air losses grow with speed."
+ ],
+ "mistakes": [
+  "Using the jet speed for the wheel speed. The bucket must move at about half of it."
+ ],
+ "sources": [
+  [
+   "NPTEL, hydraulic turbines",
+   "https://archive.nptel.ac.in/content/storage2/courses/112104117/chapter_7/7_5.html",
+   "the 0.46 speed ratio"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 

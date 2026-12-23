@@ -3,54 +3,70 @@
   "id": "cad-gallery",
   "title": "CAD, simulation and 3D printing",
   "summary": "Mechanical plotter, FEA strength checks, drawings and printed parts.",
-  "image": "plotter.jpg"
+  "image": "plotter.jpg",
+  "tag": "My lab and hand work"
  },
  {
   "id": "motor-test",
   "title": "Motor load test: star and delta",
   "summary": "Real readings, handwriting and recorded curves from a three-phase motor test.",
-  "image": "connections.svg"
+  "image": "preview.png",
+  "tag": "My lab and hand work"
+ },
+ {
+  "id": "transformer-test",
+  "title": "Transformer test: what is inside the box",
+  "summary": "My own meter readings and handwriting from two tests, with a 3D transformer you can pull apart.",
+  "image": "preview.png",
+  "tag": "My lab and hand work"
  },
  {
   "id": "wind-turbine",
   "title": "Small wind turbine with a stepper motor generator",
   "summary": "A design study with a 3D model you can take apart, drawings, prices, build steps and simulations.",
-  "image": "preview.png"
+  "image": "preview.png",
+  "tag": "Design projects"
  },
  {
   "id": "mini-power-plants",
   "title": "Mini power plants: solar, battery and two hydro turbines",
   "summary": "Four 3D-printable design studies with models, drawings, prices, calculators, simulations and STL files.",
-  "image": "preview.png"
+  "image": "preview.png",
+  "tag": "Design projects"
  },
  {
   "id": "line-reactance",
   "title": "Overhead line reactance by hand",
   "summary": "My handwritten working, with a drawing and a chart of what it means.",
-  "image": "hand-1.jpg"
+  "image": "preview.png",
+  "tag": "My lab and hand work"
  },
  {
   "id": "der-interconnection",
   "title": "DER interconnection impact study",
   "summary": "A simulated 15 kW solar and battery system, with analysis of voltage rise and protection.",
-  "image": "preview.png"
+  "image": "preview.png",
+  "tag": "Design projects"
  },
  {
   "id": "feeder-capacitor",
   "title": "Feeder load flow and capacitor optimization",
   "summary": "A feeder model used to analyze voltage drops and optimize capacitor placement.",
-  "image": "preview.png"
+  "image": "preview.png",
+  "tag": "Design projects"
  },
  {
   "id": "bakery-conveyor",
   "title": "Bakery conveyor machine",
   "summary": "A custom conveyor for bakery equipment, designed for manufacturing and material selection.",
-  "image": "preview.png"
+  "image": "preview.png",
+  "tag": "Design projects"
  },
  {
   "id": "panel-layout",
   "title": "Electrical panel layout",
   "summary": "A 2D layout for an industrial control panel, with terminal wiring and I/O modules.",
-  "image": "preview.png"
+  "image": "preview.png",
+  "tag": "Design projects"
  }
 ]

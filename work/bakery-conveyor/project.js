@@ -133,7 +133,82 @@ window.PROJECT={
   "x": "s",
   "y": "P"
  },
- "limits": "The return belt, roller bearings, belt cleaning scrapers and starting loads are left out. Trays held back by a stop would add more friction. The 3D model keeps a fixed length."
+ "limits": "The return belt, roller bearings, belt cleaning scrapers and starting loads are left out. Trays held back by a stop would add more friction. The 3D model keeps a fixed length.",
+ "cases": [
+  {
+   "name": "Heavy trays, close",
+   "set": {
+    "m": 12,
+    "s": 0.5
+   },
+   "text": "More dough on every metre of belt."
+  },
+  {
+   "name": "Dirty bed",
+   "set": {
+    "mu": 0.45
+   },
+   "text": "Flour and grease raise the friction."
+  },
+  {
+   "name": "Fast line",
+   "set": {
+    "vb": 30
+   },
+   "text": "The pull is the same, but the power goes up with speed."
+  }
+ ],
+ "verdict": [
+  {
+   "when": [
+    "P",
+    ">",
+    150
+   ],
+   "text": "This needs a clearly larger gearmotor. Wider spacing or a smoother bed would help first.",
+   "tone": "bad"
+  },
+  {
+   "when": [
+    "mu",
+    ">=",
+    0.4
+   ],
+   "text": "Friction is high. Cleaning or a low-friction bed lowers the belt pull.",
+   "tone": "bad"
+  },
+  {
+   "text": "A small gearmotor can do this.",
+   "tone": "ok"
+  }
+ ],
+ "real": [
+  "Belt makers publish friction values for sliding beds. One guide lists 0.24 for galvanized steel and up to 0.5 for other surfaces.",
+  "Bakery conveyors use welded, open frames with few flat ledges, so flour cannot collect and water runs off.",
+  "From my own shop notes: #4 stainless has a visible grain, so all panels should have the grain in the same direction.",
+  "From my own shop notes: drill a small pilot hole first in stainless, and leave enough thread past the nut."
+ ],
+ "mistakes": [
+  "Sizing the motor for running only. Starting with a full belt needs more torque.",
+  "Mixing up belt pull and power. Speed changes the power, not the pull."
+ ],
+ "sources": [
+  [
+   "Forbo Siegling, belt calculation guide",
+   "https://forbo.com/media/document/4ebaace0-008f-466a-b319-6313530e12d8",
+   "belt pull method and friction values"
+  ],
+  [
+   "American Society of Baking",
+   "https://asbe.org/article/hygienic-design-of-bakery-equipment/",
+   "hygienic design of bakery equipment"
+  ],
+  [
+   "Baking Business",
+   "https://bakingbusiness.com/articles/46271-conveyors-built-for-safety-sanitation-and-saving-time",
+   "cleaning and safety of conveyors"
+  ]
+ ]
 };
 const fmt=(x,d)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'not possible';
 
