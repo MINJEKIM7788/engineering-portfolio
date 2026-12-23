@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.414
+The current going into this board turns around 100 times every second.
+
+00:00:04.634 --> 00:00:07.195
+So why is the voltage coming out almost steady?
+
+00:00:08.044 --> 00:00:11.572
+It starts with four diodes, which are one way valves for current.
+
+00:00:11.792 --> 00:00:14.976
+Here, two of them open, and current runs down through the load.
+
+00:00:15.826 --> 00:00:18.467
+Then the input flips, and the other two take over.
+
+00:00:18.687 --> 00:00:21.038
+Yet the current still runs down through the load.
+
+00:00:22.289 --> 00:00:26.321
+The direction is fixed, but the voltage still drops to zero between peaks.
+
+00:00:27.771 --> 00:00:29.927
+This blue capacitor fills those gaps.
+
+00:00:30.147 --> 00:00:31.692
+It fills up near each peak.
+
+00:00:31.912 --> 00:00:34.064
+Then it feeds the load until the next one.
+
+00:00:35.315 --> 00:00:38.559
+Now the voltage dips by only about 1.3 V.
+
+00:00:38.779 --> 00:00:41.017
+With half the capacitor, the dip doubles.
+
+00:00:43.266 --> 00:00:46.764
+Diodes set the direction, and the capacitor fills the gaps.
+
