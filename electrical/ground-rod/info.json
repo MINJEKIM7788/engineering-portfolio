@@ -1,0 +1,7 @@
+{
+ "id": "ground-rod",
+ "title": "Ground rod: resistance to earth and voltage rise",
+ "summary": "A metal rod in the soil gives fault current a path into the earth. This page shows how the soil and the rod size set the resistance, and how far the rod voltage rises during a fault.",
+ "area": "Safety and grounding",
+ "base": "electrical"
+}
