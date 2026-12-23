@@ -1,38 +1,35 @@
 # Rotor swing during a fault
 
-A fault stops a generator from sending power, so its rotor speeds up. This page shows how far the rotor angle moves before the breaker clears the fault.
+A short circuit at a generator's terminals stops it from sending out power, but the turbine keeps pushing. This page shows how far the rotor moves ahead of the grid before the fault is cleared.
 
-**[Open the interactive page](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/)**
+**[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/)**
 
-![Preview](preview.png)
+![3D model](preview.png)
 
-*Power systems, 4PD3 Power Systems*
+A steam turbine on the left drives the generator, which is cut open to show the slotted rotor inside the stator core and its copper windings. On the dial, the green pointer is the grid and the orange pointer is the rotor. The dial moves in step with the grid, so the green pointer stands still.
 
-## Why it matters
+## How the numbers are found
 
-If the rotor angle moves too far, the generator loses step with the grid and must be disconnected. This is why protection engineers count breaker time in cycles.
+1. **Fault duration.** One cycle lasts 1/f seconds, so the number of cycles gives the time.
 
-## Calculation
+   $$t_f=\frac{n_{cycles}}{f}$$
 
-1. **Change cycles to seconds**
+2. **Rotor acceleration.** The unused turbine power speeds up the rotor. A larger inertia constant makes this slower.
 
-   $$t_c=\frac{\text{cycles}}{f}$$
+   $$\alpha=\frac{\pi f}{H}(P_m-P_e),\quad P_e=0$$
 
-2. **Find the acceleration**
+3. **Speed gained.** This is the extra speed at clearing, compared with grid speed.
 
-   $$\alpha=\frac{\pi f}{H}P_m$$
+   $$\Delta\omega=\frac{\alpha t_f}{2\pi f}\times 100$$
 
-3. **Find the angle increase**
+4. **Angle gained.** The acceleration is constant, so the angle grows with time squared. The last factor changes radians to degrees.
 
-   $$\Delta\delta=\frac{1}{2}\alpha t_c^2\times\frac{180}{\pi}$$
+   $$\Delta\delta=\frac{1}{2}\alpha t_f^2\times\frac{180}{\pi}$$
 
-## Key points
+5. **Angle at clearing.** Add the angle gained to the angle before the fault.
 
-- The angle grows with the square of the fault time, so clearing twice as fast gives one quarter of the movement.
-- A larger inertia constant gives a slower swing.
+   $$\delta_1=\delta_0+\Delta\delta$$
 
-## Limits
+The fault is a three-phase short circuit at the generator terminals, so the electrical power is 0 pu while it lasts. Turbine power stays constant, damping is zero, and the rotor starts at grid speed. Angles are electrical angles, and power and H use the generator rating as their base. The calculation stops when the fault is cleared. The rotor is still faster than the grid at that point, so the angle keeps rising for a while. Checking whether the generator stays in step also needs the network voltages and reactances.
 
-The model assumes zero electrical power during the fault, constant turbine power and no damping. It finds the angle at clearing, not whether the machine is stable afterwards.
-
-Built with AI help (Claude). The JavaScript and Python versions were written separately and compared at three sets of inputs.
+Made with AI help (Claude).

@@ -1,23 +1,23 @@
-"""Rotor angle swing of a synchronous generator during a three-phase terminal fault."""
+"""Rotor angle swing of a synchronous generator during a terminal three-phase fault."""
 from math import *
 
 
 def solve(v):
-    """Return clearing time (s), rotor acceleration (rad/s^2) and angle rise (deg)."""
+    """Integrate the swing equation with zero electrical power up to fault clearing."""
     H = float(v["H"])
     Pm = float(v["Pm"])
-    cyc = float(v["cyc"])
     f = float(v["f"])
+    cycles = float(v["cyc"])
+    d0 = float(v["d0"])
 
-    # Fault duration: each cycle lasts 1/f seconds.
-    tc = cyc / f
-
-    # Swing equation (2H/ws) d2(delta)/dt2 = Pm - Pe, with Pe = 0 during the fault.
-    ws = 2.0 * pi * f
     Pe = 0.0
+    ws = 2.0 * pi * f
+    tf = cycles / f
+    # Swing equation: (2H / ws) * d2(delta)/dt2 = Pm - Pe
     acc = ws * (Pm - Pe) / (2.0 * H)
+    speed_gain = acc * tf
+    dw = speed_gain / ws * 100.0
+    dd = degrees(0.5 * acc * tf ** 2)
+    d1 = d0 + dd
 
-    # Constant acceleration from synchronous speed (zero initial relative speed).
-    dd = degrees(0.5 * acc * tc ** 2)
-
-    return {"tc": tc, "acc": acc, "dd": dd}
+    return {"tf": tf, "acc": acc, "dw": dw, "dd": dd, "d1": d1}

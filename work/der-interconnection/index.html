@@ -1,10 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DER interconnection impact study | Minje Kim</title><meta name="description" content="A simulated 15 kW solar and battery system, with analysis of voltage rise and protection.">
+<title>Voltage rise from a solar and battery system | Minje Kim</title><meta name="description" content="When a site sends solar and battery power back to the grid, the voltage at the site goes up. This page shows how much it rises, and the minimum current rating the inverter breaker needs."><meta property="og:image" content="preview.png">
 <link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"></head>
-<body><header class="top"><a href="../../index.html">All projects</a><h1>DER interconnection impact study</h1><p>A simulated 15 kW solar and battery system, with analysis of voltage rise and protection.</p><p class="tag">Power systems. Tools: CYME, Excel, Python</p></header>
-<main><img class="wide" src="diagram.svg" alt="Simplified diagram: DER interconnection impact study"><p class="tag">Simplified diagram made for this page, not an original project drawing.</p>
-<h2>What I did</h2><ul><li>Simulated a 15 kW solar and battery system in CYME.</li><li>Analyzed voltage rise and protection.</li></ul>
-<h2>The engineering behind it</h2><div class="step"><p>Solar power that flows back toward the grid raises the voltage at the connection point. In per unit, for a line with resistance R and reactance X:</p><div>$$\Delta V\approx\frac{PR+QX}{V}$$</div></div><div class="step"><p>P and Q are the power sent into the grid. If the inverter absorbs reactive power, Q is negative and the rise is smaller.</p></div><div class="step"><p>Protection is checked because a new source changes the size and direction of fault current.</p></div></main>
-<footer>Minje Kim. Page written with AI help (Claude).</footer>
-<script src="../../assets/katex/katex.min.js"></script><script src="../../assets/katex/auto-render.min.js"></script><script>renderMathInElement(document.body)</script></body></html>
+<body><header class="top"><a href="../../index.html">All projects</a><h1>Voltage rise from a solar and battery system</h1><p>When a site sends solar and battery power back to the grid, the voltage at the site goes up. This page shows how much it rises, and the minimum current rating the inverter breaker needs.</p><p class="tag">Power systems. Tools: CYME, Excel, Python</p><h2>What I did</h2><ul><li>Simulated a 15 kW solar and battery system in CYME.</li><li>Analyzed voltage rise and protection.</li></ul><p class="tag">The model and numbers below are a teaching example, not the original project files.</p></header>
+<main><section class="fig"><canvas id="model" role="img" aria-label="3D model: Voltage rise from a solar and battery system"></canvas><button id="play">Pause</button> <span class="tag">Drag the model to turn it.</span><h2 id="hero-t"></h2><p id="hero-p"></p></section>
+<div class="gallery">
+<section><h2 id="drawing-t"></h2><canvas id="drawing" role="img" aria-label="2D drawing"></canvas><p id="drawing-p"></p></section>
+<section><h2 id="motion-t"></h2><canvas id="motion" role="img" aria-label="Moving picture"></canvas><p id="motion-p"></p></section>
+<section><h2 id="graph-t"></h2><canvas id="graph" role="img" aria-label="Graph"></canvas><p id="graph-p"></p></section>
+<section><h2>Change the numbers</h2><div class="panel"><div id="inputs"></div><div id="outputs" aria-live="polite"></div></div><p class="tag">Every picture on this page follows these sliders.</p></section>
+</div>
+<h2>How the numbers are found</h2><div id="steps" class="steps"></div>
+<p class="tag"><span id="limits"></span> <a href="model.py">Python version</a></p></main>
+<footer>Minje Kim. Made with AI help (Claude).</footer>
+<script src="../../assets/katex/katex.min.js"></script><script src="../../assets/katex/auto-render.min.js"></script>
+<script src="project.js"></script><script type="module" src="../../assets/visual.js"></script></body></html>

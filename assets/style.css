@@ -23,6 +23,13 @@ button:hover,.card:hover{border-color:var(--accent)}
 .card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--ink);text-decoration:none}
 .card img{width:100%;display:block;aspect-ratio:16/7;object-fit:cover}
 .card div{padding:14px 16px}.card strong{display:block;line-height:1.3;margin-bottom:6px}.card span{font-size:15px;color:var(--dim)}
+.fig{margin:0}.fig canvas{background:#eef1f4}.fig h2{margin-top:30px}
+.gallery canvas{background:#fbfaf6}
+.gallery .panel{padding-top:4px}
+.val{color:var(--accent);font-weight:600;margin:4px 0 0}.step h3{font-size:18px;margin:0 0 4px}.step p{margin:4px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0 32px}
+#model{cursor:grab}
+.only-hero header,.only-hero footer,.only-hero main>*:not(.fig),.only-hero .fig>*:not(canvas){display:none}.only-hero main{max-width:none;padding:0}.only-hero canvas{border:0;border-radius:0}
 img.wide{width:100%;display:block;border:1px solid var(--line);border-radius:10px;background:#fff}img.wide[src$=svg]{background:none}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0 32px;align-items:start}.gallery h2{font-size:20px}
 footer{color:var(--dim);font-size:15px;padding-top:40px;padding-bottom:50px}

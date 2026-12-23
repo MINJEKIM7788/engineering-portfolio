@@ -1,36 +1,35 @@
-"""Single line-to-ground fault current using symmetrical components."""
-
+"""Single line-to-ground fault current on a three-phase system (symmetrical components)."""
 from math import *
 
 
 def solve(v):
-    """Return single line-to-ground and three-phase fault currents."""
-    x1 = float(v["X1"])
-    x2 = float(v["X2"])
-    x0 = float(v["X0"])
-    xf = float(v["Xf"])
-    vb_kv = float(v["Vb"])
+    X1 = float(v["X1"])
+    X2 = float(v["X2"])
+    X0 = float(v["X0"])
+    Xf = float(v["Xf"])
+    Vb = float(v["Vb"])
 
-    v_pre = 1.0
-    s_base_va = 100e6
+    S_base = 100e6      # VA, three-phase
+    V_pre = 1.0         # pu
 
-    # Phase a to ground through Xf: Ib = Ic = 0 gives I0 = I1 = I2,
-    # and Va = j*Xf*Ia = 3*j*Xf*I0 puts the three networks in series.
-    x_series = x1 + x2 + x0 + 3.0 * xf
-    i_seq = v_pre / x_series
-    i_fault_pu = 3.0 * i_seq
+    # Boundary conditions Ib = Ic = 0 and Va = Zf*Ia put the three sequence
+    # networks in series with 3*Xf.
+    Xs = X1 + X2 + X0 + 3.0 * Xf
+    I1 = V_pre / Xs
 
-    i_base_a = s_base_va / (sqrt(3.0) * vb_kv * 1e3)
-    i_fault_ka = i_fault_pu * i_base_a / 1e3
+    # S = sqrt(3) * V_line * I_line
+    Ibase = S_base / (sqrt(3.0) * Vb * 1e3)
 
-    # Solid three-phase fault involves only the positive-sequence network.
-    i_three_pu = v_pre / x1
+    # Ia = I0 + I1 + I2 = 3*I1
+    If = 3.0 * I1 * Ibase / 1e3
+
+    # Balanced fault: positive sequence network only, Xf in each phase.
+    I3 = V_pre / (X1 + Xf) * Ibase / 1e3
 
     return {
-        "Xs": x_series,
-        "I1": i_seq,
-        "Ifp": i_fault_pu,
-        "Ib": i_base_a,
-        "If": i_fault_ka,
-        "I3": i_three_pu,
+        "Xs": Xs,
+        "I1": I1,
+        "Ib": Ibase,
+        "If": If,
+        "I3": I3,
     }

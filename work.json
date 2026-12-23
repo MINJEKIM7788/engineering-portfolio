@@ -6,27 +6,39 @@
   "image": "plotter.jpg"
  },
  {
+  "id": "motor-test",
+  "title": "Motor load test: star and delta",
+  "summary": "Real readings, handwriting and recorded curves from a three-phase motor test.",
+  "image": "connections.svg"
+ },
+ {
+  "id": "line-reactance",
+  "title": "Overhead line reactance by hand",
+  "summary": "My handwritten working, with a drawing and a chart of what it means.",
+  "image": "hand-1.jpg"
+ },
+ {
   "id": "der-interconnection",
   "title": "DER interconnection impact study",
   "summary": "A simulated 15 kW solar and battery system, with analysis of voltage rise and protection.",
-  "image": "diagram.svg"
+  "image": "preview.png"
  },
  {
   "id": "feeder-capacitor",
   "title": "Feeder load flow and capacitor optimization",
   "summary": "A feeder model used to analyze voltage drops and optimize capacitor placement.",
-  "image": "diagram.svg"
+  "image": "preview.png"
  },
  {
   "id": "bakery-conveyor",
   "title": "Bakery conveyor machine",
   "summary": "A custom conveyor for bakery equipment, designed for manufacturing and material selection.",
-  "image": "diagram.svg"
+  "image": "preview.png"
  },
  {
   "id": "panel-layout",
   "title": "Electrical panel layout",
   "summary": "A 2D layout for an industrial control panel, with terminal wiring and I/O modules.",
-  "image": "diagram.svg"
+  "image": "preview.png"
  }
 ]

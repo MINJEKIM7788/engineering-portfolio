@@ -1,7 +1,6 @@
 {
  "id": "rotor-swing",
  "title": "Rotor swing during a fault",
- "summary": "A fault stops a generator from sending power, so its rotor speeds up. This page shows how far the rotor angle moves before the breaker clears the fault.",
- "area": "Power systems",
- "course": "4PD3 Power Systems"
+ "summary": "A short circuit at a generator's terminals stops it from sending out power, but the turbine keeps pushing. This page shows how far the rotor moves ahead of the grid before the fault is cleared.",
+ "area": "Power systems"
 }

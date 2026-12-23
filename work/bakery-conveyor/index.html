@@ -1,10 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bakery conveyor machine | Minje Kim</title><meta name="description" content="A custom conveyor for bakery equipment, designed for manufacturing and material selection.">
+<title>Bakery conveyor: belt pull and motor power | Minje Kim</title><meta name="description" content="A flat belt carries loaded trays over a stainless steel bed. This page shows how the load, belt speed and friction decide the belt pull and the motor size."><meta property="og:image" content="preview.png">
 <link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"></head>
-<body><header class="top"><a href="../../index.html">All projects</a><h1>Bakery conveyor machine</h1><p>A custom conveyor for bakery equipment, designed for manufacturing and material selection.</p><p class="tag">Mechanical design. Tools: SolidWorks, 304 stainless steel with a #4 finish, CNC punching</p></header>
-<main><img class="wide" src="diagram.svg" alt="Simplified diagram: Bakery conveyor machine"><p class="tag">Simplified diagram made for this page, not an original project drawing.</p>
-<h2>What I did</h2><ul><li>Designed a custom conveyor system for bakery equipment.</li><li>Focused on design for manufacturing (DFM) and material selection.</li></ul>
-<h2>The engineering behind it</h2><div class="step"><p>The belt pull must overcome friction from the moving load. For a flat conveyor, a first estimate is:</p><div>$$F=\mu mg,\qquad P=\frac{Fv}{\eta}$$</div></div><div class="step"><p>304 stainless steel is common in food equipment because it resists corrosion and is easy to clean. A #4 finish is a brushed surface.</p></div><div class="step"><p>In sheet metal, design for manufacturing means using standard punch sizes, repeating the same bend radius, and keeping holes away from bends.</p></div></main>
-<footer>Minje Kim. Page written with AI help (Claude).</footer>
-<script src="../../assets/katex/katex.min.js"></script><script src="../../assets/katex/auto-render.min.js"></script><script>renderMathInElement(document.body)</script></body></html>
+<body><header class="top"><a href="../../index.html">All projects</a><h1>Bakery conveyor: belt pull and motor power</h1><p>A flat belt carries loaded trays over a stainless steel bed. This page shows how the load, belt speed and friction decide the belt pull and the motor size.</p><p class="tag">Mechanical design. Tools: SolidWorks, 304 stainless steel with a #4 finish, CNC punching</p><h2>What I did</h2><ul><li>Designed a custom conveyor system for bakery equipment.</li><li>Focused on design for manufacturing (DFM) and material selection.</li></ul><p class="tag">The model and numbers below are a teaching example, not the original project files.</p></header>
+<main><section class="fig"><canvas id="model" role="img" aria-label="3D model: Bakery conveyor: belt pull and motor power"></canvas><button id="play">Pause</button> <span class="tag">Drag the model to turn it.</span><h2 id="hero-t"></h2><p id="hero-p"></p></section>
+<div class="gallery">
+<section><h2 id="drawing-t"></h2><canvas id="drawing" role="img" aria-label="2D drawing"></canvas><p id="drawing-p"></p></section>
+<section><h2 id="motion-t"></h2><canvas id="motion" role="img" aria-label="Moving picture"></canvas><p id="motion-p"></p></section>
+<section><h2 id="graph-t"></h2><canvas id="graph" role="img" aria-label="Graph"></canvas><p id="graph-p"></p></section>
+<section><h2>Change the numbers</h2><div class="panel"><div id="inputs"></div><div id="outputs" aria-live="polite"></div></div><p class="tag">Every picture on this page follows these sliders.</p></section>
+</div>
+<h2>How the numbers are found</h2><div id="steps" class="steps"></div>
+<p class="tag"><span id="limits"></span> <a href="model.py">Python version</a></p></main>
+<footer>Minje Kim. Made with AI help (Claude).</footer>
+<script src="../../assets/katex/katex.min.js"></script><script src="../../assets/katex/auto-render.min.js"></script>
+<script src="project.js"></script><script type="module" src="../../assets/visual.js"></script></body></html>

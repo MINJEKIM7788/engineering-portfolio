@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Single line-to-ground fault current | Minje Kim</title><meta name="description" content="One phase of a power line touches ground. This page finds the current that flows into the fault and compares it with a three-phase fault at the same bus.">
+<title>Single line-to-ground fault: how much current flows | Minje Kim</title><meta name="description" content="One phase of a power system touches ground, and a large current flows back to the transformer through the ground. This page shows how the system reactances set the size of that current."><meta property="og:image" content="preview.png">
 <link rel="stylesheet" href="../../assets/katex/katex.min.css"><link rel="stylesheet" href="../../assets/style.css"></head>
-<body><header class="top"><a href="../../index.html">All projects</a><h1 id="title"></h1><p id="summary"></p><p class="tag">Protection and faults, 4PM3 Protection</p></header>
-<main><canvas id="scene" role="img" aria-label="Animation: Single line-to-ground fault current"></canvas><button id="play">Pause</button>
-<h2>Try it</h2><div class="lab"><div id="inputs"></div><div id="outputs" aria-live="polite"></div></div>
-<h2>How the answer changes</h2><canvas id="plot" role="img" aria-label="Graph of the result"></canvas>
-<h2>Why it matters</h2><p id="why"></p>
-<h2>Theory</h2><div id="theory"></div>
-<h2>Calculation, step by step</h2><div id="steps"></div>
-<h2>Key points</h2><ul id="take"></ul>
-<h2>Limits of this model</h2><p id="limits"></p>
-<p><a href="model.py">Python version of the calculation</a></p></main>
-<footer>Minje Kim. Built with AI help (Claude). The JavaScript and Python versions were written separately and compared at three sets of inputs.</footer>
+<body><header class="top"><a href="../../index.html">All projects</a><h1>Single line-to-ground fault: how much current flows</h1><p>One phase of a power system touches ground, and a large current flows back to the transformer through the ground. This page shows how the system reactances set the size of that current.</p><p class="tag">Protection and faults</p></header>
+<main><section class="fig"><canvas id="model" role="img" aria-label="3D model: Single line-to-ground fault: how much current flows"></canvas><button id="play">Pause</button> <span class="tag">Drag the model to turn it.</span><h2 id="hero-t"></h2><p id="hero-p"></p></section>
+<div class="gallery">
+<section><h2 id="drawing-t"></h2><canvas id="drawing" role="img" aria-label="2D drawing"></canvas><p id="drawing-p"></p></section>
+<section><h2 id="motion-t"></h2><canvas id="motion" role="img" aria-label="Moving picture"></canvas><p id="motion-p"></p></section>
+<section><h2 id="graph-t"></h2><canvas id="graph" role="img" aria-label="Graph"></canvas><p id="graph-p"></p></section>
+<section><h2>Change the numbers</h2><div class="panel"><div id="inputs"></div><div id="outputs" aria-live="polite"></div></div><p class="tag">Every picture on this page follows these sliders.</p></section>
+</div>
+<h2>How the numbers are found</h2><div id="steps" class="steps"></div>
+<p class="tag"><span id="limits"></span> <a href="model.py">Python version</a></p></main>
+<footer>Minje Kim. Made with AI help (Claude).</footer>
 <script src="../../assets/katex/katex.min.js"></script><script src="../../assets/katex/auto-render.min.js"></script>
-<script src="project.js"></script><script src="../../assets/engine.js"></script></body></html>
+<script src="project.js"></script><script type="module" src="../../assets/visual.js"></script></body></html>

@@ -1,7 +1,6 @@
 {
  "id": "line-to-ground-fault",
- "title": "Single line-to-ground fault current",
- "summary": "One phase of a power line touches ground. This page finds the current that flows into the fault and compares it with a three-phase fault at the same bus.",
- "area": "Protection and faults",
- "course": "4PM3 Protection"
+ "title": "Single line-to-ground fault: how much current flows",
+ "summary": "One phase of a power system touches ground, and a large current flows back to the transformer through the ground. This page shows how the system reactances set the size of that current.",
+ "area": "Protection and faults"
 }

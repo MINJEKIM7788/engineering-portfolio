@@ -1,7 +1,6 @@
 {
  "id": "pelton-wheel",
  "title": "Pelton wheel: bucket speed, flow and power",
- "summary": "A Pelton wheel turns a fast water jet into shaft power. This page finds the flow and head needed for a chosen power, and the wheel speed that would get the most from that jet.",
- "area": "Renewable energy",
- "course": "4RG3 Renewable Generation"
+ "summary": "A Pelton wheel must deliver a set shaft power at a set speed. This page finds the water flow and head it needs, and shows how close the wheel is to its best speed.",
+ "area": "Renewable energy"
 }

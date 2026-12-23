@@ -1,51 +1,35 @@
-# Single line-to-ground fault current
+# Single line-to-ground fault: how much current flows
 
-One phase of a power line touches ground. This page finds the current that flows into the fault and compares it with a three-phase fault at the same bus.
+One phase of a power system touches ground, and a large current flows back to the transformer through the ground. This page shows how the system reactances set the size of that current.
 
-**[Open the interactive page](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/)**
+**[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/)**
 
-![Preview](preview.png)
+![3D model](preview.png)
 
-*Protection and faults, 4PM3 Protection*
+The front phase flashes over to its steel support, and the moving dots mark the path back to the transformer neutral. The soil is cut away at the front to show the buried ground conductor. The real current alternates, so the dots show the path only.
 
-## Why it matters
+## How the numbers are found
 
-Breakers and protection relays must be set for the fault currents they will see. Near a solidly grounded transformer, a one-phase fault can draw more current than a three-phase fault.
-
-## Calculation
-
-1. **Add the series reactances**
+1. **Total reactance.** The three sequence networks are in series. The fault reactance carries all three sequence currents, so it appears as three times Xf.
 
    $$X_s=X_1+X_2+X_0+3X_f$$
 
-2. **Find the sequence current**
+2. **Sequence current.** One current flows around the whole loop.
 
-   $$I_{a1}=\frac{1.0}{X_s}$$
+   $$I_{a1}=I_{a2}=I_{a0}=\frac{V_{pre}}{X_s}$$
 
-3. **Add the three sequence currents**
+3. **Base current.** This value turns per unit current into amperes. The power base is 100 MVA.
 
-   $$I_f=3I_{a1}$$
+   $$I_{base}=\frac{S_{base}}{\sqrt{3}\,V_{base}}$$
 
-4. **Find the base current in amperes**
+4. **Ground fault current.** The phase current is the sum of three equal sequence currents.
 
-   $$I_{base}=\frac{100\times 10^6}{\sqrt{3}\,V_{base}\times 10^3}$$
+   $$I_f=3\,I_{a1}\,I_{base}$$
 
-5. **Convert the fault current to kiloamperes**
+5. **Three-phase fault.** A balanced fault uses only the positive sequence network. The same fault reactance is included, so the two currents can be compared.
 
-   $$I_{f,kA}=\frac{I_f\,I_{base}}{1000}$$
+   $$I_{3\phi}=\frac{V_{pre}}{X_1+X_f}\,I_{base}$$
 
-6. **Compare with a three-phase fault**
+The power base is 100 MVA, three-phase, and the voltage before the fault is 1.0 pu. Per unit (pu) values are shares of these base values. The three-phase fault used for comparison has the same fault reactance Xf in each phase. Resistance, load current and the short DC offset at the start of a fault are left out. The result is the steady RMS current for the given reactances. Real protection settings need a full system study.
 
-   $$I_{3\phi}=\frac{1.0}{X_1}$$
-
-## Key points
-
-- A larger zero-sequence reactance gives a smaller line-to-ground fault current.
-- The line-to-ground current is the larger of the two when X2 + X0 + 3Xf is less than 2X1.
-- The base voltage changes the current in kA, but not the current in pu.
-
-## Limits
-
-The model uses reactances only and ignores resistance, load current and line charging. It assumes 1.0 pu voltage before the fault and a 100 MVA base. It gives the steady AC value in RMS, without the DC offset or the change in machine reactance over time. Any neutral grounding reactance must already be included in X0, as three times its value. Voltages on the healthy phases are not calculated.
-
-Built with AI help (Claude). The JavaScript and Python versions were written separately and compared at three sets of inputs.
+Made with AI help (Claude).

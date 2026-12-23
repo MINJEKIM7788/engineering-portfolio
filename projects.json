@@ -2,25 +2,22 @@
  {
   "id": "rotor-swing",
   "title": "Rotor swing during a fault",
-  "summary": "A fault stops a generator from sending power, so its rotor speeds up. This page shows how far the rotor angle moves before the breaker clears the fault.",
+  "summary": "A short circuit at a generator's terminals stops it from sending out power, but the turbine keeps pushing. This page shows how far the rotor moves ahead of the grid before the fault is cleared.",
   "area": "Power systems",
-  "course": "4PD3 Power Systems",
   "date": "2026-12-22"
  },
  {
   "id": "line-to-ground-fault",
-  "title": "Single line-to-ground fault current",
-  "summary": "One phase of a power line touches ground. This page finds the current that flows into the fault and compares it with a three-phase fault at the same bus.",
+  "title": "Single line-to-ground fault: how much current flows",
+  "summary": "One phase of a power system touches ground, and a large current flows back to the transformer through the ground. This page shows how the system reactances set the size of that current.",
   "area": "Protection and faults",
-  "course": "4PM3 Protection",
   "date": "2026-12-22"
  },
  {
   "id": "pelton-wheel",
   "title": "Pelton wheel: bucket speed, flow and power",
-  "summary": "A Pelton wheel turns a fast water jet into shaft power. This page finds the flow and head needed for a chosen power, and the wheel speed that would get the most from that jet.",
+  "summary": "A Pelton wheel must deliver a set shaft power at a set speed. This page finds the water flow and head it needs, and shows how close the wheel is to its best speed.",
   "area": "Renewable energy",
-  "course": "4RG3 Renewable Generation",
   "date": "2026-12-22"
  }
 ]
