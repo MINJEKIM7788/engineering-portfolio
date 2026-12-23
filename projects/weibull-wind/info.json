@@ -1,0 +1,6 @@
+{
+ "id": "weibull-wind",
+ "title": "Wind statistics: from wind speed to yearly power density",
+ "summary": "Wind speed changes all the time, and the power in the wind grows with the cube of the speed. This page turns two site numbers into the mean speed, the mean power and the yearly energy through one square metre.",
+ "area": "Renewable energy"
+}

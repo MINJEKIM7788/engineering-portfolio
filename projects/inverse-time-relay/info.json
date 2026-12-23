@@ -1,0 +1,6 @@
+{
+ "id": "inverse-time-relay",
+ "title": "Overcurrent relay: more current, faster trip",
+ "summary": "An overcurrent relay watches the current in a power line and opens a breaker when the current is too high. This page shows how fault current, current transformer, pickup and time dial set the time before it trips.",
+ "area": "Protection and faults"
+}

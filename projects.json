@@ -26,5 +26,33 @@
   "summary": "A buck converter lowers a DC voltage by switching it on and off very quickly. This page shows how the inductor smooths the current, and how much ripple is left.",
   "area": "Machines and drives",
   "date": "2026-12-23"
+ },
+ {
+  "id": "weibull-wind",
+  "title": "Wind statistics: from wind speed to yearly power density",
+  "summary": "Wind speed changes all the time, and the power in the wind grows with the cube of the speed. This page turns two site numbers into the mean speed, the mean power and the yearly energy through one square metre.",
+  "area": "Renewable energy",
+  "date": "2026-12-23"
+ },
+ {
+  "id": "equal-area",
+  "title": "Equal area criterion: how fast must a fault be cleared?",
+  "summary": "A short circuit near a generator stops it from sending power, so its rotor speeds up. This page finds the longest time the fault can last before the generator falls out of step with the grid.",
+  "area": "Power systems",
+  "date": "2026-12-23"
+ },
+ {
+  "id": "rankine-cycle",
+  "title": "Ideal Rankine cycle: from steam to shaft power",
+  "summary": "A steam power plant boils water, expands the steam in a turbine and turns it back into water. This page shows how the enthalpy at each point gives the efficiency of the ideal cycle.",
+  "area": "Mechanical and thermal",
+  "date": "2026-12-23"
+ },
+ {
+  "id": "inverse-time-relay",
+  "title": "Overcurrent relay: more current, faster trip",
+  "summary": "An overcurrent relay watches the current in a power line and opens a breaker when the current is too high. This page shows how fault current, current transformer, pickup and time dial set the time before it trips.",
+  "area": "Protection and faults",
+  "date": "2026-12-23"
  }
 ]

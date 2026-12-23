@@ -1,0 +1,6 @@
+{
+ "id": "rankine-cycle",
+ "title": "Ideal Rankine cycle: from steam to shaft power",
+ "summary": "A steam power plant boils water, expands the steam in a turbine and turns it back into water. This page shows how the enthalpy at each point gives the efficiency of the ideal cycle.",
+ "area": "Mechanical and thermal"
+}

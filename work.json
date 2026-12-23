@@ -28,6 +28,20 @@
   "tag": "My lab and hand work"
  },
  {
+  "id": "transfer-500kv",
+  "title": "500 kV corridor: when the voltage collapses",
+  "summary": "A three-person PSS/E study, solved again live on the page, with one more line outage checked.",
+  "image": "preview.png",
+  "tag": "Design projects"
+ },
+ {
+  "id": "drone-gripper",
+  "title": "Drone gripper for a ladder, a tank and a radio",
+  "summary": "My design proposal for a student drone team, with a 3D release sequence and a grip calculator.",
+  "image": "preview.png",
+  "tag": "Design projects"
+ },
+ {
   "id": "wind-turbine",
   "title": "Small wind turbine with a stepper motor generator",
   "summary": "A design study with a 3D model you can take apart, drawings, prices, build steps and simulations.",

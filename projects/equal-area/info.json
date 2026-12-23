@@ -1,0 +1,6 @@
+{
+ "id": "equal-area",
+ "title": "Equal area criterion: how fast must a fault be cleared?",
+ "summary": "A short circuit near a generator stops it from sending power, so its rotor speeds up. This page finds the longest time the fault can last before the generator falls out of step with the grid.",
+ "area": "Power systems"
+}
