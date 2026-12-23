@@ -1,6 +1,6 @@
 window.PROJECT={
  "title": "Three-phase transformer: what happens when loads are not equal",
- "summary": "Three phases should share the work. I tested one transformer in seven ways and measured every phase, with a lab partner. Here you can see how one busy phase pulls its own voltage down.",
+ "summary": "Three phases should share the work. I tested one transformer in seven ways and measured every phase, with a lab partner. Here you can see how the busy phase ends up with the lowest voltage.",
  "hero": {
   "title": "One transformer, three lamps",
   "text": "Each phase has its own pair of coils and feeds its own lamp. A brighter lamp and bigger moving dots mean more current. The lamps stand for the loads in my test."
@@ -178,7 +178,7 @@ window.PROJECT={
     "Ib": 89.5,
     "Ic": 70.2
    },
-   "text": "Phase A does the work, and its voltage drops."
+   "text": "Phase A does most of the work, so it has the lowest voltage."
   },
   {
    "name": "One phase + neutral",
