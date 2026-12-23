@@ -4,7 +4,7 @@ Interactive power, electrical and mechanical engineering calculations by Minje K
 
 **[Open the site](https://minjekim7788.github.io/engineering-portfolio/)**
 
-Each page has a 3D model, a 2D drawing, a moving picture, a graph, sliders and a Python version.
+Each page has a 3D model, a 2D drawing, a moving picture, a graph, sliders and a Python version. Many pages also have a short narrated 3D film.
 
 ## Projects and lab work
 

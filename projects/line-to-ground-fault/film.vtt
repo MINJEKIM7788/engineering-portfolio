@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.827
+Three wires carry power through this substation.
+
+00:00:03.047 --> 00:00:06.225
+The current is balanced, so almost none flows in the ground.
+
+00:00:07.075 --> 00:00:09.900
+Then one wire flashes over to its steel support.
+
+00:00:11.050 --> 00:00:14.923
+Current pours down the steel, through the ground, and back to the transformer.
+
+00:00:16.273 --> 00:00:19.333
+How much current? We can split it into three equal parts.
+
+00:00:19.553 --> 00:00:22.326
+In the faulted wire, the three parts line up and add.
+
+00:00:22.546 --> 00:00:26.131
+In the other two wires, they close a triangle and cancel out.
+
+00:00:27.281 --> 00:00:30.269
+Here, that adds up to 1,540 amps.
+
+00:00:30.489 --> 00:00:32.712
+A fault on all three wires would give less.
+
+00:00:32.932 --> 00:00:35.844
+So one wire touching ground can be the bigger fault.
+
+00:00:36.695 --> 00:00:40.290
+A relay feels the ground current, and tells the breaker to open.
+
+00:00:40.510 --> 00:00:42.120
+The arc dies in an instant.
+

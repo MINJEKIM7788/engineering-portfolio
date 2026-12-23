@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:05.216
+This belt carries 18 kg of loaded trays, but the motor lifts none of it.
+
+00:00:05.436 --> 00:00:07.044
+So what is it pulling against?
+
+00:00:07.894 --> 00:00:09.058
+Look under the belt.
+
+00:00:09.278 --> 00:00:11.135
+It slides on a flat steel bed.
+
+00:00:13.285 --> 00:00:14.622
+The bed holds the weight.
+
+00:00:14.842 --> 00:00:17.416
+But friction drags the belt back as it slides.
+
+00:00:18.866 --> 00:00:21.684
+Trays and belt weigh 212 N.
+
+00:00:21.904 --> 00:00:26.010
+Friction is only 0.3 of that, so the pull is 64 N.
+
+00:00:27.460 --> 00:00:30.390
+Pack the trays closer, and more weight presses on the bed.
+
+00:00:30.610 --> 00:00:32.498
+Now the pull is 90 N.
+
+00:00:34.149 --> 00:00:37.301
+At the first spacing, pull times speed is 13 W.
+
+00:00:37.521 --> 00:00:41.275
+Losses and a safety margin bring the motor to 27 W.
+
+00:00:42.725 --> 00:00:44.529
+The motor does not fight the weight.
+
+00:00:44.749 --> 00:00:46.032
+It fights the friction.
+
