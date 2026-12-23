@@ -18,6 +18,12 @@
   "image": "preview.png"
  },
  {
+  "id": "mini-power-plants",
+  "title": "Mini power plants: solar, battery and two hydro turbines",
+  "summary": "Four 3D-printable design studies with models, drawings, prices, calculators, simulations and STL files.",
+  "image": "preview.png"
+ },
+ {
   "id": "line-reactance",
   "title": "Overhead line reactance by hand",
   "summary": "My handwritten working, with a drawing and a chart of what it means.",

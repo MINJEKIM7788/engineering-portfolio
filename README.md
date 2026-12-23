@@ -11,6 +11,7 @@ Each page has a 3D model, a 2D drawing, a moving picture, a graph, sliders and a
 - [CAD, simulation and 3D printing](https://minjekim7788.github.io/engineering-portfolio/work/cad-gallery/): Mechanical plotter, FEA strength checks, drawings and printed parts.
 - [Motor load test: star and delta](https://minjekim7788.github.io/engineering-portfolio/work/motor-test/): Real readings, handwriting and recorded curves from a three-phase motor test.
 - [Small wind turbine with a stepper motor generator](https://minjekim7788.github.io/engineering-portfolio/work/wind-turbine/): A design study with a 3D model you can take apart, drawings, prices, build steps and simulations.
+- [Mini power plants: solar, battery and two hydro turbines](https://minjekim7788.github.io/engineering-portfolio/work/mini-power-plants/): Four 3D-printable design studies with models, drawings, prices, calculators, simulations and STL files.
 - [Overhead line reactance by hand](https://minjekim7788.github.io/engineering-portfolio/work/line-reactance/): My handwritten working, with a drawing and a chart of what it means.
 - [DER interconnection impact study](https://minjekim7788.github.io/engineering-portfolio/work/der-interconnection/): A simulated 15 kW solar and battery system, with analysis of voltage rise and protection.
 - [Feeder load flow and capacitor optimization](https://minjekim7788.github.io/engineering-portfolio/work/feeder-capacitor/): A feeder model used to analyze voltage drops and optimize capacitor placement.
