@@ -96,7 +96,7 @@ function graph(){const g=graB,{ctx}=g;g.clear();const xi=P.inputs.find(i=>i.key=
 function most(){const q=P.outputs.find(i=>i.key===plot.y),y0=o[q.key],box=$('most');box.replaceChildren();
   $('most-p').textContent='Each slider moves by a tenth of its range. The bars show how far “'+q.label+'” can move.';
   const a=P.inputs.filter(i=>!i.names).map(i=>{const d=(i.max-i.min)/10,s=[-d,d].map(e=>Math.abs(P.compute({...v,[i.key]:Math.max(i.min,Math.min(i.max,v[i.key]+e))})[q.key]-y0)).filter(Number.isFinite);return [i.label,s.length?Math.max(...s):0]}).sort((m,n)=>n[1]-m[1]);
-  const top=a[0]?.[1]||1,none=a.filter(e=>!(e[1]>1e-9)).map(e=>e[0].toLowerCase());if(none.length)$('most-p').textContent+=' No effect: '+none.join(', ')+'.';a.filter(e=>e[1]>1e-9).forEach(([t,d])=>{const w=el('div','bar'),b=el('i');b.style.width=100*d/top+'%';const cell=el('div');cell.append(b);w.append(el('span','',t),cell,el('b','',unit(d,{...q,digits:q.digits+(d<10**-q.digits*2?1:0)})));box.append(w)})}
+  const top=a[0]?.[1]||1,none=a.filter(e=>!(e[1]>1e-9)).map(e=>e[0][0].toLowerCase()+e[0].slice(1));if(none.length)$('most-p').textContent+=' No effect: '+none.join(', ')+'.';a.filter(e=>e[1]>1e-9).forEach(([t,d])=>{const w=el('div','bar'),b=el('i');b.style.width=100*d/top+'%';const cell=el('div');cell.append(b);w.append(el('span','',t),cell,el('b','',unit(d,{...q,digits:q.digits+(d<10**-q.digits*2?1:0)})));box.append(w)})}
 
 // ---------- 3D model ----------
 const cv=$('model'),cx3=cv.getContext('2d'),R=new THREE.WebGLRenderer({antialias:true,alpha:false});const small=innerWidth<=640&&!Q.includes('hero')&&!Q.includes('test'),CH=small?1440:960;cv.width=1920;cv.height=CH;

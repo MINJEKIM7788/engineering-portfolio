@@ -21,6 +21,13 @@
   "tag": "My lab and hand work"
  },
  {
+  "id": "three-phase-test",
+  "title": "Three-phase transformer: seven real tests",
+  "summary": "My own readings show what happens when one phase does most of the work.",
+  "image": "preview.png",
+  "tag": "My lab and hand work"
+ },
+ {
   "id": "wind-turbine",
   "title": "Small wind turbine with a stepper motor generator",
   "summary": "A design study with a 3D model you can take apart, drawings, prices, build steps and simulations.",

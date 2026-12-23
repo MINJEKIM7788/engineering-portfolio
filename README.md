@@ -11,6 +11,7 @@ Each page has a 3D model you can pull apart, a 2D drawing, a moving picture, cha
 - [CAD, simulation and 3D printing](https://minjekim7788.github.io/engineering-portfolio/work/cad-gallery/): Mechanical plotter, FEA strength checks, drawings and printed parts.
 - [Motor load test: star and delta](https://minjekim7788.github.io/engineering-portfolio/work/motor-test/): Real readings, handwriting and recorded curves from a three-phase motor test.
 - [Transformer test: what is inside the box](https://minjekim7788.github.io/engineering-portfolio/work/transformer-test/): My own meter readings and handwriting from two tests, with a 3D transformer you can pull apart.
+- [Three-phase transformer: seven real tests](https://minjekim7788.github.io/engineering-portfolio/work/three-phase-test/): My own readings show what happens when one phase does most of the work.
 - [Small wind turbine with a stepper motor generator](https://minjekim7788.github.io/engineering-portfolio/work/wind-turbine/): A design study with a 3D model you can take apart, drawings, prices, build steps and simulations.
 - [Mini power plants: solar, battery and two hydro turbines](https://minjekim7788.github.io/engineering-portfolio/work/mini-power-plants/): Four 3D-printable design studies with models, drawings, prices, calculators, simulations and STL files.
 - [Overhead line reactance by hand](https://minjekim7788.github.io/engineering-portfolio/work/line-reactance/): My handwritten working, with a drawing and a chart of what it means.
@@ -26,6 +27,7 @@ Each page has a 3D model you can pull apart, a 2D drawing, a moving picture, cha
 - [PLC simulator](https://minjekim7788.github.io/engineering-portfolio/labs/plc-pump/): Live ladder logic for a pump and tank, with seven safety tests you can see.
 - [A year on Ontario’s grid](https://minjekim7788.github.io/engineering-portfolio/labs/ontario-grid/): Every hour of 2025 from public data, plus the last seven days. Updates daily.
 - [A 3-minute talk: why 60 Hz?](https://minjekim7788.github.io/engineering-portfolio/labs/talk-60hz/): Seven moving slides with speaker notes and a timer.
+- [Signal lab: hear a false tone](https://minjekim7788.github.io/engineering-portfolio/labs/signal-lab/): Play a sound, sample it too slowly, and hear a tone that is not real. Then fix it with a filter.
 
 ## Interactive pages
 

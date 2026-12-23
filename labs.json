@@ -28,5 +28,11 @@
   "title": "A 3-minute talk: why 60 Hz?",
   "summary": "Seven moving slides with speaker notes and a timer.",
   "action": "Open"
+ },
+ {
+  "id": "signal-lab",
+  "title": "Signal lab: hear a false tone",
+  "summary": "Play a sound, sample it too slowly, and hear a tone that is not real. Then fix it with a filter.",
+  "action": "Listen"
  }
 ]
