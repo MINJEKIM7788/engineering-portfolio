@@ -160,8 +160,8 @@ window.PROJECT={
  ],
  "sources": [
   [
-   "IIT Guwahati, star-delta starting",
-   "https://iitg.ac.in/cseweb/vlab/virtual-electrical-machine/Star%20Delta%20Starting(theory).html",
+   "Tutorialspoint, star-delta starter",
+   "https://www.tutorialspoint.com/electrical_machines/electrical_machines_star_delta_starter.htm",
    "the one third rule for current and torque"
   ]
  ]

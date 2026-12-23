@@ -142,8 +142,8 @@ window.PROJECT={
  ],
  "sources": [
   [
-   "Iowa State University, series impedance of lines",
-   "https://wzy.ece.iastate.edu/Courses/EE455/05%20EE455%20Modeling%20Series%20Impedance.pdf",
+   "University of Tennessee, line parameters",
+   "https://web.eecs.utk.edu/~kaisun/Backup/ECE421_Fall2014/ECE421_4-LineParameters.pdf",
    "the same formula and average distance"
   ]
  ]
