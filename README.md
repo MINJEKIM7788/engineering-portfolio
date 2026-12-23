@@ -8,6 +8,7 @@ Each project has an animation, sliders, the theory, a step-by-step calculation a
 
 | Added | Project | Area | From |
 |---|---|---|---|
+| 2026-12-22 | [Single line-to-ground fault current](projects/line-to-ground-fault/) | Protection and faults | 4PM3 Protection |
 | 2026-12-22 | [Rotor swing during a fault](projects/rotor-swing/) | Power systems | 4PD3 Power Systems |
 
 ## How it is made

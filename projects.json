@@ -6,5 +6,13 @@
   "area": "Power systems",
   "course": "4PD3 Power Systems",
   "date": "2026-12-22"
+ },
+ {
+  "id": "line-to-ground-fault",
+  "title": "Single line-to-ground fault current",
+  "summary": "One phase of a power line touches ground. This page finds the current that flows into the fault and compares it with a three-phase fault at the same bus.",
+  "area": "Protection and faults",
+  "course": "4PM3 Protection",
+  "date": "2026-12-22"
  }
 ]
