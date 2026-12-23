@@ -12,6 +12,12 @@
   "image": "connections.svg"
  },
  {
+  "id": "wind-turbine",
+  "title": "Small wind turbine with a stepper motor generator",
+  "summary": "A design study with a 3D model you can take apart, drawings, prices, build steps and simulations.",
+  "image": "preview.png"
+ },
+ {
   "id": "line-reactance",
   "title": "Overhead line reactance by hand",
   "summary": "My handwritten working, with a drawing and a chart of what it means.",
