@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power flow solver: 14-bus grid | Minje Kim</title><meta name="description" content="Where does the power go when a line opens? This page solves a standard test grid in your browser. Open lines, add load, and watch the flows move."><meta property="og:image" content="preview.png">
+<link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="top"><a href="../../index.html">All projects</a><h1>Power flow solver: 14-bus grid</h1><p>Where does the power go when a line opens? This page solves a standard test grid in your browser. Open lines, add load, and watch the flows move.</p><p class="tag">Power systems. Numerical methods</p></header>
+<main>
+<section><canvas id="map" role="img" aria-label="Map of the 14-bus grid with moving power flows"></canvas><p class="tag" id="say" aria-live="polite">Click a line to open or close it.</p></section>
+<div class="lab"><div class="panel"><label class="ctl"><span>Load on the whole grid</span><output id="so"></output><input id="scale" type="range" min="0.5" max="4.5" step="0.05" value="1"></label>
+<div id="outs"></div><button id="reset">Reset</button> <button id="worst">Open the busiest line</button></div>
+<div><h2 style="margin-top:0">What to try</h2><p>Open the line from bus 1 to bus 2. It carries most of the power, so the other line from bus 1 must take over and the voltages change.</p><p>Then push the load up. The voltages fall slowly at first, then quickly. Past a certain point there is no answer at all. In a real grid that is voltage collapse.</p></div></div>
+<div class="gallery"><section><h2>How the solver closes in</h2><canvas class="dark" id="conv" role="img" aria-label="Error after each step"></canvas><p>The solver guesses, checks the error, and corrects the guess. Each step makes the error far smaller, so four or five steps are usually enough. The scale is in powers of ten.</p></section>
+<section><h2>How far the grid can be pushed</h2><canvas class="dark" id="nose" role="img" aria-label="Voltage at bus 14 against load"></canvas><p>Voltage at bus 14, the far end of the grid, as the load grows. The line stops where the solver finds no answer.</p></section></div>
+<h2>Checked against published answers</h2><p id="proof"></p><div style="overflow-x:auto"><table class="data" id="tab"></table></div>
+<h2>How it works</h2><div class="steps"><div class="step"><h3>1. Build the grid as a matrix</h3><p>Every line becomes a few numbers that say how easily current flows between two buses.</p></div><div class="step"><h3>2. Guess the voltages</h3><p>Start with every angle at zero. Work out the power this guess would give at each bus.</p></div><div class="step"><h3>3. Compare with the real demand</h3><p>The difference is the error. If it is almost zero, the answer is found.</p></div><div class="step"><h3>4. Correct and repeat</h3><p>A table of slopes (the Jacobian) says how to change each voltage to remove the error.</p></div></div>
+<p class="tag">Limits: the grid is balanced and steady, bus 1 supplies all extra load, and generator reactive limits are ignored. A real grid would reach its limits earlier. Data: IEEE 14-bus test case. <a href="solver.js">Solver code</a> &nbsp; <a href="model.py">Separate Python check</a></p></main>
+<footer>Minje Kim. Built with AI help (Claude).</footer>
+<script type="module" src="page.js"></script></body></html>

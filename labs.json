@@ -1,0 +1,32 @@
+[
+ {
+  "id": "control-room",
+  "title": "Grid control room",
+  "summary": "A 3D game. Run a city’s power for one day and keep the frequency at 60 Hz, or let the autopilot do it.",
+  "action": "Play"
+ },
+ {
+  "id": "power-flow",
+  "title": "Power flow solver",
+  "summary": "Open lines on a 14-bus grid and watch the power find a new way. Checked against published answers.",
+  "action": "Try it"
+ },
+ {
+  "id": "plc-pump",
+  "title": "PLC simulator",
+  "summary": "Live ladder logic for a pump and tank, with seven safety tests you can see.",
+  "action": "Try it"
+ },
+ {
+  "id": "ontario-grid",
+  "title": "A year on Ontario’s grid",
+  "summary": "Every hour of 2025 from public data, plus the last seven days. Updates daily.",
+  "action": "Explore"
+ },
+ {
+  "id": "talk-60hz",
+  "title": "A 3-minute talk: why 60 Hz?",
+  "summary": "Seven moving slides with speaker notes and a timer.",
+  "action": "Open"
+ }
+]

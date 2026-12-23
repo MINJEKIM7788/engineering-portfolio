@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLC simulator: pump and tank | Minje Kim</title><meta name="description" content="Press the buttons and watch the ladder logic decide. The program fills a tank, protects the pump and stops safely when a wire breaks."><meta property="og:image" content="preview.png">
+<link rel="stylesheet" href="../../assets/style.css"></head>
+<body><header class="top"><a href="../../index.html">All projects</a><h1>PLC simulator: pump and tank</h1><p>Press the buttons and watch the ladder logic decide. The program fills a tank, protects the pump and stops safely when a wire breaks.</p><p class="tag">Automation. Control logic</p></header>
+<main>
+<div class="plc"><section><canvas id="plant" role="img" aria-label="Tank, pump and valve"></canvas><div class="btns"><button id="start">Start</button> <button id="stop">Stop</button> <button id="estop" aria-pressed="false">E-stop</button></div>
+<div class="btns"><button id="jam" aria-pressed="false">Jam the pump</button> <button id="wire" aria-pressed="false">Cut the Stop wire</button> <button id="reset">Reset overload</button></div>
+<label class="ctl" style="margin-top:14px"><span>Water used</span><output id="do"></output><input id="drain" type="range" min="0" max="10" step="1" value="4"></label></section>
+<section><canvas id="ladder" role="img" aria-label="Ladder logic with live power flow"></canvas><p class="tag" id="why" aria-live="polite"></p></section></div>
+<h2>Safety tests</h2><p>Each test runs this same program on a simulated machine, right now in your browser.</p><ul id="tests" class="tests"></ul>
+<h2>Three ideas to notice</h2><div class="steps"><div class="step"><h3>The latch</h3><p>The Start button is pressed for a moment. The output then holds itself on through its own contact.</p></div><div class="step"><h3>Stop is wired the safe way</h3><p>A healthy Stop circuit sends a signal all the time. If the wire breaks, the signal is lost and the pump stops.</p></div><div class="step"><h3>No surprise restart</h3><p>When the E-stop is released, the pump stays off. A person must press Start again.</p></div></div>
+<p class="tag">Limits: this is a teaching simulator, not a real PLC. On a real machine the E-stop must also cut the power through safety-rated hardware, not only through the program. <a href="plc.js">Simulator code</a> &nbsp; <a href="program.st">Structured Text version</a></p></main>
+<footer>Minje Kim. Built with AI help (Claude).</footer>
+<script type="module" src="page.js"></script></body></html>

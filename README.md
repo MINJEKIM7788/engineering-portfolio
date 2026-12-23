@@ -16,6 +16,14 @@ Each page has a 3D model, a 2D drawing, a moving picture, a graph, sliders and a
 - [Bakery conveyor machine](https://minjekim7788.github.io/engineering-portfolio/work/bakery-conveyor/): A custom conveyor for bakery equipment, designed for manufacturing and material selection.
 - [Electrical panel layout](https://minjekim7788.github.io/engineering-portfolio/work/panel-layout/): A 2D layout for an industrial control panel, with terminal wiring and I/O modules.
 
+## Interactive labs
+
+- [Grid control room](https://minjekim7788.github.io/engineering-portfolio/labs/control-room/): A 3D game. Run a city’s power for one day and keep the frequency at 60 Hz, or let the autopilot do it.
+- [Power flow solver](https://minjekim7788.github.io/engineering-portfolio/labs/power-flow/): Open lines on a 14-bus grid and watch the power find a new way. Checked against published answers.
+- [PLC simulator](https://minjekim7788.github.io/engineering-portfolio/labs/plc-pump/): Live ladder logic for a pump and tank, with seven safety tests you can see.
+- [A year on Ontario’s grid](https://minjekim7788.github.io/engineering-portfolio/labs/ontario-grid/): Every hour of 2025 from public data, plus the last seven days. Updates daily.
+- [A 3-minute talk: why 60 Hz?](https://minjekim7788.github.io/engineering-portfolio/labs/talk-60hz/): Seven moving slides with speaker notes and a timer.
+
 ## Interactive pages
 
 | Added | Project | Area |

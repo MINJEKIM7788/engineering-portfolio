@@ -1,0 +1,13 @@
+(* The same program in Structured Text. Check it in your own PLC software before you use it. *)
+PROGRAM TankPump
+VAR_INPUT  START, STOP_OK, ESTOP_OK, OL, HIGH, LOW : BOOL;  END_VAR
+VAR_OUTPUT VALVE, PUMP, ALARM : BOOL;  END_VAR
+VAR        READY, FILL : BOOL;  T1 : TON;  END_VAR
+
+READY := (START OR READY) AND STOP_OK AND ESTOP_OK AND NOT OL;
+FILL  := (LOW OR FILL) AND READY AND NOT HIGH;
+VALVE := FILL;
+T1(IN := VALVE, PT := T#2s);
+PUMP  := T1.Q AND FILL;
+ALARM := OL;
+END_PROGRAM
