@@ -1,5 +1,6 @@
 // Film: how four diodes and one capacitor turn AC into nearly steady DC.
-window.FILM={title:'From AC to steady DC',
+window.FILM={/*world*/mood:'lab',place:'lamps',
+title:'From AC to steady DC',
 build(k,u){const {PI,mix,clamp}=u,s={};
  // walk along a path at constant speed, q from 0 to 1
  const walk=pts=>{const L=[0];for(let i=1;i<pts.length;i++)L.push(L[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1],pts[i][2]-pts[i-1][2]));
