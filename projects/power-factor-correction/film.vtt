@@ -1,38 +1,38 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:03.840
+00:00:00.450 --> 00:00:03.792
 A quarter of the current in these cables does not need to be there.
 
-00:00:04.060 --> 00:00:05.308
+00:00:04.032 --> 00:00:05.289
 So what is it doing?
 
-00:00:06.158 --> 00:00:08.872
+00:00:06.189 --> 00:00:08.942
 To turn, this motor needs a magnetic field.
 
-00:00:09.092 --> 00:00:12.251
+00:00:09.182 --> 00:00:12.378
 Building that field takes energy, but does not use it up.
 
-00:00:13.101 --> 00:00:15.653
+00:00:13.278 --> 00:00:15.913
 Orange is real power, and it turns the shaft.
 
-00:00:15.873 --> 00:00:19.642
+00:00:16.153 --> 00:00:19.808
 Blue is energy the field borrows, then sends all the way back.
 
-00:00:19.862 --> 00:00:23.519
+00:00:20.048 --> 00:00:23.800
 The cable must carry both, and that takes 502 A.
 
-00:00:24.369 --> 00:00:26.995
+00:00:24.700 --> 00:00:27.091
 Now connect capacitors beside the motor.
 
-00:00:27.215 --> 00:00:29.957
+00:00:27.331 --> 00:00:30.139
 When the field lets energy go, they store it.
 
-00:00:30.177 --> 00:00:32.490
+00:00:30.380 --> 00:00:32.760
 When the field needs it, they give it back.
 
-00:00:33.341 --> 00:00:38.718
+00:00:33.660 --> 00:00:39.088
 Most of the blue now stays here, and the supply current drops to 377 A.
 
-00:00:40.168 --> 00:00:43.302
+00:00:40.588 --> 00:00:43.757
 Same motor, same power, and a quarter less current.
 

@@ -1,5 +1,6 @@
 // Film: why capacitors beside a motor make the supply current smaller.
-window.FILM={title:'Less current, same power',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',motor:'lamps',line:'lamps'},
+title:'Less current, same power',
 build(k,u){const {PI,smooth,clamp}=u,s={},BLUE='glow:#3f8cff',ORANGE='glow:#ff9a2e';
  // point at fraction q of the length of a path
  s.at=(P,q)=>{let L=0;const D=[];for(let i=1;i<P.length;i++){const a=P[i-1],b=P[i],e=Math.hypot(b[0]-a[0],b[1]-a[1],b[2]-a[2]);D.push(e);L+=e}
