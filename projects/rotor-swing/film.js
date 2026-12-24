@@ -1,5 +1,6 @@
 // Film: why a short circuit makes a generator run ahead of the grid. Drawn by studio/film.js.
-window.FILM={title:'Why protection must be fast',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',dial:'lamps'},
+title:'Why protection must be fast',
 build(k,u){const {PI,mix,smooth}=u,s={RAD:PI/180};
  k.set('plant',g=>{s.pg=u.page();s.plant=s.pg.build();
   // find the parts that turn by comparing two moments

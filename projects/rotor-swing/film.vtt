@@ -1,41 +1,41 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:04.582
+00:00:00.450 --> 00:00:05.017
 Inside a power plant, steam spins this rotor 50 times every second.
 
-00:00:04.802 --> 00:00:06.801
+00:00:05.257 --> 00:00:07.320
 It must stay in step with the whole grid.
 
-00:00:07.650 --> 00:00:10.100
+00:00:08.221 --> 00:00:10.708
 Green is the grid, and orange is the rotor.
 
-00:00:10.320 --> 00:00:14.685
+00:00:10.948 --> 00:00:15.744
 The rotor runs a little ahead, and the magnetic pull between them acts like a spring.
 
-00:00:14.905 --> 00:00:16.656
+00:00:15.984 --> 00:00:17.768
 That pull is what sends power out.
 
-00:00:17.506 --> 00:00:19.795
+00:00:18.668 --> 00:00:20.999
 Then lightning strikes, and the wires short out.
 
-00:00:20.015 --> 00:00:23.462
+00:00:21.239 --> 00:00:24.806
 Electric power drops to zero. But the steam keeps pushing.
 
-00:00:24.312 --> 00:00:27.274
+00:00:25.706 --> 00:00:28.694
 With nothing holding it back, the rotor pulls ahead.
 
-00:00:27.494 --> 00:00:30.518
+00:00:28.934 --> 00:00:31.960
 Breakers cut out the fault after 90 milliseconds.
 
-00:00:30.738 --> 00:00:34.191
+00:00:32.200 --> 00:00:35.746
 By then, the angle has grown from 25° to 35°.
 
-00:00:35.042 --> 00:00:38.347
+00:00:36.646 --> 00:00:40.058
 Wait twice as long, and the angle grows four times as much.
 
-00:00:39.697 --> 00:00:43.023
+00:00:41.458 --> 00:00:44.807
 Wait too long, and the generator falls out of step with the grid.
 
-00:00:44.074 --> 00:00:46.042
+00:00:45.907 --> 00:00:47.885
 Fast protection keeps the lights on.
 
