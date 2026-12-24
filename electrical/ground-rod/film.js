@@ -1,5 +1,6 @@
 // Film: why a buried ground rod still jumps to hundreds of volts, and why depth helps more than thickness.
-window.FILM={title:'Ground rods: deeper beats thicker',
+window.FILM={/*world*/mood:'dusk',place:{plant:['town',{cut:true,level:.02,at:-.03,back:7,size:.8,soil:'#a87848'}],soil:['hills',{cut:true,level:.02,at:-.03,soil:'#a87848'}],pair:['hills',{cut:true,level:.02,at:-.03,soil:'#a87848',seed:6}]},
+title:'Ground rods: deeper beats thicker',
 build(k,u){const {PI,mix,smooth}=u,s={};
  // resistance to earth, the same formula as the page (L in metres, d in millimetres)
  s.R=(L,d)=>120/(2*PI*L)*(Math.log(8*L/(d/1000))-1);
@@ -85,7 +86,7 @@ build(k,u){const {PI,mix,smooth}=u,s={};
  s.pairs=[{x:-2.05,l:3.3,r:.11},{x:2.05,l:1.65,r:.22}];
  k.set('pair',()=>{
   s.pairs.forEach(q=>{const x=q.x;
-   k.box(3.6,4.1,2.2,'wood',x,-2.05,-1.1);k.box(3.6,.06,2.2,'green',x,.03,-1.1);
+   k.box(3.6,4.1,2.2,'wood',x,-2.05,-1.1);k.box(3.6,.06,2.2,'grass',x,.03,-1.1);
    for(let j=0;j<7;j++)for(let i=0;i<5;i++){const a=-1.45+i*.65+(j%2)*.3,y=-.4-j*.55;if(Math.abs(a)<.42||a>1.6)continue;
     for(let n=-1;n<=1;n++)k.box(.2,.014,.03,'darkSteel',x+a-.05*n,y+.05*n,.012).rotation.z=PI/4}
    const body=.4+q.l-.2;

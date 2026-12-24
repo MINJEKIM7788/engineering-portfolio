@@ -1,38 +1,38 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:04.583
+00:00:00.450 --> 00:00:04.777
 This rod is buried in the ground, yet it can jump to 603 V.
 
-00:00:04.803 --> 00:00:05.423
+00:00:05.017 --> 00:00:05.646
 Why?
 
-00:00:06.673 --> 00:00:10.901
+00:00:06.946 --> 00:00:11.279
 When a fault hits, 15 A rush down the green wire and into the rod.
 
-00:00:12.451 --> 00:00:14.343
+00:00:12.879 --> 00:00:14.785
 The current spreads out into the soil.
 
-00:00:14.563 --> 00:00:17.404
+00:00:15.025 --> 00:00:17.947
 Close to the rod, it squeezes through very little soil.
 
-00:00:17.624 --> 00:00:19.349
+00:00:18.188 --> 00:00:19.956
 Further out, it has more room.
 
-00:00:20.699 --> 00:00:24.414
+00:00:21.356 --> 00:00:25.102
 So the voltage is highest at the rod, and drops fast as you move away.
 
-00:00:24.634 --> 00:00:29.085
+00:00:25.342 --> 00:00:29.793
 15 A through 40.2 Ω of soil give 603 V.
 
-00:00:30.335 --> 00:00:34.255
+00:00:31.093 --> 00:00:35.035
 A rod twice as thick cuts the resistance by only 11%.
 
-00:00:35.905 --> 00:00:39.515
+00:00:36.735 --> 00:00:40.337
 A rod twice as long cuts it by about 45%.
 
-00:00:39.735 --> 00:00:43.287
+00:00:40.577 --> 00:00:44.155
 Now the same fault gives about 335 V.
 
-00:00:44.636 --> 00:00:47.450
+00:00:45.556 --> 00:00:48.504
 To lower the voltage, go deeper, not thicker.
 
