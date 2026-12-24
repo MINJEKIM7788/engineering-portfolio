@@ -1,5 +1,6 @@
 // Film: a conveyor motor pulls against friction under the belt, not against the weight of the trays.
-window.FILM={title:'What a conveyor motor fights',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',cut:'lamps',pack:'lamps'},
+title:'What a conveyor motor fights',
 build(k,u){const {PI,clamp}=u,s={V:.6};
  // arrow that starts at its group origin and points to +x
  const arr=(m,L,r,x,y,z,turn,p)=>{const g=k.group(x,y,z,p),c=Math.min(Math.max(.34,r*4.2),L*.5);
