@@ -53,6 +53,13 @@
     }
     document.querySelectorAll('.s-links a').forEach(a => a.addEventListener('click', () => { const m = a.parentElement; if (m.matches(':popover-open')) m.hidePopover() }));
 
+    // ---------- wide drawings and tables on a phone: a soft edge and a label show that there is more ----------
+    document.querySelectorAll('.wrap').forEach(w => {
+      const side = el('div', 's-side'); w.before(side); side.append(w, el('span', '', 'Swipe to see more'));
+      const see = () => { const more = w.scrollWidth - w.clientWidth - w.scrollLeft > 12; side.classList.toggle('more', more); if (more) w.tabIndex = 0; if (w.scrollLeft > 24) side.classList.add('seen') };
+      w.addEventListener('scroll', see, { passive: true }); const watch = new ResizeObserver(see); watch.observe(w); if (w.firstElementChild) watch.observe(w.firstElementChild); see();
+    });
+
     // ---------- mark the section you are reading ----------
     const row = document.querySelector('nav[aria-label=Sections] div'); if (!row) return;
     const links = [...row.querySelectorAll('a[href^="#"]')], parts = links.map(a => document.getElementById(a.hash.slice(1))); let now = -2, waiting = false;

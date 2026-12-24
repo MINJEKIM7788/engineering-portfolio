@@ -25,3 +25,6 @@
  .s-next>div{grid-template-columns:1fr}.s-next a.p{grid-template-columns:132px 1fr;gap:14px}.s-next strong{font-size:20px}}
 @media(max-width:560px){.s-dlg{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;border-radius:0}.s-hit{grid-template-columns:92px 1fr}.s-hit img{width:92px;height:46px}}
 @media print{.s-bar,.s-next{display:none}}
+/* Wide drawings and tables on a phone */
+.s-side{position:relative}.s-side>span{display:none}.s-side.more>.wrap{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 60px),#0003);mask-image:linear-gradient(90deg,#000 calc(100% - 60px),#0003)}
+.s-side.more:not(.seen)>span{display:block;position:absolute;right:10px;bottom:10px;padding:7px 12px;border-radius:5px;background:#0c2036;color:#fff;font:600 15px/1.2 Barlow,sans-serif;pointer-events:none}
