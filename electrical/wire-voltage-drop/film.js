@@ -1,5 +1,6 @@
 // Film: where the missing volts go in a long pair of copper wires. Drawn by studio/film.js.
-window.FILM={title:'Where the volts go',
+window.FILM={/*world*/mood:'hall',place:'lamps',
+title:'Where the volts go',
 build(k,u){const {PI,mix}=u,s={};
  const hash=(a,b)=>{const q=Math.sin(a*127.1+b*311.7+1.3)*43758.5;return q-Math.floor(q)};
  k.set('plant',g=>{s.pg=u.page();s.plant=s.pg.build();

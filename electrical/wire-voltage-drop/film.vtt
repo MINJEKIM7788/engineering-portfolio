@@ -1,41 +1,41 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:03.361
+00:00:00.450 --> 00:00:03.557
 This heater never gets the full 120 volts.
 
-00:00:03.581 --> 00:00:04.934
+00:00:03.797 --> 00:00:05.151
 So where does the rest go?
 
-00:00:06.884 --> 00:00:10.158
+00:00:07.151 --> 00:00:10.459
 Inside the wire, moving charge keeps bumping into the copper.
 
-00:00:10.378 --> 00:00:13.086
+00:00:10.699 --> 00:00:13.515
 With each bump, a little voltage is lost as heat.
 
-00:00:13.936 --> 00:00:16.724
+00:00:14.415 --> 00:00:17.270
 The current goes out on black and comes back on white.
 
-00:00:16.944 --> 00:00:20.229
+00:00:17.510 --> 00:00:20.857
 So 28 meters away means 56 meters of wire.
 
-00:00:21.078 --> 00:00:25.284
+00:00:21.756 --> 00:00:26.038
 Slide a voltage tester toward the heater, and the reading falls all the way.
 
-00:00:25.504 --> 00:00:27.728
+00:00:26.278 --> 00:00:28.537
 At the end, 4.6 volts are gone.
 
-00:00:28.878 --> 00:00:31.025
+00:00:29.738 --> 00:00:31.938
 That is 60 watts of heat in the wires.
 
-00:00:31.245 --> 00:00:34.398
+00:00:32.178 --> 00:00:35.337
 And 3.9% is over the 3% limit.
 
-00:00:35.248 --> 00:00:36.732
+00:00:36.237 --> 00:00:37.737
 Now go one size thicker.
 
-00:00:36.952 --> 00:00:40.713
+00:00:37.977 --> 00:00:41.793
 The current has more room, so only 2.4% is lost.
 
-00:00:42.063 --> 00:00:44.220
+00:00:43.194 --> 00:00:45.384
 On a long run, use thicker wire.
 
