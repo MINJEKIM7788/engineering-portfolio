@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:02.021
+A round gauge on a pipe.
+
+00:00:02.261 --> 00:00:04.561
+Could smart glasses read it by themselves?
+
+00:00:06.361 --> 00:00:11.369
+A small neural network can try. It turns the picture into edges, then into lines,
+
+00:00:11.609 --> 00:00:14.247
+and at the end into one point on a circle.
+
+00:00:15.646 --> 00:00:19.316
+Its place on the circle is the answer. 6.4 bar.
+
+00:00:21.216 --> 00:00:26.763
+It learned only from drawings. A hundred and twenty thousand of them: dirty, tilted, and shiny.
+
+00:00:28.263 --> 00:00:33.648
+Then came sixteen real photos. Nine answers reached the green ring. Here the network is sure.
+
+00:00:35.148 --> 00:00:38.082
+Seven did not. There it says: I am not sure.
+
+00:00:39.582 --> 00:00:43.426
+Good, because those seven guesses would have been five times more wrong.
+
+00:00:45.026 --> 00:00:48.425
+So these glasses do not guess. They ask you to come closer.
+
