@@ -1,5 +1,6 @@
 // Film: why the rotor of a motor must run behind its magnetic field, and why star makes it slip more.
-window.FILM={title:'Why a motor must fall behind',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',cut:'lamps',wires:'lamps',pair:'lamps'},
+title:'Why a motor must fall behind',
 build(k,u){const {PI,mix,smooth}=u,s={RAD:PI/180};
  const BARS=16,pol=(r,a)=>[r*Math.cos(a),r*Math.sin(a)];
  // one motor cut across its shaft. The field pattern has four poles.
