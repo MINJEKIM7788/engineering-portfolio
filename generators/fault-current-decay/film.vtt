@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.463
+Short out this generator, and its current leaps to over six times full load.
+
+00:00:04.703 --> 00:00:08.416
+Seconds later, with nothing repaired, why is it below full load?
+
+00:00:09.616 --> 00:00:11.859
+Full load is 24 kA.
+
+00:00:12.099 --> 00:00:15.672
+Join the terminals, and it hits 150 kA.
+
+00:00:16.972 --> 00:00:20.769
+The rotor is a spinning magnet with metal bars along its surface.
+
+00:00:22.069 --> 00:00:25.287
+The fault current makes a field that pushes at the rotor.
+
+00:00:25.527 --> 00:00:29.550
+At first, currents in the rotor hold it out, so little limits the fault.
+
+00:00:30.750 --> 00:00:33.728
+The bar currents die in about a tenth of a second.
+
+00:00:33.968 --> 00:00:36.701
+The rotor winding holds on for a few seconds.
+
+00:00:37.901 --> 00:00:42.677
+Then the field gets in, weakens the magnet, and leaves only 13 kA.
+
+00:00:44.377 --> 00:00:48.115
+So a relay that only looks for high current could miss this fault.
+

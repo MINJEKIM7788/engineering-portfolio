@@ -1,38 +1,38 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:02.659
+00:00:00.450 --> 00:00:02.815
 Pull out one lamp, and the other gets brighter.
 
-00:00:02.879 --> 00:00:04.715
+00:00:03.055 --> 00:00:04.932
 Nothing else was changed, so why?
 
-00:00:05.565 --> 00:00:09.828
+00:00:05.832 --> 00:00:10.170
 Current leaves the battery, passes one resistor, then splits between the lamps.
 
-00:00:10.048 --> 00:00:15.080
+00:00:10.410 --> 00:00:15.502
 Lamp one takes 0.53 amps, and lamp two takes 0.35.
 
-00:00:15.930 --> 00:00:18.389
+00:00:16.402 --> 00:00:18.950
 The resistor has to carry the current for both.
 
-00:00:18.609 --> 00:00:21.099
+00:00:19.190 --> 00:00:21.775
 More current means it uses up more voltage.
 
-00:00:21.949 --> 00:00:23.415
+00:00:22.675 --> 00:00:24.176
 Think of voltage as height.
 
-00:00:23.635 --> 00:00:29.236
+00:00:24.416 --> 00:00:29.950
 The battery lifts to 9 volts, the resistor drops some, and each lamp gets 6.35.
 
-00:00:30.086 --> 00:00:31.577
+00:00:30.851 --> 00:00:32.362
 Now take lamp two away.
 
-00:00:31.797 --> 00:00:37.156
+00:00:32.602 --> 00:00:38.028
 Less current flows, the resistor drops less, and lamp one rises to 7.2 volts.
 
-00:00:38.406 --> 00:00:41.757
+00:00:39.328 --> 00:00:42.683
 With no resistor, lamp one would get 9 volts either way.
 
-00:00:43.107 --> 00:00:45.870
+00:00:44.083 --> 00:00:46.950
 Lamps that share a resistor affect each other.
 

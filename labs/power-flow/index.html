@@ -14,10 +14,6 @@
 <h2>Checked against published answers</h2><p id="proof"></p><div style="overflow-x:auto"><table class="data" id="tab"></table></div>
 <h2>How it works</h2><div class="steps"><div class="step"><h3>1. Build the grid as a matrix</h3><p>Every line becomes a few numbers that say how easily current flows between two buses.</p></div><div class="step"><h3>2. Guess the voltages</h3><p>Start with every angle at zero. Work out the power this guess would give at each bus.</p></div><div class="step"><h3>3. Compare with the real demand</h3><p>The difference is the error. If it is almost zero, the answer is found.</p></div><div class="step"><h3>4. Correct and repeat</h3><p>A table of slopes (the Jacobian) says how to change each voltage to remove the error.</p></div></div>
 <p class="tag">Limits: the grid is balanced and steady, bus 1 supplies all extra load, and generator reactive limits are ignored. A real grid would reach its limits earlier. Data: IEEE 14-bus test case. <a href="solver.js">Solver code</a> &nbsp; <a href="model.py">Separate Python check</a></p></main>
-
-
-
-
 <!--next--><aside class="s-next" aria-label="More pages"><div><a class="p" href="../../labs/plc-pump/"><img src="../../labs/plc-pump/preview.png" alt="" loading="lazy"><span><small>Next</small><strong>PLC simulator</strong></span></a><a class="p" href="../../labs/control-room/"><img src="../../labs/control-room/preview.png" alt="" loading="lazy"><span><small>Before this</small><strong>Grid control room</strong></span></a></div><p><a href="../../index.html#work">All my work</a></p></aside><!--/next-->
 <footer class="band"><p class="sm">Minje Kim. Built with AI help (Claude).</p></footer>
 <script type="module" src="page.js"></script></body></html>

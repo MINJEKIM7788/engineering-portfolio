@@ -1,5 +1,6 @@
 // Film: how two resistors turn a tiny sensor voltage into a readable one, and where it stops.
-window.FILM={title:'Making a tiny voltage readable',
+window.FILM={/*world*/mood:'deep',place:'lamps',
+title:'Making a tiny voltage readable',
 build(k,u){const {PI,clamp}=u,s={};
  k.set('plant',()=>{s.pg=u.page();s.plant=s.pg.build();
   // a 0 to 5 V scale in front of the meter face, with numbers, and the needle at 3.34 V

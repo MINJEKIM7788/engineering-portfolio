@@ -1,47 +1,47 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:03.809
+00:00:00.450 --> 00:00:03.765
 This sensor gives almost nothing, just 60 mV.
 
-00:00:04.029 --> 00:00:06.505
+00:00:04.005 --> 00:00:06.500
 So how can this meter read over 3 V?
 
-00:00:07.656 --> 00:00:09.585
+00:00:07.700 --> 00:00:09.570
 The chip compares its two inputs.
 
-00:00:09.805 --> 00:00:11.920
+00:00:09.810 --> 00:00:11.994
 It raises its output until they match.
 
-00:00:13.071 --> 00:00:17.705
+00:00:13.193 --> 00:00:17.813
 So the small resistor also gets 60 mV, which drives a tiny current.
 
-00:00:17.925 --> 00:00:22.478
+00:00:18.053 --> 00:00:22.756
 The same current through the big resistor needs about 55 times the voltage.
 
-00:00:22.697 --> 00:00:25.211
+00:00:22.996 --> 00:00:25.711
 Together, that gives 3.34 V.
 
-00:00:26.262 --> 00:00:27.469
+00:00:26.811 --> 00:00:28.044
 Think of a lever.
 
-00:00:27.689 --> 00:00:31.488
+00:00:28.284 --> 00:00:31.968
 A small lift near the pivot becomes a big lift at the far end.
 
-00:00:32.738 --> 00:00:34.139
+00:00:33.268 --> 00:00:34.669
 But there is a ceiling.
 
-00:00:34.359 --> 00:00:38.818
+00:00:34.909 --> 00:00:39.342
 A stronger signal needs 10 V, but the output stops at 7.5 V.
 
-00:00:39.039 --> 00:00:40.265
+00:00:39.582 --> 00:00:40.861
 The top is lost.
 
-00:00:41.415 --> 00:00:44.823
+00:00:42.061 --> 00:00:45.491
 Make the big resistor smaller, and the whole signal fits.
 
-00:00:46.373 --> 00:00:48.000
+00:00:47.091 --> 00:00:48.705
 The resistors set the gain.
 
-00:00:48.220 --> 00:00:49.831
+00:00:48.945 --> 00:00:50.575
 The supply sets the limit.
 

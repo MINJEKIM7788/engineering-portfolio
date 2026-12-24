@@ -99,12 +99,12 @@ function most(){const q=P.outputs.find(i=>i.key===plot.y),y0=o[q.key],box=$('mos
   const top=a[0]?.[1]||1,none=a.filter(e=>!(e[1]>1e-9)).map(e=>e[0][0].toLowerCase()+e[0].slice(1));if(none.length)$('most-p').textContent+=' No effect: '+none.join(', ')+'.';a.filter(e=>e[1]>1e-9).forEach(([t,d])=>{const w=el('div','bar'),b=el('i');b.style.width=100*d/top+'%';const cell=el('div');cell.append(b);w.append(el('span','',t),cell,el('b','',unit(d,{...q,digits:q.digits+(d<10**-q.digits*2?1:0)})));box.append(w)})}
 
 // ---------- 3D model ----------
-const cv=$('model'),cx3=cv.getContext('2d'),R=new THREE.WebGLRenderer({antialias:true,alpha:false});const small=innerWidth<=640&&!Q.includes('hero')&&!Q.includes('test'),CH=small?1440:960;cv.width=1920;cv.height=CH;
+const cv=$('model'),cx3=cv.getContext('2d'),R=new THREE.WebGLRenderer({antialias:true,alpha:false});R.debug.checkShaderErrors=Q.includes('test');const small=innerWidth<=640&&!Q.includes('hero')&&!Q.includes('test'),CH=small?1440:960;cv.width=1920;cv.height=CH;
 R.setPixelRatio(2);R.setSize(960,CH/2,false);R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
 const S=new THREE.Scene();S.background=new THREE.Color('#eef1f4');
 {const e=new THREE.Scene();e.background=new THREE.Color('#aab4bd');const p=(x,y,z,w,h,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:new THREE.Color(i,i,i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);e.add(m)};
  p(0,9,0,12,12,3.2);p(9,3,4,5,9,2.4);p(-9,3,3,4,9,1.6);p(0,2,10,9,4,1.4);p(0,-8,0,16,16,.35);p(-4,1,-9,3,9,.25);
- S.environment=new THREE.PMREMGenerator(R).fromScene(e,.03).texture;S.environmentIntensity=.75}
+ const air=()=>{S.environment=new THREE.PMREMGenerator(R).fromScene(e,.03).texture};air();S.environmentIntensity=.75;R.domElement.addEventListener('webglcontextrestored',air)}
 const root=new THREE.Group();S.add(root);const kit=makeKit(root),{k,calls}=kit;
 const step3=P.model(k,v,o)||(()=>{});step3(0,v,o);
 const cam=new THREE.PerspectiveCamera(28,1920/CH,.01,1e4),bb=new THREE.Box3().setFromObject(root),mid=bb.getCenter(new THREE.Vector3()),size=bb.getSize(new THREE.Vector3()).length();
@@ -130,7 +130,7 @@ function callouts(){if(small)return badges();const c=cx3,q=new THREE.Vector3(),s
   sides.forEach((a,i)=>{a.sort((m,n)=>m.y-n.y);let last=0;a.forEach(e=>{e.ty=Math.max(60,last+62*z,Math.min(910,e.y-40));last=e.ty});for(let j=a.length-1,m=910;j>=0;j--){a[j].ty=Math.min(a[j].ty,m);m=a[j].ty-62*z}
     a.forEach(({L,x,y,ty})=>{const l=i?1884-L.w:36,e=i?l-14:l+L.w+14;c.strokeStyle='#44515e';c.lineWidth=2.5;c.beginPath();c.moveTo(e,ty-11*z);c.lineTo(e+(i?-26:26),ty-11*z);c.lineTo(x,y);c.stroke();c.fillStyle='#44515e';c.beginPath();c.arc(x,y,6,0,7);c.fill();
       c.fillStyle='rgba(255,255,255,.9)';c.beginPath();c.roundRect(l-14,ty-40*z,L.w+28,56*z,10);c.fill();c.fillStyle=L.col;c.fillText(L.text,l,ty)})})}
-function show3(t){step3(t,v,o);spread(1);aim();R.render(S,cam);cx3.drawImage(R.domElement,0,0,1920,CH);callouts();spread(-1)}
+function show3(t){if(R.getContext().isContextLost())return;step3(t,v,o);spread(1);aim();R.render(S,cam);cx3.drawImage(R.domElement,0,0,1920,CH);callouts();spread(-1)}
 $('pull').oninput=e=>{pull=+e.target.value};$('home').onclick=()=>{yaw=pit=pull=0;$('pull').value=0};
 
 function update(){o=P.compute({...v});live.forEach(f=>f());say();graph();most()}
@@ -159,6 +159,6 @@ if(Q.includes('test')){ // used by the daily checker
   if(!still)new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting?out.delete(e.target):out.add(e.target)),{rootMargin:'80px'}).observe(cv),[drawB.c,motB.c].forEach(c=>new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting?out.delete(c):out.add(c)),{rootMargin:'80px'}).observe(c));
   let playing=!still&&!matchMedia('(prefers-reduced-motion: reduce)').matches,clock=1.7,last=0;
   const btn=$('play');btn.textContent=playing?'Pause':'Play';btn.onclick=()=>{playing=!playing;btn.textContent=playing?'Pause':'Play'};
-  const loop=ms=>{const dt=Math.min(.05,(ms-last)/1000);last=ms;if(playing)clock+=dt;frame(clock);if(!still)requestAnimationFrame(loop)};
+  let told=false;const loop=ms=>{if(!still)requestAnimationFrame(loop);const dt=Math.min(.05,(ms-last)/1000);last=ms;if(playing)clock+=dt;try{frame(clock)}catch(e){if(!told){told=true;setTimeout(()=>{throw e})}}};
   if(still)frame(clock);else requestAnimationFrame(loop);
 }

@@ -1,5 +1,6 @@
 // Film: why pulling one lamp out makes the other one brighter.
-window.FILM={title:'Why one lamp changes the other',
+window.FILM={/*world*/mood:'night',place:'lamps',
+title:'Why one lamp changes the other',
 build(k,u){const {PI}=u,s={};
  // the page's board twice on one stage: both lamps in, and lamp 2 pulled out
  k.set('plant',g=>{

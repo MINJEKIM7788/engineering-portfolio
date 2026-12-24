@@ -10,9 +10,9 @@ const setAuto=v=>{auto=v;$('auto').textContent='Autopilot: '+(v?'on':'off');$('a
 $('auto').onclick=()=>setAuto(!auto);
 $('go').onclick=()=>{if(s.over){s=start();step(s,1e-6);running=true}else running=!running;$('go').textContent=running?'Pause':'Continue'};
 // ---------- city ----------
-const cv=$('city'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true});R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;
+const cv=$('city'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true});R.debug.checkShaderErrors=false;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;R.toneMapping=THREE.ACESFilmicToneMapping;
 const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(30,2,.1,400),root=new THREE.Group();S.add(root);S.fog=new THREE.Fog('#0b0f15',60,130);
-{const e=new THREE.Scene();e.background=new THREE.Color('#5b6a7a');S.environment=new THREE.PMREMGenerator(R).fromScene(e,.04).texture}
+{const e=new THREE.Scene();e.background=new THREE.Color('#5b6a7a');const air=()=>{S.environment=new THREE.PMREMGenerator(R).fromScene(e,.04).texture};air();cv.addEventListener('webglcontextrestored',air)}
 {const c=new THREE.Mesh(new THREE.CylinderGeometry(11.6,11.8,.08,72),new THREE.MeshStandardMaterial({color:'#59636e',roughness:.95}));c.position.y=.02;c.receiveShadow=true;root.add(c)}
 const {k}=makeKit(root),sun=new THREE.DirectionalLight('#fff',2),sky=new THREE.HemisphereLight('#9fc3ea','#1b232c',.6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-26,right:26,top:26,bottom:-26,near:1,far:120});sun.shadow.normalBias=.06;S.add(sun,sky);
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
@@ -43,7 +43,7 @@ function draw3(dt){const w=cv.clientWidth,h=Math.max(300,Math.min(560,w*.5));if(
   districts.forEach((m,i)=>{const dark=s.over==='blackout'||i<s.shed;m.emissiveIntensity=dark?0:(1.5-1.25*lit);m.color.set(dark?'#3c444d':['#a9b4bf','#b9ab98','#93a7b8','#b0a3a0','#9db0a6'][i])});
   level.forEach((b,i)=>b.visible=s.charge/300>(i+.3)/5);ui.spill.forEach(b=>b.scale.set(.2+.8*s.out.hydro/250,1,1));
   lines.forEach(l=>{const p=power(l.n);l.q=(l.q+dt*Math.sign(p)*(.08+Math.abs(p)/700)*(Math.abs(p)>3)+1)%1;l.dots.forEach((d,i)=>{d.visible=Math.abs(p)>3;d.position.copy(l.c.getPoint((l.q+i/5)%1))})});
-  R.render(S,cam);tags.forEach(({n,d,p})=>{const v=p.clone().project(cam);d.style.left=Math.max(44,Math.min(w-44,(v.x+1)/2*w))+'px';d.style.top=Math.max(w<620?116:40,(1-v.y)/2*h)+'px';const t=fmt(power(n))+' MW';if(d.children[1].textContent!==t)d.children[1].textContent=t})}
+  if(!R.getContext().isContextLost())R.render(S,cam);tags.forEach(({n,d,p})=>{const v=p.clone().project(cam);d.style.left=Math.max(44,Math.min(w-44,(v.x+1)/2*w))+'px';d.style.top=Math.max(w<620?116:40,(1-v.y)/2*h)+'px';const t=fmt(power(n))+' MW';if(d.children[1].textContent!==t)d.children[1].textContent=t})}
 // ---------- charts ----------
 const strip=board('strip',300);
 function draw2(){strip.fit();const x0=44,x1=strip.w-10,X=t=>x0+(x1-x0)*t/DAY,Y=m=>14+150*(1000-m)/500,Z=f=>200+76*(61-Math.max(59,Math.min(61,f)))/2,b=strip;
@@ -62,4 +62,4 @@ function frame(dt){clock+=dt;advance(dt);draw3(dt);draw2();text()}
 if(testing||still){auto=true;running=true;for(let i=0;i<(still?1930:900);i++)advance(1/20);frame(0);
   const px=()=>{const c=document.createElement('canvas');c.width=80;c.height=40;const x=c.getContext('2d');x.drawImage(cv,0,0,80,40);return new Set(x.getImageData(0,0,80,40).data).size};
   report([['3D city is empty',()=>px()>40],['autopilot does not hold 60 Hz',()=>{const q=start();while(!q.over){autopilot(q,1/60);step(q,1/60)}return q.over==='done'&&score(q)>90}],['doing nothing should score low',()=>{const q=start();while(!q.over)step(q,1/60);return score(q)<40}]]);
-}else{let last=performance.now();const loop=ms=>{const dt=Math.min(.1,Math.max(0,(ms-last)/1000));last=ms;frame(calm&&!running?0:dt);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+}else{let last=performance.now();const loop=ms=>{requestAnimationFrame(loop);const dt=Math.min(.1,Math.max(0,(ms-last)/1000));last=ms;frame(calm&&!running?0:dt)};requestAnimationFrame(loop)}

@@ -11,5 +11,5 @@ button.tag3{pointer-events:auto;cursor:pointer;min-height:34px;padding:6px 11px;
 .plot{background:var(--panel)!important;border-radius:6px}label.sw{display:flex;gap:10px;align-items:center;font-weight:600;min-height:44px}label.sw input{width:22px;height:22px;accent-color:var(--hot);margin:0;flex:none}
 .legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;margin:10px 0}.legend span{display:flex;align-items:center;gap:7px}.legend i{width:22px;height:4px;border-radius:2px;background:var(--c)}
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 40px;margin-top:20px}.facts p{margin:.3em 0 0}.facts.four{grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr))}.hero canvas.plot{margin-top:14px}
-.stage3{background:#dfe8ef center/cover no-repeat}
+.stage3{background:#dfe8ef center/cover no-repeat}.wait3>canvas{opacity:0}.wait3 .tag3,.wait3 .hud{visibility:hidden!important}
 @media(max-width:860px){#top .stick{top:0;background:var(--sky);padding-bottom:10px;margin-bottom:-6px}.stick .say{font-size:17px;margin-top:10px}#top{padding-bottom:26px}.hero .legend{margin:-6px 0 0}.hero canvas.plot{margin:0}.show>.read{margin:0}}@media(max-width:560px){.tag3{font-size:13px;padding:3px 6px}button.tag3{min-height:30px;padding:4px 7px}}
