@@ -1,5 +1,6 @@
 // Film: how a turning disc makes an overcurrent relay trip faster when the fault is larger.
-window.FILM={title:'Why a bigger fault trips faster',
+window.FILM={/*world*/moods:{plant:'hall',gap:'lab',race:'hall'},place:'lamps',
+title:'Why a bigger fault trips faster',
 build(k,u){const {PI}=u,s={};
  k.set('plant',()=>{
   s.pg=u.page();s.plant=s.pg.build();
