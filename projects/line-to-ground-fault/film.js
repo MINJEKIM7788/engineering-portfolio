@@ -1,5 +1,6 @@
 // Film: what happens when one wire touches ground. Drawn by studio/film.js.
-window.FILM={title:'When one wire touches ground',
+window.FILM={/*world*/moods:{yard:'dusk',arrows:'night'},place:{yard:['town',{gain:.45}],arrows:'lamps'},
+title:'When one wire touches ground',
 build(k,u){const {PI,mix}=u,s={};
  k.set('yard',g=>{s.pg=u.page();const step=s.pg.build();
   // hide the page's own arc and current dots: the film draws moving ones
