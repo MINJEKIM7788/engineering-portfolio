@@ -1,5 +1,6 @@
 // Film: why a steam power plant has to throw heat away. The page's own plant is the main stage.
-window.FILM={title:'Why a power plant throws away heat',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',cond:'lamps',squeeze:'lamps'},
+title:'Why a power plant throws away heat',
 build(k,u){const {PI,mix,smooth,clamp}=u,s={};
  const fr=x=>x-Math.floor(x);
  // point at the fraction q of the length of a path
