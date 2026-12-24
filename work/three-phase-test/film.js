@@ -1,5 +1,6 @@
 // Film: why one busy phase pulls its own voltage down.
-window.FILM={title:'One busy phase',
+window.FILM={/*world*/mood:'lab',place:'lamps',
+title:'One busy phase',
 build(k,u){const {PI}=u,s={};
  // a point at distance fraction q along a path
  const along=(P,q)=>{const L=[];let T=0;for(let i=1;i<P.length;i++){const d=Math.hypot(P[i][0]-P[i-1][0],P[i][1]-P[i-1][1],P[i][2]-P[i-1][2]);L.push(d);T+=d}let e=q*T;for(let i=0;i<L.length;i++){if(e<=L[i]||i===L.length-1){const w=Math.min(1,e/L[i]);return P[i].map((c,j)=>c+(P[i+1][j]-c)*w)}e-=L[i]}};
