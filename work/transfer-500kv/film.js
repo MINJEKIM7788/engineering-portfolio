@@ -1,5 +1,6 @@
 // Film: why the loss of one line limits how much power a grid can carry.
-window.FILM={title:'The voltage cliff',
+window.FILM={/*world*/mood:'dusk',place:'hills',
+title:'The voltage cliff',
 build(k,u){const {PI}=u,s={};
  // stage 1: the page's model in three states: all lines, one city line lost, one middle line lost
  k.set('plant',g=>{s.M=[];
@@ -85,9 +86,6 @@ shots:[
   cam:[[4.2,4,12.9,.8,2.15,0,34],[3.4,4.05,12.9,.8,2.15,0,34],[2.6,4.1,12.9,.8,2.15,0,34]],
   act(s,f){s.go(0,f.T*1.5);s.bolt.show(false)},
   draw(h,f,s){
-   // dark backing behind the readouts; the camera also keeps the model below them
-   const c=h.ctx,b=c.createLinearGradient(60,0,700,0);b.addColorStop(0,'rgba(8,14,22,.72)');b.addColorStop(.75,'rgba(8,14,22,.66)');b.addColorStop(1,'rgba(8,14,22,0)');
-   c.save();c.globalAlpha=f.on(0,.4,.4);c.fillStyle=b;c.fillRect(60,80,640,400);c.restore();
    h.big(h.fmt(s.pg.o.Vb)+' kV','city voltage, one line lost',{on:0,off:.6,x:110,y:220,col:h.C.power});
    if(f.t<f.at[1]+1.6)h.big(h.fmt(s.pg.o.drop,2)+'%','voltage drop, limit 5%',{on:0,off:2.6,x:110,y:400,size:80,col:h.C.danger});
    else h.big('+'+h.fmt(s.pg.o.safe)+' MW','safe extra power, this outage',{on:1,off:1.6,x:110,y:400,size:80,col:h.C.good});
