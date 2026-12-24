@@ -1,0 +1,6 @@
+{
+ "id": "power-factor-correction",
+ "title": "Power factor correction with a capacitor bank",
+ "summary": "Motors draw reactive power as well as real power, and this makes the supply current larger. This page sizes a capacitor bank that supplies part of the reactive power next to the load.",
+ "area": "Power systems"
+}

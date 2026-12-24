@@ -54,5 +54,12 @@
   "summary": "An overcurrent relay watches the current in a power line and opens a breaker when the current is too high. This page shows how fault current, current transformer, pickup and time dial set the time before it trips.",
   "area": "Protection and faults",
   "date": "2026-12-23"
+ },
+ {
+  "id": "power-factor-correction",
+  "title": "Power factor correction with a capacitor bank",
+  "summary": "Motors draw reactive power as well as real power, and this makes the supply current larger. This page sizes a capacitor bank that supplies part of the reactive power next to the load.",
+  "area": "Power systems",
+  "date": "2026-12-24"
  }
 ]
