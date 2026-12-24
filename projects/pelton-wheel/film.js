@@ -1,5 +1,6 @@
 // Film: how a Pelton wheel works. Drawn by studio/film.js.
-window.FILM={title:'How a Pelton wheel works',
+window.FILM={/*world*/moods:{plant:'hall',mountain:'day',nozzle:'deep',bucket:'deep',lanes:'deep'},place:{plant:'hall'},
+title:'How a Pelton wheel works',
 build(k,u){const {PI,mix,smooth,clamp}=u,s={};
  // stage 1: the page's own machine
  k.set('plant',()=>{s.pg=u.page({ratio:2});s.plant=s.pg.build()});
@@ -50,7 +51,7 @@ build(k,u){const {PI,mix,smooth,clamp}=u,s={};
  s.spray=spray;return s},
 
 shots:[
- {say:['This is a Pelton wheel.','It turns falling water into electricity, using one very fast jet.'],show:'plant',size:5,fx:[['water',0,0]],
+ {say:['This is a {Pelton|pelt on} wheel.','It turns falling water into electricity, using one very fast jet.'],show:'plant',size:5,fx:[['water',0,0]],
   cam:[[6.2,2.8,8.2,-2,-.5,-1.2,36],[1.4,1.5,8.6,-2.3,-.6,-.6,36],[-3.6,.4,6.6,-1.4,-.9,0,34]],
   act(s,f){s.plant(f.T*1.35)},
   draw(h,f){h.title('The Pelton wheel','How one jet of water makes power')}},
