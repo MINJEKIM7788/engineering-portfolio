@@ -1,5 +1,6 @@
 // Film: why the average wind speed hides almost half of the energy in the wind.
-window.FILM={title:'What the average wind hides',
+window.FILM={/*world*/moods:{plant:'day',flow:'day',year:'studio'},place:{plant:'hills',flow:'hills',year:'lamps'},
+title:'What the average wind hides',
 build(k,u){const {PI}=u,s={};
  // the page's own mast, on a ground slab trimmed to just hold the anchors
  k.set('plant',g=>{s.pg=u.page();s.plant=s.pg.build();
