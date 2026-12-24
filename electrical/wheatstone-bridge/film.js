@@ -1,4 +1,5 @@
-window.FILM={title:'Reading a stretch you cannot see',
+window.FILM={/*world*/mood:'hall',place:'lamps',
+title:'Reading a stretch you cannot see',
 build(k,u){const {PI}=u,s={};
  // point at a fraction q (repeats every 1) along a chain of points
  const track=pts=>{const L=[0];for(let i=1;i<pts.length;i++)L.push(L[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]));
@@ -82,7 +83,7 @@ shots:[
    h.big(h.fmt(s.pg.v.F*s.a,1)+' kN','pull on the bar',{x:110,y:430,size:80,col:h.C.power});
    h.tag('2.5000 V',[-2.3,s.lv[0],0],{on:1,off:.6,dx:-60,dy:-110,col:h.C.water});
    h.tag(h.fmt(s.pg.v.Vs/2+s.pg.o.Vo/1000*s.a,4)+' V',[2.3,s.lv[1],0],{on:1,off:.6,dx:40,dy:-110,col:h.C.water});
-   h.note('Voltage rise drawn larger than real',{on:1,off:.6,x:110,y:110,align:'left',size:30,col:h.C.dim})}},
+   h.note('Voltage rise drawn larger than real',{on:1,off:.6,x:110,y:74,align:'left',size:30,col:h.C.dim})}},
  {say:['Glue the gauge across the bar, and it gets squeezed instead.'],show:'gauge',size:5,hold:.9,
   cam:[[-.8,1,11.4,0,-.25,0,34],[1.2,.8,10.6,.1,-.25,0,34]],
   act(s,f){s.stretch(.2*f.on(0,2,1),true,true)},
