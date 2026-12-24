@@ -1,5 +1,6 @@
 // Film: how a closed control cabinet gets rid of its heat without a fan.
-window.FILM={title:'How a sealed box stays cool',
+window.FILM={/*world*/mood:'hall',place:{panel:['hall',{big:2.5}],side:'lamps'},
+title:'How a sealed box stays cool',
 build(k,u){const {PI}=u,s={};
  const HOT='glow:#ff6a2e',WARM='glow:#ffc04a',COOL='glow:#4aa8ff';
  // a wavy line that travels away from its start: heat, not air
