@@ -13,6 +13,7 @@ A small network looks at a camera picture of a round gauge and reads the needle.
 | 5,000 new drawings | average error 3.3% of the scale |
 | The same, only when it is sure (92% of them) | average error 2.3% of the scale |
 | 16 real photos it never saw | 9 answered with an average error of 3.5%, 7 times "not sure" |
+| A second network, trained with harder drawings | 13 of the 16 photos answered, but with larger errors (average 4.0%, largest 7.8%). It was not used. |
 
 ## Files
 

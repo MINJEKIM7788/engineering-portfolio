@@ -1,0 +1,41 @@
+name: Ontario grid data
+
+# A safety net. My computer updates this site every day.
+# If it did not do that today, GitHub refreshes the Ontario grid page by itself.
+on:
+  schedule:
+    - cron: "40 0 * * *"        # 7:40 pm in Toronto in winter, 8:40 pm in summer
+  workflow_dispatch:            # the "Run workflow" button, for a test
+
+permissions:
+  contents: write
+
+concurrency: ontario-data
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TZ: America/Toronto
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: labs/ontario-grid      # only this folder, because the films are large
+      - name: Refresh the data
+        env:
+          BUTTON: ${{ github.event_name == 'workflow_dispatch' }}
+        run: |
+          if [ "$BUTTON" != true ] && [ "$(git log -1 --format=%cd --date=format-local:%F)" = "$(date +%F)" ]; then
+            echo "The site was already updated today."
+            exit 0
+          fi
+          python3 labs/ontario-grid/grid_data.py
+          if git diff --quiet; then
+            echo "There is no new data."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "Update Ontario grid data on GitHub"
+          git push

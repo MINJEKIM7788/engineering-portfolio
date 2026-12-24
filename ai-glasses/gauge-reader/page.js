@@ -35,7 +35,7 @@ shots.forEach(({o,im,f,e,low},i)=>{const g=document.createElement('figure'),t=nu
  const li=document.createElement('li'),link=(x,u)=>Object.assign(document.createElement('a'),{textContent:x,href:u});li.append(link(o.name,o.page),' by '+o.by+', ',o.ll?link(o.lic,o.ll):o.lic);$('p-c').append(li)});
 $('p-all').onclick=()=>{$('ph').querySelectorAll('[hidden]').forEach(g=>g.hidden=false);$('p-all').hidden=true};
 say($('p-say'),'It answered '+said.length+' of '+shots.length+'. The average error of these answers is '+fmt(avg,1)+'% of the scale. For the other '+(shots.length-said.length)+' photos it said "not sure".');
-$('p-t').innerHTML='<tr><th></th><th scope="col">First network</th><th scope="col">This network</th></tr>'+[['Photos answered',real.first.answered+' of 16',said.length+' of 16'],['Average error',fmt(real.first.mean,1)+'%',fmt(avg,1)+'%'],['Largest error',fmt(real.first.worst,1)+'%',fmt(Math.max(...said.map(s=>s.e)),1)+'%']].map(r=>'<tr><th scope="row">'+r[0]+'</th><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>').join('');
+$('p-t').innerHTML='<tr><th></th><th scope="col">This network</th><th scope="col">Second network</th></tr>'+[['Photos answered',said.length+' of 16',real.second.answered+' of 16'],['Average error',fmt(avg,1)+'%',fmt(real.second.mean,1)+'%'],['Largest error',fmt(Math.max(...said.map(s=>s.e)),1)+'%',fmt(real.second.worst,1)+'%']].map(r=>'<tr><th scope="row">'+r[0]+'</th><td>'+r[1]+'</td><td>'+r[2]+'</td></tr>').join('');
 
 // ---------- what each layer sees ----------
 const rgb=s=>{const c=document.createElement('canvas').getContext('2d');c.fillStyle=s;c.fillRect(0,0,1,1);return c.getImageData(0,0,1,1).data};

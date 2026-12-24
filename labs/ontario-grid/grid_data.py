@@ -9,23 +9,29 @@ import io
 import json
 import subprocess
 import sys
+import tempfile
+import time
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / "portfolio/labs/ontario-grid/data.js"
-CACHE = ROOT / "work/ieso"
+HOME = (ROOT / "portfolio").is_dir()                 # on my computer the page is in a folder below this script; on GitHub it is next to it
+OUT = ROOT / "portfolio/labs/ontario-grid/data.js" if HOME else ROOT / "data.js"
+CACHE = ROOT / "work/ieso" if HOME else Path(tempfile.gettempdir()) / "ieso"
 BASE = "https://reports-public.ieso.ca/public/"
 NS = "{http://www.ieso.ca/schema}"
 FUELS = ["NUCLEAR", "GAS", "HYDRO", "SOLAR", "WIND", "OTHER"]       # small sources go into OTHER
 
 
 def download(path):
-    r = subprocess.run(["/usr/bin/curl", "-sSf", "-m", "120", "--retry", "3", "--retry-all-errors", BASE + path], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
-    if r.returncode:
-        raise RuntimeError("IESO download failed: " + r.stderr.decode()[-200:])
-    return r.stdout
+    """One file. After a broken download it starts again with an empty file, so that no half is kept."""
+    for wait in (5, 30, 0):
+        r = subprocess.run(["/usr/bin/curl", "-sSf", "-m", "240", BASE + path], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+        if not r.returncode and r.stdout.strip() and (path[-4:] != ".xml" or r.stdout.rstrip()[-1:] == b">"):
+            return r.stdout
+        time.sleep(wait)
+    raise RuntimeError("IESO download failed: " + (r.stderr.decode()[-200:] or "the file is not complete"))
 
 
 def old_year(path):

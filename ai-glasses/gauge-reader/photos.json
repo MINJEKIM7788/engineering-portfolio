@@ -1,9 +1,5 @@
 {
- "first": {
-  "answered": 9,
-  "mean": 3.5,
-  "worst": 6.2
- },
+ "second":{"answered":13,"mean":4.0,"worst":7.8},
  "list": [
   {
    "f": "gauge-01.jpg",
