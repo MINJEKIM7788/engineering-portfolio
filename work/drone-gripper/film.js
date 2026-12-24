@@ -1,5 +1,6 @@
 // Film: why a drone must set its load down before the claws open.
-window.FILM={title:'Set it down, then let go',
+window.FILM={/*world*/moods:{plant:'day',claw:'studio'},place:{plant:'hills',claw:'lamps'},
+title:'Set it down, then let go',
 build(k,u){const {PI,mix,smooth}=u,s={};
  k.set('plant',g=>{s.pg=u.page();s.plant=s.pg.build();
   // two blocks on the landing pad, so the fingers have room under the ladder
