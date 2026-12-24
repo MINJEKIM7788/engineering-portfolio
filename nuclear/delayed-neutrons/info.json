@@ -1,0 +1,7 @@
+{
+ "id": "delayed-neutrons",
+ "title": "Why a reactor can be controlled: delayed neutrons",
+ "summary": "A small share of the neutrons in a reactor appears seconds late. This page shows how that small share slows the power rise enough for machines and people to act.",
+ "area": "Nuclear energy",
+ "base": "nuclear"
+}

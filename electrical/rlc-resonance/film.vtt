@@ -1,41 +1,41 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:02.675
+00:00:00.450 --> 00:00:02.785
 This circuit has a favorite frequency.
 
-00:00:02.895 --> 00:00:06.141
+00:00:03.025 --> 00:00:06.296
 Hit it, and the current jumps, with no extra voltage.
 
-00:00:07.391 --> 00:00:11.305
+00:00:07.596 --> 00:00:11.594
 The coil builds a magnetic field that fights fast changes in current.
 
-00:00:11.525 --> 00:00:15.340
+00:00:11.834 --> 00:00:15.525
 The capacitor fills with charge, and that holds back slow currents.
 
-00:00:16.190 --> 00:00:19.831
+00:00:16.425 --> 00:00:19.898
 At every moment, their voltages point in opposite directions.
 
-00:00:21.581 --> 00:00:24.398
+00:00:21.698 --> 00:00:24.592
 At 120 Hz, the capacitor wins.
 
-00:00:24.618 --> 00:00:28.975
+00:00:24.832 --> 00:00:29.219
 What is left, together with the resistor, holds the current to 0.80 A.
 
-00:00:29.825 --> 00:00:31.321
+00:00:30.119 --> 00:00:31.689
 Now raise the frequency.
 
-00:00:31.541 --> 00:00:36.504
+00:00:31.929 --> 00:00:36.966
 At about 152 Hz, they cancel, and the current climbs to 1.2 A.
 
-00:00:37.754 --> 00:00:39.787
+00:00:38.267 --> 00:00:40.344
 Go higher, and the coil takes over.
 
-00:00:40.007 --> 00:00:41.401
+00:00:40.584 --> 00:00:42.029
 The current drops again.
 
-00:00:42.852 --> 00:00:44.565
+00:00:43.529 --> 00:00:45.267
 That peak is called resonance.
 
-00:00:44.785 --> 00:00:47.460
+00:00:45.507 --> 00:00:48.269
 Only the resistor is left to limit the current.
 

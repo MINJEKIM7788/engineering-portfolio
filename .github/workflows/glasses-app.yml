@@ -1,0 +1,35 @@
+# Tests and builds the glasses app on GitHub after every change.
+name: Glasses app
+on:
+  push:
+    paths: ["ai-glasses/android-app/**", "ai-glasses/field-helper/cases.json", ".github/workflows/glasses-app.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: ai-glasses/android-app
+    steps:
+      - uses: actions/checkout@v7
+      - name: Use Java 21
+        run: echo "JAVA_HOME=$JAVA_HOME_21_X64" >> "$GITHUB_ENV"
+      - name: Test the rules
+        run: gradle :rules:test --console=plain
+      - name: Test the screens and take pictures
+        run: gradle :app:testDebugUnitTest --console=plain
+      - name: Build the app
+        run: gradle :app:assembleDebug --console=plain
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: field-helper
+          path: |
+            ai-glasses/android-app/app/build/outputs/apk/debug/*.apk
+            ai-glasses/android-app/app/build/pictures/*.png
+            ai-glasses/android-app/app/build/reports/tests/**

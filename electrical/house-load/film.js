@@ -1,5 +1,6 @@
 // Film: why one car charger can change the size of a house service.
-window.FILM={title:'Can this house charge a car?',
+window.FILM={/*world*/moods:{plant:'dusk',loads:'studio',breaker:'studio'},place:{plant:'town',loads:'lamps',breaker:'lamps'},
+title:'Can this house charge a car?',
 build(k,u){const {PI,mix,smooth,clamp}=u,s={};
  k.set('plant',g=>{s.pg=u.page();s.plant=s.pg.build()});
 

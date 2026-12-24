@@ -1,0 +1,7 @@
+{
+ "id": "v-curve",
+ "title": "Synchronous generator: field current and reactive power",
+ "summary": "A generator on a strong grid gets its real power from the turbine. This page shows how the field current sets the reactive power, the rotor angle and the stator current.",
+ "area": "Synchronous generators",
+ "base": "generators"
+}

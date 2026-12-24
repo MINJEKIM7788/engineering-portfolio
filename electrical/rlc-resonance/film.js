@@ -1,5 +1,6 @@
 // Film: why a series RLC circuit passes the most current at one frequency.
-window.FILM={title:'The frequency a circuit likes best',
+window.FILM={/*world*/mood:'deep',place:'lamps',
+title:'The frequency a circuit likes best',
 build(k,u){const {PI,smooth,clamp}=u,s={};
  // an arrow whose length and angle can change on each frame
  const arrow=(m,w)=>{const g=k.group(0,0,0),b=k.box(1,w,w,m,.5,0,0,g),c=k.cone(w*1.15,.004,.3,m,1,0,0,'x',g);

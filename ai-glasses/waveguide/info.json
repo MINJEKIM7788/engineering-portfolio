@@ -1,0 +1,7 @@
+{
+ "id": "waveguide",
+ "title": "See-through display: a picture carried inside glass",
+ "summary": "In AI glasses, a thin clear plate can carry a picture from a small projector to the eye. This page shows how total internal reflection keeps the light inside and what limits the width of the picture.",
+ "area": "AI glasses",
+ "base": "ai-glasses"
+}

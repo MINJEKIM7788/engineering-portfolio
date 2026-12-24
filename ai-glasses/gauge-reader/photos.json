@@ -1,0 +1,185 @@
+{
+ "first": {
+  "answered": 9,
+  "mean": 3.5,
+  "worst": 6.2
+ },
+ "list": [
+  {
+   "f": "gauge-01.jpg",
+   "t": 0,
+   "max": 6,
+   "u": "bar",
+   "by": "Mike Peel (www.mikepeel.net)",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:At_Paraty_2023_032.jpg",
+   "name": "At Paraty 2023 032"
+  },
+  {
+   "f": "gauge-02.jpg",
+   "t": 20.5,
+   "max": 25,
+   "u": "bar",
+   "by": "Eng.dilan86",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bar_gauge.jpg",
+   "name": "Bar gauge"
+  },
+  {
+   "f": "gauge-03.jpg",
+   "t": 3000,
+   "max": 4800,
+   "u": "kg",
+   "by": "Antti Leppänen",
+   "lic": "CC BY 4.0",
+   "ll": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gauges_Koskela_Senior_Centre.jpg",
+   "name": "Gauges Koskela Senior Centre"
+  },
+  {
+   "f": "gauge-04.jpg",
+   "t": 0,
+   "max": 1.6,
+   "u": "MPa",
+   "by": "Retired electrician",
+   "lic": "CC0",
+   "ll": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-09-30_%D0%92%D0%B5%D0%BB%D0%BE%D0%B1%D0%B0%D0%B9%D0%BA-%D0%91%D0%B5%D1%80%D0%B5%D0%B6%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F,_%D0%BC%D0%B0%D0%BD%D0%BE%D0%BC%D0%B5%D1%82%D1%80_01.jpg",
+   "name": "2026-09-30 Велобайк-Бережковская, манометр 01"
+  },
+  {
+   "f": "gauge-05.jpg",
+   "t": 14.4,
+   "max": 40,
+   "u": "kg/cm²",
+   "by": "Jörg Blobelt",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:19900419660NR_Dresden_Altstadt_Hygiene-Museum_Haustechnik.jpg",
+   "name": "19900419660NR Dresden Altstadt Hygiene-Museum Haustechnik"
+  },
+  {
+   "f": "gauge-06.jpg",
+   "t": 8.8,
+   "max": 40,
+   "u": "kg/cm²",
+   "by": "Jörg Blobelt",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:19900419660NR_Dresden_Altstadt_Hygiene-Museum_Haustechnik.jpg",
+   "name": "19900419660NR Dresden Altstadt Hygiene-Museum Haustechnik"
+  },
+  {
+   "f": "gauge-07.jpg",
+   "t": 7,
+   "max": 20,
+   "u": "kg/cm²",
+   "by": "S.J. de Waard",
+   "lic": "CC BY 2.5",
+   "ll": "https://creativecommons.org/licenses/by/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Jan_de_Sterke_Tilburg_(01).JPG",
+   "name": "Jan de Sterke Tilburg (01)"
+  },
+  {
+   "f": "gauge-08.jpg",
+   "t": 41,
+   "max": 100,
+   "u": "kg/cm²",
+   "by": "Mensch01",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Alles_auf_Null.jpg",
+   "name": "Alles auf Null"
+  },
+  {
+   "f": "gauge-09.jpg",
+   "t": 1.8,
+   "max": 10,
+   "u": "bar",
+   "by": "Solaris2006",
+   "lic": "CC BY-SA 3.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Anzeige_Luftdruck.jpg",
+   "name": "Anzeige Luftdruck"
+  },
+  {
+   "f": "gauge-10.jpg",
+   "t": 0,
+   "max": 16,
+   "u": "bar",
+   "by": "Cjp24",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Atlas_Copco_XAHS_347-pic4-Manometer.jpg",
+   "name": "Atlas Copco XAHS 347-pic4-Manometer"
+  },
+  {
+   "f": "gauge-11.jpg",
+   "t": 1.25,
+   "max": 6,
+   "u": "bar",
+   "by": "Édouard Hue",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cave_coop%C3%A9rative_des_c%C3%B4teaux_d%27Abeilhan-11.jpg",
+   "name": "Cave coopérative des côteaux d'Abeilhan-11"
+  },
+  {
+   "f": "gauge-12.jpg",
+   "t": 0.5,
+   "max": 60,
+   "u": "bar",
+   "by": "ADwarf",
+   "lic": "Public domain",
+   "ll": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Druck_Manometer.jpg",
+   "name": "Druck Manometer"
+  },
+  {
+   "f": "gauge-13.jpg",
+   "t": 0,
+   "max": 25,
+   "u": "kg/cm²",
+   "by": "Pethrus",
+   "lic": "CC BY-SA 3.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fr_Maison_Berg%C3%A8s_Manom%C3%A8tre_Joya.JPG",
+   "name": "Fr Maison Bergès Manomètre Joya"
+  },
+  {
+   "f": "gauge-14.jpg",
+   "t": 0,
+   "max": 4000,
+   "u": "psi",
+   "by": "Hey Paul",
+   "lic": "CC BY 2.0",
+   "ll": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gauge.jpg",
+   "name": "Gauge"
+  },
+  {
+   "f": "gauge-15.jpg",
+   "t": 0,
+   "max": 16,
+   "u": "bar",
+   "by": "Momcilo Stokanovic",
+   "lic": "CC BY-SA 4.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Manometar_photo_Momcilo_Stokanovic.jpg",
+   "name": "Manometar photo Momcilo Stokanovic"
+  },
+  {
+   "f": "gauge-16.jpg",
+   "t": 1.5,
+   "max": 1.6,
+   "u": "bar",
+   "by": "Ra Boe",
+   "lic": "CC BY-SA 3.0",
+   "ll": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:HBX_Hannover_20_(RaBoe).jpg",
+   "name": "HBX Hannover 20 (RaBoe)"
+  }
+ ]
+}

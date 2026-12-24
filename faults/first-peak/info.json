@@ -1,0 +1,7 @@
+{
+ "id": "first-peak",
+ "title": "The first peak of a fault current",
+ "summary": "When a short circuit starts, the current can swing far above its steady value for the first few cycles. This page shows how the X/R ratio and the switching moment set that first peak, and how much of the extra is left when a breaker opens.",
+ "area": "Bus faults and fault currents",
+ "base": "faults"
+}

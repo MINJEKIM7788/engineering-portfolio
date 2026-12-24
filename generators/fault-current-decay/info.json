@@ -1,0 +1,7 @@
+{
+ "id": "fault-current-decay",
+ "title": "Generator short circuit: three stages of current",
+ "summary": "When the terminals of a running generator are shorted, the current jumps to several times its rated value and then falls. This page shows how three reactances and two time constants shape that fall.",
+ "area": "Synchronous generators",
+ "base": "generators"
+}

@@ -1,0 +1,72 @@
+[
+ {
+  "name": "The whole job, with the hidden heater",
+  "actions": ["read2", "stop", "open", "lock", "start", "outlet", "test", "openHeat", "lockHeat", "test", "outlet"],
+  "step": "safe"
+ },
+ {
+  "name": "Reading Pump 3 is not enough",
+  "actions": ["read3", "stop", "open", "lock"],
+  "step": "find"
+ },
+ {
+  "name": "Zero volts with the main switch still on",
+  "actions": ["read2", "stop", "openHeat", "lockHeat", "outlet", "test"],
+  "step": "open"
+ },
+ {
+  "name": "The meter was never checked",
+  "actions": ["read2", "stop", "open", "lock", "start", "openHeat", "lockHeat", "test"],
+  "step": "prove"
+ },
+ {
+  "name": "The meter was not checked again",
+  "actions": ["read2", "stop", "open", "lock", "start", "outlet", "openHeat", "lockHeat", "test"],
+  "step": "again"
+ },
+ {
+  "name": "No lock on the main switch",
+  "actions": ["read2", "stop", "open", "start", "outlet", "openHeat", "lockHeat", "test", "outlet"],
+  "step": "lock"
+ },
+ {
+  "name": "No lock on breaker 14",
+  "actions": ["read2", "stop", "open", "lock", "start", "outlet", "openHeat", "test", "outlet"],
+  "step": "lockHeat"
+ },
+ {
+  "name": "Nobody tried to start it",
+  "actions": ["read2", "stop", "open", "lock", "outlet", "openHeat", "lockHeat", "test", "outlet"],
+  "step": "try"
+ },
+ {
+  "name": "A lock on a switch that is on",
+  "actions": ["read2", "stop", "lock"],
+  "step": "open"
+ },
+ {
+  "name": "The lock is removed after the end",
+  "actions": ["read2", "stop", "open", "lock", "start", "outlet", "test", "openHeat", "lockHeat", "test", "outlet", "unlock"],
+  "step": "lock"
+ },
+ {
+  "name": "The lock stops a wrong hand",
+  "actions": ["read2", "stop", "open", "lock", "start", "outlet", "test", "openHeat", "lockHeat", "test", "outlet", "close", "closeHeat"],
+  "step": "safe"
+ },
+ {
+  "name": "The main switch is opened while the pump runs",
+  "actions": ["read2", "open"],
+  "step": "lock"
+ },
+ {
+  "name": "The breaker is switched on again",
+  "actions": ["read2", "stop", "open", "lock", "start", "outlet", "openHeat", "test", "closeHeat", "test"],
+  "step": "openHeat"
+ },
+ {
+  "name": "Everything is right, but in another order",
+  "actions": ["openHeat", "lockHeat", "stop", "open", "lock", "start", "outlet", "read2", "test", "outlet"],
+  "step": "safe"
+ }
+]

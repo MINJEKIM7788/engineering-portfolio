@@ -1,0 +1,7 @@
+{
+ "id": "bus-fault",
+ "title": "Bus fault: current from the grid and a generator",
+ "summary": "A three-phase fault on a substation bus is fed from two sides at once. This page shows how much current comes through the transformer, how much comes from a local generator, and what the total is.",
+ "area": "Bus faults and fault currents",
+ "base": "faults"
+}

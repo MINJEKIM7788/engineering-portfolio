@@ -1,0 +1,7 @@
+{
+ "id": "fission-to-grid",
+ "title": "Nuclear power unit: from fission to the grid",
+ "summary": "Splitting uranium makes heat, heat makes steam, and steam turns a generator. This page shows how much uranium fuel is used, how much power reaches the grid and how much heat goes to the lake.",
+ "area": "Nuclear energy",
+ "base": "nuclear"
+}

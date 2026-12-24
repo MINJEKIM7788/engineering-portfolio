@@ -1,0 +1,21 @@
+/* The older tools in labs. Their screens stay dark, like in a real control room. The page around them follows page.css. */
+.tag{font-size:15px;color:var(--mut)}.sky>p.tag,.sky .stick>.tag{color:inherit}
+canvas{background:#0b0f15;touch-action:pan-y}#top canvas{margin-top:0}
+main.band>h2{margin-top:46px}main.band>:first-child{margin-top:0}main h2{font-size:clamp(24px,3vw,32px)}
+.stage{position:relative;margin-top:16px!important}.stage canvas{cursor:grab}
+.hud{position:absolute;left:14px;top:12px;display:flex;gap:10px;flex-wrap:wrap;pointer-events:none;color:#e9edf2}.hud div{background:rgba(11,15,21,.86);border-radius:5px;padding:6px 14px}.hud span{display:block;font-size:14px;color:#aebccb}.hud b{font-size:22px;font-variant-numeric:tabular-nums}
+.pin{position:absolute;transform:translate(-50%,-100%);background:rgba(11,15,21,.86);color:#e9edf2;border-radius:5px;padding:3px 9px;font-size:14px;line-height:1.35;text-align:center;pointer-events:none;white-space:nowrap}.pin i{display:block;font-style:normal;color:#aebccb}.pin b{font-variant-numeric:tabular-nums}
+.msg{margin:12px 0 0;font-weight:600;font-size:19px;line-height:1.35;min-height:1.4em;max-width:none}
+.lab{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:16px;align-items:start}.panel{background:var(--panel);padding:16px 20px 18px;border-radius:6px}.panel button{margin:10px 6px 0 0}
+.panel .ctl:first-child{margin-top:0}.out{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:9px 0}.out b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}#go,#start{background:var(--hot);border-color:var(--hot);color:light-dark(#fff,#0a1a2c)}
+.plc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;margin-top:18px}
+.steps,.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:0 44px;align-items:start}.gallery{gap:30px 44px;margin-top:46px}main.band>.gallery:first-child{margin-top:0}.gallery h2{margin-top:0}
+#facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px 28px;margin-top:20px}#facts b{font:700 34px/1.1 "Barlow Semi Condensed",Barlow,sans-serif;display:block}#facts .tag{color:inherit}
+#pick{display:flex;flex-wrap:wrap;gap:10px;margin-block:14px}#pick button{margin:0!important}
+.tests{list-style:none;padding:0;margin-block:10px 0;max-width:1240px}.tests li{border-top:1px solid var(--line);padding:9px 0;margin:0}.tests .ok{color:var(--good);font-weight:600}.tests .no{color:var(--hot);font-weight:600}
+table.data{width:auto;font-variant-numeric:tabular-nums;font-size:16px}table.data th,table.data td{padding:7px 20px 7px 0;text-align:right;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}summary::before{content:"+";width:1.1em}details[open] summary::before{content:"−"}
+.tip{position:fixed;z-index:9;pointer-events:none;background:#0c2036;color:#fff;border-radius:5px;padding:8px 12px;font-size:15px;line-height:1.45;font-variant-numeric:tabular-nums;white-space:pre;display:none}
+@media(max-width:860px){.lab,.plc{grid-template-columns:minmax(0,1fr);gap:16px}.hud{left:8px;top:8px;gap:6px}.hud div{padding:4px 10px}.hud b{font-size:18px}.pin{font-size:13px;padding:2px 6px}#top .stick{top:0;background:var(--sky);padding-bottom:10px}}
+@media(max-width:860px) and (min-height:600px){.stage{position:sticky;top:0;z-index:3;background:var(--sky);padding-bottom:10px}}

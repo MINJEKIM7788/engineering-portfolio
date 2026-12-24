@@ -87,7 +87,7 @@ $('wave').onchange = e => { s.wave = e.target.value; sync(); sound() };
 $('filter').onchange = e => { s.filter = e.target.checked; sync(); sound() };
 for (const k of ['tone', 'rate']) $(k).oninput = e => { if (sliding) { stopSlide(); buttons() } s[k] = +e.target.value; sync(); retune() };
 document.addEventListener('visibilitychange', () => { if (document.hidden && playing) { stopSlide(); playing = null; sound(); buttons() } });
-addEventListener('resize', () => { drawTime(); drawSpec() }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', sync); document.fonts?.ready.then(sync);
+addEventListener('resize', () => { drawTime(); drawSpec() }); matchMedia('(prefers-color-scheme: dark)').addEventListener('change', sync); addEventListener('look', sync); document.fonts?.ready.then(sync);
 
 if (Q.includes('hero')) { document.body.append($('time')); [...document.body.children].forEach(e => { if (e !== $('time') && e !== probe) e.style.display = 'none' }) }
 sync(); drawWheels(.3);

@@ -1,0 +1,7 @@
+{
+ "id": "outdoor-contrast",
+ "title": "AI glasses outdoors: can you read the text?",
+ "summary": "A see-through display adds light on top of the real scene. This page shows how background light, lens darkness and display brightness decide whether the text can be read.",
+ "area": "AI glasses",
+ "base": "ai-glasses"
+}

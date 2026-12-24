@@ -1,0 +1,7 @@
+{
+ "id": "camera-range",
+ "title": "Can camera glasses read a nameplate?",
+ "summary": "A camera in a pair of glasses looks at the metal nameplate on a motor. This page shows how many pixels each letter gets, and how far a head turn smears the letters.",
+ "area": "AI glasses",
+ "base": "ai-glasses"
+}

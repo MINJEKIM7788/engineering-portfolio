@@ -1,0 +1,7 @@
+{
+ "id": "symmetrical-components",
+ "title": "Symmetrical components: three uneven currents as three simple sets",
+ "summary": "Any uneven set of three currents is the sum of a positive, a negative and a zero sequence set. This page splits three phase currents into those sets and shows what each one means for a power system.",
+ "area": "Bus faults and fault currents",
+ "base": "faults"
+}

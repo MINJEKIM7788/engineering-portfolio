@@ -1,44 +1,44 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:02.917
+00:00:00.450 --> 00:00:02.983
 One car charger can be too much for a house.
 
-00:00:03.137 --> 00:00:05.164
+00:00:03.223 --> 00:00:05.297
 How much current must these wires carry?
 
-00:00:06.014 --> 00:00:10.087
+00:00:06.196 --> 00:00:10.321
 Stack every load at full size, and you get 46.6 kW.
 
-00:00:10.307 --> 00:00:12.217
+00:00:10.561 --> 00:00:12.391
 A home almost never does that.
 
-00:00:13.067 --> 00:00:15.399
+00:00:13.291 --> 00:00:15.631
 The stove and the other loads count for less.
 
-00:00:15.619 --> 00:00:17.483
+00:00:15.871 --> 00:00:17.736
 Cooling and the car count in full.
 
-00:00:17.703 --> 00:00:20.579
+00:00:17.976 --> 00:00:20.859
 The total is 31.15 kW.
 
-00:00:21.429 --> 00:00:25.278
+00:00:21.759 --> 00:00:25.671
 At 240 V, that is about 130 A.
 
-00:00:26.728 --> 00:00:29.217
+00:00:27.171 --> 00:00:29.769
 Now send that through a 100 A breaker.
 
-00:00:29.437 --> 00:00:32.658
+00:00:30.009 --> 00:00:33.289
 The extra current heats a metal strip until it bends.
 
-00:00:32.878 --> 00:00:35.194
+00:00:33.529 --> 00:00:35.873
 The catch lets go, and the house goes dark.
 
-00:00:36.444 --> 00:00:40.140
+00:00:37.174 --> 00:00:40.913
 Without the car, the loads fall below the 24 kW minimum.
 
-00:00:40.360 --> 00:00:42.194
+00:00:41.153 --> 00:00:42.987
 Then 100 A is enough.
 
-00:00:43.445 --> 00:00:45.598
+00:00:44.288 --> 00:00:46.451
 Add up the loads before you add the car.
 

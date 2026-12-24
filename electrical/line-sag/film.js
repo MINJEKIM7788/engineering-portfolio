@@ -1,5 +1,6 @@
 // Film: why an overhead line must sag. Pull along a sloping wire has a small upward part, and that part carries the weight.
-window.FILM={title:'Why power lines sag',
+window.FILM={/*world*/mood:'day',place:'hills',
+title:'Why power lines sag',
 build(k,u){const {PI}=u,s={};
  // arrow that starts at a point and can change its length and direction
  const arrow=(m,r,p)=>{const g=k.group(0,0,0,p),a=k.group(0,0,0,g),b=k.group(0,0,0,g),hl=r*5;
@@ -9,7 +10,7 @@ build(k,u){const {PI}=u,s={};
  k.set('line',()=>{s.pg=u.page();s.plant=s.pg.build()});
  // one wire between two supports, with the forces on it
  k.set('wire',()=>{
-  k.box(9.4,.14,3.4,'green',0,-1.87,-.4);
+  k.box(9.4,.14,3.4,'grass',0,-1.87,-.4);
   for(const x of [-3,3]){
    const w=y=>.34-.22*(y+1.8)/3.9,c=[[1,1],[1,-1],[-1,-1],[-1,1]],P=(q,y)=>[x+q[0]*w(y),y,-1.05+q[1]*w(y)];
    const lev=[-1.8,-1.05,-.35,.3,.9,1.45,2.0];

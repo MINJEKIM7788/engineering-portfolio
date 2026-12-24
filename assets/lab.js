@@ -1,7 +1,7 @@
 // Small helpers shared by the lab pages: sharp canvases, text, colours and the page test.
 export const C={bg:'#0b0f15',panel:'#18202a',line:'#2b3644',ink:'#e9edf2',dim:'#9dabbb',accent:'#ffb44a',blue:'#338ced',orange:'#e76624',aqua:'#00a888',yellow:'#d28e05',magenta:'#e24d8b',green:'#0aac23',good:'#0aac23',warn:'#fbb315',bad:'#dc3c3d'};
 export const $=id=>document.getElementById(id);
-export const fmt=(x,d=0)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}):'none';
+export const fmt=(x,d=0)=>Number.isFinite(x)?x.toLocaleString('en-CA',{minimumFractionDigits:d,maximumFractionDigits:d}).replace(/^-(0(\.0+)?)$/,'$1'):'none';
 export const errors=[];
 addEventListener('error',e=>errors.push(e.message));
 export const testing=location.search.includes('test'),still=location.search.includes('shot');

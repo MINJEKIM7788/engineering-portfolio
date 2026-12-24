@@ -1,0 +1,5 @@
+/* Topic pages: generators, faults, nuclear, ai-glasses, jobs. Colours and type come from page.css. */
+#top{padding-block:clamp(26px,3.6vw,50px)}#top h1{font-size:clamp(38px,5.4vw,66px);margin-block:0}
+.forms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:26px 34px;margin-top:20px}.forms div{display:grid;gap:8px;align-content:end}.forms .tex{font-size:20px;overflow-x:auto;overflow-y:hidden;padding-block:3px}.forms small{font-size:16px;color:var(--mut)}.sky .forms small,.sky .best small{color:inherit}
+dl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:0 36px;margin:14px 0 0}dl>div{border-top:1px solid var(--line);padding:11px 0}dt{font-weight:600;font-size:18px}dd{margin:2px 0 0}
+.sky dl>div{border-color:color-mix(in srgb,currentColor 25%,transparent)}

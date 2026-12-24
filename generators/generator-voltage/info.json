@@ -1,0 +1,7 @@
+{
+ "id": "generator-voltage",
+ "title": "Synchronous generator: turning magnet to three-phase voltage",
+ "summary": "A magnet turns inside a ring of coils and makes a voltage in each one. This page shows how speed and poles set the frequency, and how turns, flux and winding factor help set the voltage.",
+ "area": "Synchronous generators",
+ "base": "generators"
+}

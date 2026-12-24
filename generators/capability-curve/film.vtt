@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.173
+Push this generator too hard, and something inside gets too hot.
+
+00:00:04.413 --> 00:00:05.691
+What gets there first?
+
+00:00:07.090 --> 00:00:10.439
+The stator winding stays still and carries the output current.
+
+00:00:10.680 --> 00:00:14.208
+The field winding spins, and turns the rotor into a magnet.
+
+00:00:15.507 --> 00:00:17.089
+Real power does the work.
+
+00:00:17.329 --> 00:00:19.808
+Reactive power supports the grid voltage.
+
+00:00:20.048 --> 00:00:22.456
+Here, both windings are below their limits.
+
+00:00:23.956 --> 00:00:25.820
+Now supply more reactive power.
+
+00:00:26.060 --> 00:00:30.435
+The field winding hits its limit first, with the stator at 96 %.
+
+00:00:32.235 --> 00:00:35.472
+Absorb reactive power instead, and the field gets weak.
+
+00:00:35.712 --> 00:00:38.601
+The rotor runs cooler, but it swings too far ahead.
+
+00:00:40.501 --> 00:00:42.998
+Together, the limits draw a safe area.
+
+00:00:43.238 --> 00:00:47.647
+The field sets the right edge, the stator the top, and the rotor angle the left.
+
+00:00:49.247 --> 00:00:52.255
+What overheats first depends on the power you ask for.
+

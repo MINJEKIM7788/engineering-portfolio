@@ -1,0 +1,7 @@
+{
+ "id": "decay-heat",
+ "title": "Decay heat: cooling a reactor after shutdown",
+ "summary": "A reactor that is switched off still makes heat. This page shows how much heat is left, how slowly it fades, and how much water it could boil away.",
+ "area": "Nuclear energy",
+ "base": "nuclear"
+}

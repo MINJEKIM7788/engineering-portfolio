@@ -120,6 +120,8 @@ function spread(sign){if(!pull)return;parts.forEach(q=>{q.c.position.addScaledVe
 const sun=new THREE.DirectionalLight('#fff',2.2);sun.position.copy(mid).add(new THREE.Vector3(size*.5,size*1.1,size*.7));sun.target.position.copy(mid);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.radius=6;sun.shadow.normalBias=size*.002;Object.assign(sun.shadow.camera,{left:-size*.8,right:size*.8,top:size*.8,bottom:-size*.8,near:size*.05,far:size*3});S.add(sun,sun.target);
 const floor=new THREE.Mesh(new THREE.PlaneGeometry(size*30,size*30),new THREE.ShadowMaterial({opacity:.22}));floor.rotation.x=-Math.PI/2;floor.position.y=bb.min.y-size*.002;floor.receiveShadow=true;S.add(floor);
 let held=null;cv.style.touchAction='pan-y';cv.addEventListener('pointerdown',e=>{held=[e.clientX,e.clientY,yaw,pit];cv.setPointerCapture(e.pointerId)});cv.addEventListener('pointermove',e=>{if(held){yaw=held[2]-(e.clientX-held[0])*.008;pit=held[3]+(e.clientY-held[1])*.006}});cv.addEventListener('pointerup',()=>held=null);cv.addEventListener('pointercancel',()=>held=null);
+{const hint=$('hint'),off=()=>hint?.classList.add('off');cv.addEventListener('pointerdown',off,{once:true});setTimeout(off,8000);
+ cv.addEventListener('keydown',e=>{const d={ArrowLeft:[.12,0],ArrowRight:[-.12,0],ArrowUp:[0,.08],ArrowDown:[0,-.08]}[e.key];if(!d)return;e.preventDefault();yaw+=d[0];pit+=d[1];off()})}
 const keys=[];
 function badges(){const c=cx3,q=new THREE.Vector3();let n=0;c.textAlign='center';c.font='700 62px Barlow,sans-serif';calls.forEach(L=>{if(!L.text)return;L.g.getWorldPosition(q).project(cam);const x=(q.x+1)*960,y=(1-q.y)*CH/2;n++;c.fillStyle='#1c2733';c.beginPath();c.arc(x,y,48,0,7);c.fill();c.strokeStyle='#fff';c.lineWidth=6;c.stroke();c.fillStyle='#fff';c.fillText(n,x,y+22);
   if(!keys[n-1])$('keys').append(keys[n-1]=el('li'));if(keys[n-1].textContent!==L.text)keys[n-1].textContent=L.text});c.textAlign='left'}
@@ -136,6 +138,9 @@ function update(){o=P.compute({...v});live.forEach(f=>f());say();graph();most()}
 const out=new Set();function frame(t){if(!out.has(cv))show3(t);if(!out.has(drawB.c))paint(drawB,P.draw,t);if(!out.has(motB.c))paint(motB,P.move,t)}
 update();
 renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true}],throwOnError:false});
+// A long formula gets smaller until it fits its box. KaTeX uses 1.21em; below 65% of that the box scrolls.
+const fitMath=()=>document.querySelectorAll('.step .katex-display').forEach(d=>{const k=d.firstElementChild;k.style.fontSize='';const r=d.clientWidth/d.scrollWidth;if(r<1)k.style.fontSize=Math.max(.65,r*.98)*1.21+'em'});
+fitMath();document.fonts.ready.then(fitMath);addEventListener('resize',fitMath);
 
 if(Q.includes('test')){ // used by the daily checker
   try{const look=c=>{const t=document.createElement('canvas');t.width=240;t.height=140;const x=t.getContext('2d',{willReadFrequently:true});x.drawImage(c,0,0,240,140);const d=x.getImageData(0,0,240,140).data;let h=0,n=0;for(let i=0;i<d.length;i+=4){h=(h*31+d[i]+d[i+1]*3+d[i+2]*7)%1000000007;if(Math.abs(d[i]-d[0])+Math.abs(d[i+1]-d[1])+Math.abs(d[i+2]-d[2])>40)n++}return [n,h]};

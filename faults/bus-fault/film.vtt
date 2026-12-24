@@ -1,0 +1,32 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:05.411
+This metal bar is called a bus. Lines, transformers and generators all meet here.
+
+00:00:06.811 --> 00:00:11.041
+On a normal day, the current that comes in equals the current that goes out.
+
+00:00:12.541 --> 00:00:15.912
+Then an insulator breaks, and all three phases short together.
+
+00:00:16.152 --> 00:00:21.139
+The grid pours in 12.6 thousand amperes, and the generator adds 3.2.
+
+00:00:22.340 --> 00:00:27.877
+The first peak is far higher, about 41,000 amperes, and the bars push each other apart.
+
+00:00:29.278 --> 00:00:34.060
+Ring sensors on every circuit send their readings to one relay, and it adds them up.
+
+00:00:34.301 --> 00:00:37.466
+The sum is not zero, so the fault must be on the bus.
+
+00:00:38.566 --> 00:00:40.539
+It opens every breaker at once.
+
+00:00:40.779 --> 00:00:43.752
+After 67 milliseconds, the bus is dead.
+
+00:00:45.652 --> 00:00:49.494
+What goes in must come out. That simple rule protects the whole station.
+

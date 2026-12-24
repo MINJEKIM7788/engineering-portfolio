@@ -1,0 +1,7 @@
+{
+ "id": "xenon",
+ "title": "Xenon after a reactor shutdown: why a restart may have to wait",
+ "summary": "After a shutdown, a gas called xenon-135 builds up in the fuel and absorbs the neutrons a reactor needs. This page shows how high the xenon climbs and when a restart is possible.",
+ "area": "Nuclear energy",
+ "base": "nuclear"
+}

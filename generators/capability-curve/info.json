@@ -1,0 +1,7 @@
+{
+ "id": "capability-curve",
+ "title": "Generator capability curve: which part gets too hot first",
+ "summary": "A generator gives real power, which does work, and reactive power, which supports the grid voltage. This page shows how much of both it can give before a winding gets too hot or the rotor angle gets too large.",
+ "area": "Synchronous generators",
+ "base": "generators"
+}

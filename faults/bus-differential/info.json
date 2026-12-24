@@ -1,0 +1,7 @@
+{
+ "id": "bus-differential",
+ "title": "Bus differential protection (87B)",
+ "summary": "A relay adds all the currents at a busbar. On a healthy bus they add up to zero, so a clear leftover means that current is escaping into a fault.",
+ "area": "Bus faults and fault currents",
+ "base": "faults"
+}
