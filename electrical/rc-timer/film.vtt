@@ -1,41 +1,41 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:04.308
+00:00:00.450 --> 00:00:04.518
 Flip this switch, and the light waits almost three seconds before it comes on.
 
-00:00:04.527 --> 00:00:07.161
+00:00:04.758 --> 00:00:07.473
 There is no clock in here, so what is counting?
 
-00:00:08.012 --> 00:00:09.905
+00:00:08.373 --> 00:00:10.302
 This blue can is a capacitor.
 
-00:00:10.125 --> 00:00:13.030
+00:00:10.542 --> 00:00:13.489
 It stores charge, and the resistor lets it in slowly.
 
-00:00:14.480 --> 00:00:17.430
+00:00:14.989 --> 00:00:18.026
 At first it is empty, so the flow is strongest.
 
-00:00:17.650 --> 00:00:21.140
+00:00:18.266 --> 00:00:21.868
 As charge builds up, it pushes back, and the flow gets weaker.
 
-00:00:22.390 --> 00:00:24.146
+00:00:23.168 --> 00:00:24.926
 A chip watches the voltage.
 
-00:00:24.366 --> 00:00:27.089
+00:00:25.166 --> 00:00:28.010
 At 6.3 V, it turns on the light.
 
-00:00:28.239 --> 00:00:32.678
+00:00:29.210 --> 00:00:33.689
 If the flow stayed strong, the light would come on in 1.54 s.
 
-00:00:32.898 --> 00:00:35.984
+00:00:33.929 --> 00:00:37.094
 But it fades, so the wait is 2.65 s.
 
-00:00:37.234 --> 00:00:40.045
+00:00:38.394 --> 00:00:41.265
 Double the resistor, and the flow is half as strong.
 
-00:00:40.265 --> 00:00:41.605
+00:00:41.505 --> 00:00:42.845
 The wait doubles too.
 
-00:00:43.155 --> 00:00:45.563
+00:00:44.445 --> 00:00:46.919
 The resistor and capacitor set the wait.
 

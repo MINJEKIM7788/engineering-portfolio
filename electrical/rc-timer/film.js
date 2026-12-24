@@ -1,5 +1,6 @@
 // Film: how a resistor and a capacitor make a time delay.
-window.FILM={title:'A delay without a clock',
+window.FILM={/*world*/mood:'night',place:'lamps',
+title:'A delay without a clock',
 build(k,u){const {PI,clamp}=u,s={tau:2.2,td:-2.2*Math.log(.3)};
  // the page's own model. Five model seconds are four time constants, so one model second is 1.76 real seconds
  k.set('plant',()=>{s.pg=u.page();s.plant=s.pg.build();s.led=k.light(2.89,1,.95,'#ff4a30')});
