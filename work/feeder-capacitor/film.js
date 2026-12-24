@@ -1,5 +1,6 @@
 // Film: where a capacitor helps a long power line the most.
-window.FILM={title:'The best spot for a capacitor',
+window.FILM={/*world*/moods:{plant:'dusk',bare:'dusk',map:'dusk',wire:'lab'},place:{plant:'hills',bare:'hills',map:'hills',wire:'lamps'},
+title:'The best spot for a capacitor',
 build(k,u){const {PI,mix,clamp}=u,s={};
  const Q=4.2*Math.tan(Math.acos(.82)),q=1.8,B=7/121;s.Q=Q;s.q=q;
  // power saved in kW for a position from 0 to 1, the same formula as the page
