@@ -1,5 +1,6 @@
 // Film: why the current in a buck converter never stops. Drawn by studio/film.js.
-window.FILM={title:'Why the current never stops',
+window.FILM={/*world*/mood:'lab',place:'lamps',
+title:'Why the current never stops',
 build(k,u){const {PI,smooth,clamp}=u,s={RAD:PI/180};
  k.set('board',()=>{s.pg=u.page();s.plant=s.pg.build()});
  // the same converter as a circuit, with the core of the coil cut open
