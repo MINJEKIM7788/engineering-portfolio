@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.190
+This steel bar is stretching, but you cannot see it.
+
+00:00:03.410 --> 00:00:04.791
+So how do we measure it?
+
+00:00:05.641 --> 00:00:08.268
+We glue a thin metal track onto the bar.
+
+00:00:08.488 --> 00:00:11.377
+When the bar stretches, the track gets longer and thinner.
+
+00:00:11.598 --> 00:00:13.718
+Then it is harder for current to pass.
+
+00:00:14.568 --> 00:00:19.750
+But its resistance barely moves, from 350 to 350.3 ohms.
+
+00:00:21.000 --> 00:00:23.549
+So we split the current into two matching paths.
+
+00:00:23.769 --> 00:00:28.175
+With no pull, both middle points have the same voltage, and the meter reads zero.
+
+00:00:29.025 --> 00:00:29.975
+Now we pull.
+
+00:00:30.195 --> 00:00:35.948
+The gauge resists more, its voltage rises, and the meter shows 1.09 millivolts.
+
+00:00:37.399 --> 00:00:40.644
+Glue the gauge across the bar, and it gets squeezed instead.
+
+00:00:42.394 --> 00:00:45.429
+A stretch you cannot see becomes a force you can read.
+
