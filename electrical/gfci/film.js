@@ -1,4 +1,5 @@
-window.FILM={title:'The current that goes missing',
+window.FILM={/*world*/moods:{plant:'hall',breaker:'lab',ring:'lab'},place:{plant:'hall',breaker:'lamps',ring:'lamps'},
+title:'The current that goes missing',
 build(k,u){const {PI}=u,s={};
  // points along a path, and small balls that move along it
  s.path=pts=>{const c=[0];for(let i=1;i<pts.length;i++)c.push(c[i-1]+Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1],pts[i][2]-pts[i-1][2]));return {pts,c,L:c[c.length-1]}};

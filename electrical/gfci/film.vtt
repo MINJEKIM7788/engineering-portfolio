@@ -1,41 +1,41 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:04.242
+00:00:00.450 --> 00:00:04.351
 This drill works fine, until a loose wire touches its metal case.
 
-00:00:04.462 --> 00:00:06.673
+00:00:04.591 --> 00:00:06.906
 Now the person is part of the circuit.
 
-00:00:07.523 --> 00:00:12.338
+00:00:07.806 --> 00:00:12.488
 120 V push 30 mA through the body, the shoes and the floor.
 
-00:00:12.558 --> 00:00:13.874
+00:00:12.728 --> 00:00:14.058
 Would anything notice?
 
-00:00:15.024 --> 00:00:19.194
+00:00:15.258 --> 00:00:19.410
 A standard 15 A breaker sees only 8 A, so it stays on.
 
-00:00:20.444 --> 00:00:23.356
+00:00:20.710 --> 00:00:23.692
 A GFCI passes both wires through one ring.
 
-00:00:23.576 --> 00:00:27.297
+00:00:23.932 --> 00:00:27.519
 Equal currents go out and back, so their magnetic fields cancel.
 
-00:00:28.547 --> 00:00:31.946
+00:00:28.818 --> 00:00:32.362
 But now some current returns through the floor, outside the ring.
 
-00:00:32.166 --> 00:00:35.834
+00:00:32.602 --> 00:00:36.373
 The difference leaves a magnetic field, and the coil senses it.
 
-00:00:36.984 --> 00:00:39.619
+00:00:37.573 --> 00:00:40.223
 The missing current is five times the trip level.
 
-00:00:39.839 --> 00:00:43.448
+00:00:40.463 --> 00:00:44.127
 The contacts must open within 0.56 s.
 
-00:00:44.798 --> 00:00:46.580
+00:00:45.527 --> 00:00:47.334
 This cannot make the shock smaller.
 
-00:00:46.800 --> 00:00:48.321
+00:00:47.574 --> 00:00:49.104
 It can only make it shorter.
 
