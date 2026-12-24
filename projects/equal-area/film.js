@@ -1,5 +1,6 @@
 // Film: how long a fault may last before a generator falls out of step.
-window.FILM={title:'How fast must a fault be cleared?',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',dial:'lamps',area:'lamps'},
+title:'How fast must a fault be cleared?',
 build(k,u){const {PI,clamp}=u,s={RAD:PI/180};
  k.set('plant',g=>{s.pg=u.page();s.plant=s.pg.build();
   // compare two moments to find the turning rotor and the moving power dots
