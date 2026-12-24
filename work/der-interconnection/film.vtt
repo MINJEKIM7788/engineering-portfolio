@@ -1,35 +1,35 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:04.054
+00:00:00.450 --> 00:00:04.156
 Send solar power to the grid, and the voltage at your end goes up.
 
-00:00:04.274 --> 00:00:05.623
+00:00:04.396 --> 00:00:05.770
 So what is lifting it?
 
-00:00:06.473 --> 00:00:09.069
+00:00:06.670 --> 00:00:09.313
 The panels and battery give 14 kW.
 
-00:00:09.289 --> 00:00:12.650
+00:00:09.553 --> 00:00:13.064
 The site uses two, so 12 kW leave through the cable.
 
-00:00:13.500 --> 00:00:17.867
+00:00:13.964 --> 00:00:18.354
 Inside the cable, the current swings back and forth, and the copper holds it back.
 
-00:00:19.117 --> 00:00:21.961
+00:00:19.654 --> 00:00:22.514
 So the site needs extra voltage to push power out.
 
-00:00:22.181 --> 00:00:27.470
+00:00:22.754 --> 00:00:28.211
 The transformer holds 240 V, and the site rises 3.7 V above it.
 
-00:00:28.320 --> 00:00:30.580
+00:00:29.111 --> 00:00:31.412
 Now double the solar and double the cable.
 
-00:00:30.800 --> 00:00:33.887
+00:00:31.652 --> 00:00:34.819
 The site climbs past the 252 V limit.
 
-00:00:35.136 --> 00:00:38.106
+00:00:36.119 --> 00:00:39.109
 Cut the cable in half, and the rise drops by half.
 
-00:00:39.656 --> 00:00:42.129
+00:00:40.709 --> 00:00:43.203
 Longer cable, more power, higher voltage.
 

@@ -1,5 +1,6 @@
 // Film: why sending solar power out lifts the voltage at the site.
-window.FILM={title:'Why solar lifts your voltage',
+window.FILM={/*world*/moods:{plant:'day',wire:'lab',cable:'lab'},place:{plant:'hills',wire:'lamps',cable:'lamps'},
+title:'Why solar lifts your voltage',
 build(k,u){const {PI,mix,smooth}=u,s={};
  k.set('plant',()=>{s.pg=u.page();s.plant=s.pg.build()});
  const v=s.pg.v,tan=Math.tan(Math.acos(v.pf));
