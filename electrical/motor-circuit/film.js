@@ -1,4 +1,5 @@
-window.FILM={title:'Which current sizes the wire?',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',motor:'lamps',wire:'lamps'},
+title:'Which current sizes the wire?',
 build(k,u){const {PI}=u,s={};
  const c01=x=>Math.max(0,Math.min(1,x));
  // line current as a multiple of full load, from the slip (sketch: 6 at rest, 1 at full speed)
