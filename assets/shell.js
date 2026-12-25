@@ -43,7 +43,43 @@
     box.showModal(); input.select(); show();
   }
 
+  // ---------- films: a tap on a film starts it right here, before the heavy 3D page has loaded ----------
+  let room, film, note;
+  function cover(v) {                                        // the picture and a word stay on top until the film really moves
+    const box = el('div', 's-show'), top = el('div', 's-wait'), pic = el('img'); v.before(box); box.append(v); pic.alt = ''; top.append(pic, el('span', '', 'Loading the film…'));
+    const off = () => top.remove();
+    v.addEventListener('play', () => { if (!v.currentTime) { pic.src = v.poster; box.append(top) } });
+    v.addEventListener('timeupdate', () => { if (v.currentTime > 0) off() }); ['pause', 'error', 'emptied'].forEach(e => v.addEventListener(e, off));
+  }
+  function openFilm(page, title, start, from) {
+    if (room) room.remove();
+    room = el('dialog', 's-film'); room.setAttribute('aria-label', 'Film: ' + title);
+    const top = el('div', 'top'), close = el('button', '', 'Close'), full = el('a', '', 'Open the full page'); film = el('video'); note = el('p'); note.setAttribute('role', 'status');
+    Object.assign(film, { controls: true, playsInline: true, preload: 'metadata', poster: page + 'film.jpg' });
+    const words = el('track'); Object.assign(words, { kind: 'captions', src: page + 'film.vtt', srclang: 'en', label: 'English' }); film.append(words);
+    film.src = page + 'film.mp4';
+    film.onerror = () => { note.textContent = 'The film did not load. Check the internet connection, then try again. '; const again = el('button', '', 'Try again'); again.type = 'button'; again.onclick = () => { note.textContent = ''; film.load(); film.play().catch(() => { }) }; note.append(again) };
+    const here = page === location.origin + location.pathname.replace(/index\.html$/, '');
+    full.href = page; if (here) { full.textContent = 'Go to the page'; full.onclick = e => { e.preventDefault(); room.close() } }
+    close.type = 'button'; close.onclick = () => room.close();
+    room.onclick = e => { const b = mine.getBoundingClientRect(); if (e.target === mine && (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom)) mine.close() };      // only outside the window, not on its edge
+    const mine = room, v = film; room.onclose = () => { v.onerror = null; v.pause(); v.removeAttribute('src'); v.load(); mine.remove(); if (room === mine) room = null; if (here && location.hash === '#film') history.replaceState(null, '', location.pathname + location.search); if (from) from.focus({ preventScroll: true, focusVisible: false }) };
+    const name = el('strong', '', title); name.tabIndex = -1; name.autofocus = true; top.append(name, close); room.append(top, film, note, full); cover(film); document.body.append(room); room.showModal();
+    if (start) film.play().catch(() => { });                 // allowed, because the visitor has just tapped
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href$="#film"]'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const page = a.href.replace(/(index\.html)?#film$/, ''); if (a.getAttribute('href') === '#film' || !page.startsWith(root)) return;
+    e.preventDefault(); openFilm(page, (a.querySelector('strong') || a).textContent.trim(), true, a);
+  });
+  // A link from outside, for example "Watch the 3D film" on GitHub: show the film first, and let the page load behind it.
+  if (location.hash === '#film') document.addEventListener('readystatechange', () => {
+    if (document.readyState === 'interactive' && document.getElementById('film')) openFilm(location.origin + location.pathname.replace(/index\.html$/, ''), (document.querySelector('h1') || document.querySelector('title')).textContent.trim(), false);
+  });
+
   addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.film video, .reel video').forEach(cover);
+    document.addEventListener('play', e => document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause() }), true);      // one film at a time
     document.querySelectorAll('[data-find]').forEach(b => b.onclick = openSearch);
     addEventListener('keydown', e => { if ((e.key === '/' && !e.target.closest('input,textarea,select')) || (e.key === 'k' && (e.metaKey || e.ctrlKey))) { e.preventDefault(); openSearch() } });
     const look = document.querySelector('.s-look');
