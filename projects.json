@@ -61,5 +61,12 @@
   "summary": "Motors draw reactive power as well as real power, and this makes the supply current larger. This page sizes a capacitor bank that supplies part of the reactive power next to the load.",
   "area": "Power systems",
   "date": "2026-12-24"
+ },
+ {
+  "id": "forced-vibration",
+  "title": "Forced vibration: when a mass on springs resonates",
+  "summary": "A steady back-and-forth force shakes a mass that sits on springs and a damper. This page shows how the driving frequency decides how far the mass moves.",
+  "area": "Mechanical and thermal",
+  "date": "2026-12-25"
  }
 ]
