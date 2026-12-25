@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>3D film | Minje Kim</title>
+<style>:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:#0b1524;color:#fff;font:18px/1.4 "Avenir Next",system-ui,sans-serif;display:grid;align-content:center;justify-items:center;padding:12px}
+main{width:min(1100px,100%,calc((100dvh - 130px)*16/9))}h1{font-size:22px;line-height:1.2;margin:0 0 12px}.show{position:relative}video,#wait img{display:block;width:100%;aspect-ratio:16/9;border-radius:6px;background:#000;object-fit:cover}
+#wait{position:absolute;inset:0;pointer-events:none}#wait span{position:absolute;left:50%;top:50%;translate:-50% -50%;padding:10px 18px;border-radius:6px;background:rgba(8,16,28,.88);font-weight:600;white-space:nowrap}[hidden]{display:none!important}
+#sound{display:block;width:100%;margin-top:12px;font:600 18px "Avenir Next",system-ui,sans-serif;min-height:48px;padding:8px 20px;border:0;border-radius:6px;background:#ffb52e;color:#0b2545;white-space:nowrap;cursor:pointer}
+p{min-height:1.4em;margin:10px 0}a{color:#9fd0ff;font-weight:600;display:inline-block;padding:8px 18px 8px 0}</style></head>
+<body><main><h1 id="name">3D film</h1><div class="show"><video id="film" controls playsinline preload="auto"></video><div id="wait"><img id="pic" alt=""><span>Loading the film…</span></div></div><button id="sound" type="button" hidden>Tap for sound</button>
+<p id="note" role="status"></p><a id="page" href="../">Open the full page</a><a href="../#films">All films</a></main>
+<script>
+// A very light page with only one film, so that a phone can start it at once. Address: watch/?f=faults/first-peak
+const $ = id => document.getElementById(id), f = new URLSearchParams(location.search).get('f') || '', v = $('film');
+if (!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(f)) location.replace('../#films');
+else {
+  const home = '../' + f + '/', phone = matchMedia('(pointer:coarse) and (max-width:950px)').matches; let small = phone, moving = false;
+  try { const t = sessionStorage.getItem('film ' + f); if (t) { $('name').textContent = t; document.title = t } } catch { }
+  $('pic').src = v.poster = home + 'film.jpg'; $('page').href = home;
+  const slow = setTimeout(() => { if (!moving && !v.paused) say('The internet is slow here. The film starts as soon as it can. ', 'Or open only the film') }, 9000);
+  function say(text, link) { $('note').textContent = text; if (link) { const a = document.createElement('a'); a.href = home + (small ? 'film-small.mp4' : 'film.mp4'); a.textContent = link; $('note').append(a) } }
+  // A browser lets a film start by itself only without sound. So: first try with sound, then without sound and with a button for the sound.
+  async function start() {
+    try { await v.play() } catch (e) {
+      if (e.name !== 'NotAllowedError') return;
+      v.muted = true; $('sound').hidden = false;
+      try { await v.play() } catch (e2) { if (e2.name === 'NotAllowedError') { v.muted = false; $('sound').hidden = true; $('wait').hidden = true; say('Tap the film to start it.') } }
+    }
+  }
+  $('sound').onclick = () => { v.muted = false; v.currentTime = 0; $('sound').hidden = true; v.play() };
+  v.onvolumechange = () => { if (!v.muted) $('sound').hidden = true };
+  v.ontimeupdate = () => { if (v.currentTime > 0 && !moving) { moving = true; clearTimeout(slow); $('wait').hidden = true; say('') } };
+  v.onerror = () => { if (small) { small = false; v.src = home + 'film.mp4'; start() } else { $('wait').hidden = true; say('The film did not load. Check the internet connection. ', 'Open only the film') } };
+  v.src = home + (small ? 'film-small.mp4' : 'film.mp4'); start();
+}
+</script></body></html>

@@ -4,6 +4,9 @@
   const keep = { get: () => { try { return localStorage.getItem('look') } catch { return null } }, set: v => { try { localStorage.setItem('look', v) } catch { } } };
   if (keep.get()) doc.style.colorScheme = keep.get();        // before the page is drawn, so nothing flashes
   const dark = () => (keep.get() || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+  // A link from outside to a film, for example from GitHub: go to the light film page at once, where the film starts by itself.
+  const at = location.href.slice(root.length).match(/^([a-z0-9-]+\/[a-z0-9-]+)\/(?:index\.html)?#film$/), way = performance.getEntriesByType('navigation')[0];
+  if (at && location.href.startsWith(root) && (!way || way.type === 'navigate')) { try { sessionStorage.setItem('film ' + at[1], document.title.replace(/ \| Minje Kim$/, '')) } catch { } location.replace(root + 'watch/?f=' + at[1]); return }
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e };
 
   // ---------- search ----------
@@ -44,7 +47,7 @@
   }
 
   // ---------- films: a tap on a film starts it right here, before the heavy 3D page has loaded ----------
-  let room, film, note;
+  let room, film, note; const phone = matchMedia('(pointer:coarse) and (max-width:950px)').matches;      // a phone gets a smaller file, so the film starts sooner
   function cover(v) {                                        // the picture and a word stay on top until the film really moves
     const box = el('div', 's-show'), top = el('div', 's-wait'), pic = el('img'); v.before(box); box.append(v); pic.alt = ''; top.append(pic, el('span', '', 'Loading the film…'));
     const off = () => top.remove();
@@ -57,8 +60,10 @@
     const top = el('div', 'top'), close = el('button', '', 'Close'), full = el('a', '', 'Open the full page'); film = el('video'); note = el('p'); note.setAttribute('role', 'status');
     Object.assign(film, { controls: true, playsInline: true, preload: 'metadata', poster: page + 'film.jpg' });
     const words = el('track'); Object.assign(words, { kind: 'captions', src: page + 'film.vtt', srclang: 'en', label: 'English' }); film.append(words);
-    film.src = page + 'film.mp4';
-    film.onerror = () => { note.textContent = 'The film did not load. Check the internet connection, then try again. '; const again = el('button', '', 'Try again'); again.type = 'button'; again.onclick = () => { note.textContent = ''; film.load(); film.play().catch(() => { }) }; note.append(again) };
+    let light = phone, begun = start; film.src = page + (light ? 'film-small.mp4' : 'film.mp4');
+    film.onerror = () => {
+      if (light) { light = false; film.src = page + 'film.mp4'; if (begun) film.play().catch(() => { }); return }
+      note.textContent = 'The film did not load. Check the internet connection, then try again. '; const again = el('button', '', 'Try again'); again.type = 'button'; again.onclick = () => { note.textContent = ''; film.load(); film.play().catch(() => { }) }; note.append(again) };
     const here = page === location.origin + location.pathname.replace(/index\.html$/, '');
     full.href = page; if (here) { full.textContent = 'Go to the page'; full.onclick = e => { e.preventDefault(); room.close() } }
     close.type = 'button'; close.onclick = () => room.close();
@@ -72,10 +77,6 @@
     const page = a.href.replace(/(index\.html)?#film$/, ''); if (a.getAttribute('href') === '#film' || !page.startsWith(root)) return;
     e.preventDefault(); openFilm(page, (a.querySelector('strong') || a).textContent.trim(), true, a);
   });
-  // A link from outside, for example "Watch the 3D film" on GitHub: show the film first, and let the page load behind it.
-  if (location.hash === '#film') document.addEventListener('readystatechange', () => {
-    if (document.readyState === 'interactive' && document.getElementById('film')) openFilm(location.origin + location.pathname.replace(/index\.html$/, ''), (document.querySelector('h1') || document.querySelector('title')).textContent.trim(), false);
-  });
   // Safari does not hold the place when the fonts make the page shorter: go to the place in the address once more, if the visitor has not moved yet.
   if (location.hash.length > 1) {
     let moved = false; ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(e => addEventListener(e, () => { moved = true }, { once: true, passive: true }));
@@ -83,7 +84,10 @@
   }
 
   addEventListener('DOMContentLoaded', () => {
-    document.querySelectorAll('.film video, .reel video').forEach(cover);
+    document.querySelectorAll('.film video, .reel video').forEach(v => {
+      cover(v); const s = v.querySelector('source'); if (!phone || !s) return;
+      const big = s.src; v.src = big.replace(/\.mp4$/, '-small.mp4'); v.addEventListener('error', () => { const on = !v.paused; v.src = big; if (on) v.play().catch(() => { }) }, { once: true });
+    });
     document.addEventListener('play', e => document.querySelectorAll('video').forEach(v => { if (v !== e.target) v.pause() }), true);      // one film at a time
     document.querySelectorAll('[data-find]').forEach(b => b.onclick = openSearch);
     addEventListener('keydown', e => { if ((e.key === '/' && !e.target.closest('input,textarea,select')) || (e.key === 'k' && (e.metaKey || e.ctrlKey))) { e.preventDefault(); openSearch() } });
