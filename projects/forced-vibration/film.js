@@ -1,5 +1,6 @@
 // Film: why a small push at the natural frequency moves a heavy block so far.
-window.FILM={title:'Why small pushes add up',
+window.FILM={/*world*/mood:'hall',place:{plant:'hall',rig:'lamps',calm:'hall'},
+title:'Why small pushes add up',
 build(k,u){const {PI}=u,s={SC:.075,SLOW:8};
  // the same formulas as the page: mass 20 kg, stiffness 40 kN/m, force 60 N
  s.res=(f,c)=>{const K=40000,m=20,fn=Math.sqrt(K/m)/(2*PI),z=c/(2*Math.sqrt(K*m)),r=f/fn,a=1-r*r,b=2*z*r,M=1/Math.sqrt(a*a+b*b);
