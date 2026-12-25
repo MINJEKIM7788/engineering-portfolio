@@ -2,6 +2,12 @@
 
 Four diodes turn an alternating voltage into pulses of one direction, and a capacitor fills the gaps between them. This page shows how the capacitor and the load set the ripple that is left.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/bridge-rectifier/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/bridge-rectifier/#film)** (50 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/bridge-rectifier/)**
 
 ![3D model](preview.png)

@@ -2,6 +2,12 @@
 
 An overcurrent relay watches the current in a power line and opens a breaker when the current is too high. This page shows how fault current, current transformer, pickup and time dial set the time before it trips.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/inverse-time-relay/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/inverse-time-relay/#film)** (53 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/inverse-time-relay/)**
 
 ![3D model](preview.png)

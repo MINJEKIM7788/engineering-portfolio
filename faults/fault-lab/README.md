@@ -2,6 +2,12 @@
 
 Choose one of five stations and one of four fault types. The page shows the current, the voltages, the relay and the breakers in slow motion.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/faults/fault-lab/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/faults/fault-lab/#film)** (47 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page](https://minjekim7788.github.io/engineering-portfolio/faults/fault-lab/)**
 
 ![Picture of the page](preview.png)

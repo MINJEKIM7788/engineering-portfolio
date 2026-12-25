@@ -2,6 +2,12 @@
 
 A 3D electrical room seen through smart glasses. The helper guides you through a safe shutdown and finds a hidden second supply.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/field-helper/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/field-helper/#film)** (52 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/field-helper/)**
 
 ![Picture of the page](preview.png)

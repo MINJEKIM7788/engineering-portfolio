@@ -2,6 +2,12 @@
 
 A magnet turns inside a ring of coils and makes a voltage in each one. This page shows how speed and poles set the frequency, and how turns, flux and winding factor help set the voltage.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/generators/generator-voltage/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/generators/generator-voltage/#film)** (60 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/generators/generator-voltage/)**
 
 ![3D model](preview.png)

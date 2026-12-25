@@ -2,6 +2,12 @@
 
 A resistor, an inductor and a capacitor share one AC current. This page shows how the supply frequency sets the size of that current and how far it is out of step with the voltage.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/rlc-resonance/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/rlc-resonance/#film)** (51 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/rlc-resonance/)**
 
 ![3D model](preview.png)

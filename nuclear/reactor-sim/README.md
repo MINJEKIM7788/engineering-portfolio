@@ -2,6 +2,12 @@
 
 A simple reactor with six groups of delayed neutrons, fuel temperature, xenon and decay heat. You can raise the power, shut it down and try to start it again.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/nuclear/reactor-sim/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/nuclear/reactor-sim/#film)** (43 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page](https://minjekim7788.github.io/engineering-portfolio/nuclear/reactor-sim/)**
 
 ![Picture of the page](preview.png)

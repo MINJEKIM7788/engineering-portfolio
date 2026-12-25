@@ -2,6 +2,12 @@
 
 A camera in a pair of glasses looks at the metal nameplate on a motor. This page shows how many pixels each letter gets, and how far a head turn smears the letters.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/camera-range/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/camera-range/#film)** (36 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/camera-range/)**
 
 ![3D model](preview.png)

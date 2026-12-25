@@ -2,6 +2,12 @@
 
 One phase of a power system touches ground, and a large current flows back to the transformer through the ground. This page shows how the system reactances set the size of that current.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/#film)** (46 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/line-to-ground-fault/)**
 
 ![3D model](preview.png)

@@ -2,6 +2,12 @@
 
 A house service must carry the loads that are likely to run together. This page adds up the calculated load of one single dwelling on a 120/240 V service and turns it into a current.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/house-load/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/house-load/#film)** (48 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/house-load/)**
 
 ![3D model](preview.png)

@@ -2,6 +2,12 @@
 
 A small network looks at a camera picture of a round gauge and reads the needle. It runs in the browser, so no picture leaves the device.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/gauge-reader/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/gauge-reader/#film)** (53 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/gauge-reader/)**
 
 ![Picture of the page](preview.png)

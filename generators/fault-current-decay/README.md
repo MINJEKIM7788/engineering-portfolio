@@ -2,6 +2,12 @@
 
 When the terminals of a running generator are shorted, the current jumps to several times its rated value and then falls. This page shows how three reactances and two time constants shape that fall.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/generators/fault-current-decay/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/generators/fault-current-decay/#film)** (52 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/generators/fault-current-decay/)**
 
 ![3D model](preview.png)

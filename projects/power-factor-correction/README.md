@@ -2,6 +2,12 @@
 
 Motors draw reactive power as well as real power, and this makes the supply current larger. This page sizes a capacitor bank that supplies part of the reactive power next to the load.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/power-factor-correction/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/power-factor-correction/#film)** (46 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/power-factor-correction/)**
 
 ![3D model](preview.png)

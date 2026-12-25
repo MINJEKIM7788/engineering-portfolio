@@ -2,6 +2,12 @@
 
 A Pelton wheel must deliver a set shaft power at a set speed. This page finds the water flow and head it needs, and shows how close the wheel is to its best speed.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/pelton-wheel/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/pelton-wheel/#film)** (62 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/pelton-wheel/)**
 
 ![3D model](preview.png)

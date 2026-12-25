@@ -2,6 +2,12 @@
 
 Any uneven set of three currents is the sum of a positive, a negative and a zero sequence set. This page splits three phase currents into those sets and shows what each one means for a power system.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/faults/symmetrical-components/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/faults/symmetrical-components/#film)** (47 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/faults/symmetrical-components/)**
 
 ![3D model](preview.png)

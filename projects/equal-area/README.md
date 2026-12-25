@@ -2,6 +2,12 @@
 
 A short circuit near a generator stops it from sending power, so its rotor speeds up. This page finds the longest time the fault can last before the generator falls out of step with the grid.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/equal-area/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/equal-area/#film)** (51 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/equal-area/)**
 
 ![3D model](preview.png)

@@ -2,6 +2,12 @@
 
 A generator on a strong grid gets its real power from the turbine. This page shows how the field current sets the reactive power, the rotor angle and the stator current.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/generators/v-curve/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/generators/v-curve/#film)** (53 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/generators/v-curve/)**
 
 ![3D model](preview.png)

@@ -2,6 +2,12 @@
 
 A motor nameplate gives power, voltage, power factor and efficiency. This page turns those numbers into the full-load current, the starting current and the smallest conductor rating.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/motor-circuit/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/motor-circuit/#film)** (48 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/motor-circuit/)**
 
 ![3D model](preview.png)

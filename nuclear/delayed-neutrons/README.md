@@ -2,6 +2,12 @@
 
 A small share of the neutrons in a reactor appears seconds late. This page shows how that small share slows the power rise enough for machines and people to act.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/nuclear/delayed-neutrons/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/nuclear/delayed-neutrons/#film)** (45 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/nuclear/delayed-neutrons/)**
 
 ![3D model](preview.png)

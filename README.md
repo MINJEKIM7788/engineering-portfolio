@@ -4,7 +4,7 @@ Power, electrical and mechanical engineering work by Minje Kim, Power and Energy
 
 **[Open the site](https://minjekim7788.github.io/engineering-portfolio/)** &nbsp; **[My work by job type](https://minjekim7788.github.io/engineering-portfolio/jobs/)**
 
-<a href="https://minjekim7788.github.io/engineering-portfolio/#reel"><img src="assets/showreel.jpg" width="640" alt="Showreel: Engineering in motion"></a>
+<a href="https://minjekim7788.github.io/engineering-portfolio/#reel"><img src="assets/showreel.webp" width="640" alt="Showreel: Engineering in motion"></a>
 
 ▶ **[Watch the showreel](https://minjekim7788.github.io/engineering-portfolio/#reel)**: the best moments of the short 3D films, in 84 seconds
 

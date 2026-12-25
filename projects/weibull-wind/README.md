@@ -2,6 +2,12 @@
 
 Wind speed changes all the time, and the power in the wind grows with the cube of the speed. This page turns two site numbers into the mean speed, the mean power and the yearly energy through one square metre.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/weibull-wind/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/weibull-wind/#film)** (49 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/weibull-wind/)**
 
 ![3D model](preview.png)

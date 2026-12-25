@@ -2,6 +2,12 @@
 
 When a site sends solar and battery power back to the grid, the voltage at the site goes up. This page shows how much it rises, and the minimum current rating the inverter breaker needs.
 
+<!--film-->
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/work/der-interconnection/#film)
+
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/work/der-interconnection/#film)** (45 seconds). It opens on my site, because GitHub cannot play films.
+<!--/film-->
+
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/work/der-interconnection/)**
 
 ![3D model](preview.png)
