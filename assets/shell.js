@@ -76,6 +76,11 @@
   if (location.hash === '#film') document.addEventListener('readystatechange', () => {
     if (document.readyState === 'interactive' && document.getElementById('film')) openFilm(location.origin + location.pathname.replace(/index\.html$/, ''), (document.querySelector('h1') || document.querySelector('title')).textContent.trim(), false);
   });
+  // Safari does not hold the place when the fonts make the page shorter: go to the place in the address once more, if the visitor has not moved yet.
+  if (location.hash.length > 1) {
+    let moved = false; ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(e => addEventListener(e, () => { moved = true }, { once: true, passive: true }));
+    addEventListener('load', () => document.fonts.ready.then(() => { const place = !moved && document.getElementById(location.hash.slice(1)); if (place) place.scrollIntoView({ block: 'start', behavior: 'instant' }) }));
+  }
 
   addEventListener('DOMContentLoaded', () => {
     document.querySelectorAll('.film video, .reel video').forEach(cover);
