@@ -3,9 +3,9 @@
 A thin foil gauge is glued to a steel bar and stretches with it. This page shows how a Wheatstone bridge turns that tiny stretch into a voltage in millivolts.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/wheatstone-bridge/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/wheatstone-bridge)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/wheatstone-bridge/#film)** (48 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/wheatstone-bridge)** (48 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/wheatstone-bridge/)**

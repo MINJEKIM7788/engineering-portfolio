@@ -3,9 +3,9 @@
 A short circuit at a generator's terminals stops it from sending out power, but the turbine keeps pushing. This page shows how far the rotor moves ahead of the grid before the fault is cleared.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=projects/rotor-swing)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/#film)** (50 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=projects/rotor-swing)** (50 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/rotor-swing/)**

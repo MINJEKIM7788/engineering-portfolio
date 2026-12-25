@@ -3,9 +3,9 @@
 A relay adds all the currents at a busbar. On a healthy bus they add up to zero, so a clear leftover means that current is escaping into a fault.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/faults/bus-differential/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=faults/bus-differential)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/faults/bus-differential/#film)** (56 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=faults/bus-differential)** (56 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/faults/bus-differential/)**

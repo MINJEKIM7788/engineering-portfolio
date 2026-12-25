@@ -3,9 +3,9 @@
 A three-phase fault on a substation bus is fed from two sides at once. This page shows how much current comes through the transformer, how much comes from a local generator, and what the total is.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/faults/bus-fault/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=faults/bus-fault)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/faults/bus-fault/#film)** (52 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=faults/bus-fault)** (52 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/faults/bus-fault/)**

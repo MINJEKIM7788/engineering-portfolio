@@ -3,9 +3,9 @@
 Splitting uranium makes heat, heat makes steam, and steam turns a generator. This page shows how much uranium fuel is used, how much power reaches the grid and how much heat goes to the lake.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/nuclear/fission-to-grid/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=nuclear/fission-to-grid)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/nuclear/fission-to-grid/#film)** (58 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=nuclear/fission-to-grid)** (58 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/nuclear/fission-to-grid/)**

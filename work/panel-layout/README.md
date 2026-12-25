@@ -3,9 +3,9 @@
 A control panel holds the power supply, controller, I/O modules and terminals on metal rails. This page checks two things: whether the I/O parts fit on their rail, and how warm the closed cabinet gets.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/work/panel-layout/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=work/panel-layout)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/work/panel-layout/#film)** (47 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=work/panel-layout)** (47 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/work/panel-layout/)**

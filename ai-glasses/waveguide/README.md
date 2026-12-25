@@ -3,9 +3,9 @@
 In AI glasses, a thin clear plate can carry a picture from a small projector to the eye. This page shows how total internal reflection keeps the light inside and what limits the width of the picture.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/waveguide/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=ai-glasses/waveguide)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/waveguide/#film)** (45 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=ai-glasses/waveguide)** (45 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/waveguide/)**

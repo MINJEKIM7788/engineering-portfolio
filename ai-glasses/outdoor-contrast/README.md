@@ -3,9 +3,9 @@
 A see-through display adds light on top of the real scene. This page shows how background light, lens darkness and display brightness decide whether the text can be read.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/outdoor-contrast/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=ai-glasses/outdoor-contrast)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/outdoor-contrast/#film)** (51 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=ai-glasses/outdoor-contrast)** (51 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/ai-glasses/outdoor-contrast/)**

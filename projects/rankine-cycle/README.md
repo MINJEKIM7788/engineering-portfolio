@@ -3,9 +3,9 @@
 A steam power plant boils water, expands the steam in a turbine and turns it back into water. This page shows how the enthalpy at each point gives the efficiency of the ideal cycle.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/projects/rankine-cycle/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=projects/rankine-cycle)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/projects/rankine-cycle/#film)** (50 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=projects/rankine-cycle)** (50 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/rankine-cycle/)**

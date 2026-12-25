@@ -3,9 +3,9 @@
 A generator gives real power, which does work, and reactive power, which supports the grid voltage. This page shows how much of both it can give before a winding gets too hot or the rotor angle gets too large.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/generators/capability-curve/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=generators/capability-curve)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/generators/capability-curve/#film)** (54 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=generators/capability-curve)** (54 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/generators/capability-curve/)**

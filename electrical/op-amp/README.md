@@ -3,9 +3,9 @@
 A sensor often gives only a few millivolts, which is hard to read. This page shows how one op-amp and two resistors make that voltage larger, and where the supply stops it.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/op-amp/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/op-amp)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/op-amp/#film)** (53 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/op-amp)** (53 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/op-amp/)**

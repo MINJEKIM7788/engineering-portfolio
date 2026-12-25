@@ -3,9 +3,9 @@
 A long 11 kV feeder loses voltage and wastes power in its wires. This page shows how the size and position of one capacitor bank change both.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/work/feeder-capacitor/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=work/feeder-capacitor)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/work/feeder-capacitor/#film)** (51 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=work/feeder-capacitor)** (51 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/work/feeder-capacitor/)**

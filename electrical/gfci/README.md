@@ -3,9 +3,9 @@
 A ground fault circuit interrupter (GFCI) compares the current going out with the current coming back. This page finds the current through a person, the current missing from the return wire and the longest time the device may take to trip.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/gfci/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/gfci)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/gfci/#film)** (51 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/gfci)** (51 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/gfci/)**

@@ -3,9 +3,9 @@
 A reactor that is switched off still makes heat. This page shows how much heat is left, how slowly it fades, and how much water it could boil away.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/nuclear/decay-heat/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=nuclear/decay-heat)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/nuclear/decay-heat/#film)** (52 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=nuclear/decay-heat)** (52 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/nuclear/decay-heat/)**

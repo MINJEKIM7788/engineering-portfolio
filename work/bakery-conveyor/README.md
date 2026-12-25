@@ -3,9 +3,9 @@
 A flat belt carries loaded trays over a stainless steel bed. This page shows how the load, belt speed and friction decide the belt pull and the motor size.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/work/bakery-conveyor/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=work/bakery-conveyor)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/work/bakery-conveyor/#film)** (49 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=work/bakery-conveyor)** (49 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/work/bakery-conveyor/)**

@@ -3,9 +3,9 @@
 A conductor hung between two towers always hangs down in the middle. This page shows how span, weight and tension set the sag, the conductor length and the height left above the ground.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/electrical/line-sag/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/line-sag)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/electrical/line-sag/#film)** (48 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=electrical/line-sag)** (48 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/electrical/line-sag/)**

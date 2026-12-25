@@ -3,9 +3,9 @@
 When a short circuit starts, the current can swing far above its steady value for the first few cycles. This page shows how the X/R ratio and the switching moment set that first peak, and how much of the extra is left when a breaker opens.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/faults/first-peak/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=faults/first-peak)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/faults/first-peak/#film)** (50 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=faults/first-peak)** (50 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/faults/first-peak/)**

@@ -3,9 +3,9 @@
 After a shutdown, a gas called xenon-135 builds up in the fuel and absorbs the neutrons a reactor needs. This page shows how high the xenon climbs and when a restart is possible.
 
 <!--film-->
-[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/nuclear/xenon/#film)
+[![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=nuclear/xenon)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/nuclear/xenon/#film)** (52 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=nuclear/xenon)** (52 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/nuclear/xenon/)**
