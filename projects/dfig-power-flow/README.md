@@ -5,7 +5,7 @@ Many wind turbines use a generator that connects to the grid in two places: dire
 <!--film-->
 [![A moving picture from the film](film.webp)](https://minjekim7788.github.io/engineering-portfolio/watch/?f=projects/dfig-power-flow)
 
-▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=projects/dfig-power-flow)** (49 seconds). It opens on my site, because GitHub cannot play films.
+▶ **[Watch the 3D film with sound](https://minjekim7788.github.io/engineering-portfolio/watch/?f=projects/dfig-power-flow)** (50 seconds). It opens on my site, because GitHub cannot play films.
 <!--/film-->
 
 **[Open the page with the 3D model](https://minjekim7788.github.io/engineering-portfolio/projects/dfig-power-flow/)**
