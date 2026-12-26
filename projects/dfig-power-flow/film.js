@@ -1,5 +1,6 @@
 // Film: why the rotor of a doubly fed generator can give power or take it.
-window.FILM={title:'The rotor that gives and takes',
+window.FILM={/*world*/moods:{plant:'day',gap:'deep',slow:'day'},place:{plant:'hills',gap:'lamps',slow:'hills'},
+title:'The rotor that gives and takes',
 build(k,u){const {PI}=u,s={W:2};
  k.set('plant',g=>{s.pg=u.page();s.plant=s.pg.build();
   // find the turning shaft and the moving power dots by comparing two moments
