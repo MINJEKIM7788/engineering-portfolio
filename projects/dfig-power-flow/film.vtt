@@ -1,0 +1,41 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.729
+This generator can send power out through its own spinning rotor.
+
+00:00:03.949 --> 00:00:06.334
+Slow it down, and that power runs backward.
+
+00:00:06.554 --> 00:00:07.174
+Why?
+
+00:00:08.324 --> 00:00:11.861
+The grid sets up a magnetic field inside, shown in blue.
+
+00:00:12.081 --> 00:00:14.447
+It turns at 1,500 rpm.
+
+00:00:15.297 --> 00:00:18.923
+Strong wind spins the rotor faster, at 1,740 rpm.
+
+00:00:19.143 --> 00:00:21.410
+So the rotor keeps sliding past the field.
+
+00:00:21.630 --> 00:00:25.513
+That sliding drives current in the rotor coils, and power leaves with it.
+
+00:00:26.363 --> 00:00:29.344
+Three brass rings carry that power to a converter.
+
+00:00:29.564 --> 00:00:34.341
+The outer coils send 1,792 kW, and the rotor adds 250 kW.
+
+00:00:35.791 --> 00:00:38.569
+In light wind, the rotor falls behind the field.
+
+00:00:40.119 --> 00:00:42.320
+Now the grid must feed the rotor instead.
+
+00:00:44.170 --> 00:00:46.968
+Rotor speed decides which way its power flows.
+

@@ -1,0 +1,6 @@
+{
+ "id": "dfig-power-flow",
+ "title": "Doubly fed induction generator: where the power flows",
+ "summary": "Many wind turbines use a generator that connects to the grid in two places: directly through the stator, and through a converter on the rotor. This page shows how the shaft speed decides which way the rotor power flows.",
+ "area": "Renewable energy"
+}

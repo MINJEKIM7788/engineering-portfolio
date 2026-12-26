@@ -38,6 +38,7 @@ Shared code for all pages is in [assets](assets/). It draws the 3D models, the c
 
 | Added | Page | Area |
 |---|---|---|
+| 2026-12-26 | [Doubly fed induction generator: where the power flows](projects/dfig-power-flow/) | Renewable energy |
 | 2026-12-25 | [Forced vibration: when a mass on springs resonates](projects/forced-vibration/) | Mechanical and thermal |
 | 2026-12-24 | [Power factor correction with a capacitor bank](projects/power-factor-correction/) | Power systems |
 | 2026-12-23 | [Overcurrent relay: more current, faster trip](projects/inverse-time-relay/) | Protection and faults |
