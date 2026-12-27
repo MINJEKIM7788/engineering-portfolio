@@ -75,5 +75,12 @@
   "summary": "Many wind turbines use a generator that connects to the grid in two places: directly through the stator, and through a converter on the rotor. This page shows how the shaft speed decides which way the rotor power flows.",
   "area": "Renewable energy",
   "date": "2026-12-26"
+ },
+ {
+  "id": "calc-asym",
+  "title": "Asymmetrical fault current: AC plus a fading DC part",
+  "summary": "A short circuit near a generator gives a large AC current. For the first few cycles, a DC part can be added on top. This page finds the total rms current at a chosen time after the fault.",
+  "area": "Power systems",
+  "date": "2026-12-27"
  }
 ]
