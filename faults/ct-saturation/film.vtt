@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:04.185
+When a power line fails, 12,000 amps can rush through.
+
+00:00:04.425 --> 00:00:06.538
+This iron ring must warn the relay.
+
+00:00:06.778 --> 00:00:07.974
+Can it get that wrong?
+
+00:00:09.173 --> 00:00:11.910
+The current makes a magnetic field in the iron.
+
+00:00:12.150 --> 00:00:16.786
+As it changes, it drives a small copy through the winding, just 50 amps.
+
+00:00:17.986 --> 00:00:21.225
+A fault often starts off balance, pushed to one side.
+
+00:00:21.465 --> 00:00:23.523
+So the field in the iron keeps building.
+
+00:00:24.724 --> 00:00:27.708
+After about 10 ms, this small core is full.
+
+00:00:27.948 --> 00:00:30.569
+The copy collapses, but the fault keeps flowing.
+
+00:00:32.368 --> 00:00:35.220
+Engineers use one number, and the limit is 20.
+
+00:00:35.460 --> 00:00:37.334
+The small core gets 65.
+
+00:00:37.575 --> 00:00:40.478
+One with eight times the capacity gets about 8.
+
+00:00:41.777 --> 00:00:44.395
+Same fault, but now the copy stays whole.
+
+00:00:46.495 --> 00:00:48.978
+The ring tells the truth only until it is full.
+

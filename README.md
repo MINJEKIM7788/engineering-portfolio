@@ -38,6 +38,7 @@ Shared code for all pages is in [assets](assets/). It draws the 3D models, the c
 
 | Added | Page | Area |
 |---|---|---|
+| 2026-12-28 | [Current transformer saturation: when a CT shows too little current](faults/ct-saturation/) | Bus faults and fault currents |
 | 2026-12-27 | [Asymmetrical fault current: AC plus a fading DC part](projects/calc-asym/) | Power systems |
 | 2026-12-26 | [Doubly fed induction generator: where the power flows](projects/dfig-power-flow/) | Renewable energy |
 | 2026-12-25 | [Forced vibration: when a mass on springs resonates](projects/forced-vibration/) | Mechanical and thermal |

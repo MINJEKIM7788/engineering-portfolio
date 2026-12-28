@@ -82,5 +82,13 @@
   "summary": "A short circuit near a generator gives a large AC current. For the first few cycles, a DC part can be added on top. This page finds the total rms current at a chosen time after the fault.",
   "area": "Power systems",
   "date": "2026-12-27"
+ },
+ {
+  "id": "ct-saturation",
+  "title": "Current transformer saturation: when a CT shows too little current",
+  "summary": "A current transformer (CT) gives a protection relay a small copy of the line current. This page shows when a large fault fills the iron core with flux, so that the relay sees less current than it should.",
+  "area": "Bus faults and fault currents",
+  "base": "faults",
+  "date": "2026-12-28"
  }
 ]
