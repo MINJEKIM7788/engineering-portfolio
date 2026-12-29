@@ -90,5 +90,13 @@
   "area": "Bus faults and fault currents",
   "base": "faults",
   "date": "2026-12-28"
+ },
+ {
+  "id": "shielding",
+  "title": "Radiation shielding: distance and thickness",
+  "summary": "Gamma rays get weaker with distance and when they pass through dense material. This page shows how both effects set the dose rate at a detector.",
+  "area": "Nuclear energy",
+  "base": "nuclear",
+  "date": "2026-12-29"
  }
 ]
