@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.860
+These hanging towers work at more than half a million volts.
+
+00:00:04.100 --> 00:00:06.438
+AC comes in, swinging back and forth.
+
+00:00:06.678 --> 00:00:08.402
+How does it leave as steady DC?
+
+00:00:09.602 --> 00:00:11.727
+The towers are full of one-way gates.
+
+00:00:11.967 --> 00:00:15.148
+A small signal opens a gate, and current flows.
+
+00:00:15.388 --> 00:00:18.201
+When the current tries to turn back, the gate shuts.
+
+00:00:19.601 --> 00:00:21.252
+Six gates open in turn.
+
+00:00:21.492 --> 00:00:25.767
+The AC wires still swing, but the DC side only flows one way.
+
+00:00:27.568 --> 00:00:30.080
+One group of six leaves bumps in the voltage.
+
+00:00:30.320 --> 00:00:33.618
+A second group, working a little later, smooths them out.
+
+00:00:35.918 --> 00:00:39.806
+Open the gates late, and we get only 436 kilovolts.
+
+00:00:40.046 --> 00:00:42.778
+Open them earlier, and we get 519.
+
+00:00:44.678 --> 00:00:47.925
+Now the line carries 779 MW.
+
+00:00:48.165 --> 00:00:50.383
+The timing of the gates sets the voltage.
+

@@ -1,0 +1,6 @@
+{
+ "id": "hvdc-converter",
+ "title": "HVDC converter: turning AC into high-voltage DC",
+ "summary": "Long power links often use direct current, so the AC from the grid must be converted first. This page shows how two thyristor bridges in series make the DC voltage, and what the firing angle does to it.",
+ "area": "Power systems"
+}
