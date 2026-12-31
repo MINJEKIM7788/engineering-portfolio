@@ -105,5 +105,13 @@
   "summary": "Long power links often use direct current, so the AC from the grid must be converted first. This page shows how two thyristor bridges in series make the DC voltage, and what the firing angle does to it.",
   "area": "Power systems",
   "date": "2026-12-30"
+ },
+ {
+  "id": "microphone-array",
+  "title": "Microphone array: how glasses hear one voice in a noisy room",
+  "summary": "Several small microphones on a glasses frame hear the same sound at slightly different times. This page shows how adding their signals keeps a voice from the front and weakens noise from the side.",
+  "area": "AI glasses",
+  "base": "ai-glasses",
+  "date": "2026-12-31"
  }
 ]
