@@ -1,0 +1,7 @@
+{
+ "id": "inertia-constant",
+ "title": "Inertia constant of a turbine generator",
+ "summary": "A large generator rotor stores energy because it spins. This page turns the rotor's moment of inertia into the inertia constant H, a time in seconds that lets machines of different sizes be compared. The 3D model shows the turbine, the generator rotor and the exciter on one shaft line.",
+ "area": "Synchronous generators",
+ "base": "generators"
+}

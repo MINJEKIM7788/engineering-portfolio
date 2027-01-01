@@ -1,0 +1,38 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:02.444
+The steam to this machine just stopped.
+
+00:00:02.684 --> 00:00:04.674
+How long can it feed a full load?
+
+00:00:05.874 --> 00:00:10.213
+Only the parts that turn store energy, the turbine rotor and generator rotor.
+
+00:00:10.453 --> 00:00:13.525
+The casing and stator stand still, so they add nothing.
+
+00:00:14.625 --> 00:00:17.640
+This whole shaft turns 3,000 times a minute.
+
+00:00:17.880 --> 00:00:21.513
+That stores 1,579 MJ.
+
+00:00:22.814 --> 00:00:24.535
+Now let it feed the load alone.
+
+00:00:24.775 --> 00:00:29.083
+Its energy drains away, and after 3.47 s it is gone.
+
+00:00:29.323 --> 00:00:32.210
+That time is called the inertia constant, H.
+
+00:00:33.610 --> 00:00:37.508
+With four poles and the same inertia, the shaft turns at half the speed.
+
+00:00:37.748 --> 00:00:42.644
+It holds a quarter of the energy, and lasts only 0.87 s.
+
+00:00:44.443 --> 00:00:47.707
+So H counts the seconds of full load stored in the spin.
+
