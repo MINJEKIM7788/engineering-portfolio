@@ -1,0 +1,6 @@
+{
+ "id": "planetary-gearbox",
+ "title": "Planetary gearbox of a wind turbine",
+ "summary": "A wind turbine rotor turns slowly but with a very large torque. This page shows how one planetary gear stage raises the speed, lowers the torque and shares the load between several planet gears.",
+ "area": "Mechanical and thermal"
+}

@@ -38,6 +38,7 @@ Shared code for all pages is in [assets](assets/). It draws the 3D models, the c
 
 | Added | Page | Area |
 |---|---|---|
+| 2027-01-02 | [Planetary gearbox of a wind turbine](projects/planetary-gearbox/) | Mechanical and thermal |
 | 2027-01-01 | [Inertia constant of a turbine generator](generators/inertia-constant/) | Synchronous generators |
 | 2026-12-31 | [Microphone array: how glasses hear one voice in a noisy room](ai-glasses/microphone-array/) | AI glasses |
 | 2026-12-30 | [HVDC converter: turning AC into high-voltage DC](projects/hvdc-converter/) | Power systems |
